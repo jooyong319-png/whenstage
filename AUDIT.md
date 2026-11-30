@@ -2,9 +2,34 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-11-25 | |
+| ko | 2026-11-25 | ← |
 | en | 2026-11-27 | |
-| ja | 2026-11-23 | ← |
+| ja | 2026-11-30 | |
+
+---
+
+## 2026-11-30 · ja
+
+로테이션상 ja가 가장 오래된 점검일(2026-11-23)이라 선택. 대상 창: 2026-10-01 ~ 2027-01-29(오늘 ±60일), 창 안 항목 144건(끝난 것 73 / 예정 71). 코드는 손대지 않았고 `data/concerts.ja.json`만 수정(파일 상단 `last_updated` 2026-11-30). push 전 `validate-data.mjs` 통과(en 설명 복사 묶음 경고만). 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-11-30`.
+
+**트랙 A (졸업 처리) — 11건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 플래그 false + 존재하는 예매 URL·datetime 필드 null) + description 시제 교정(새 사실 추가 없음, 진행 단정 대신 "組まれた/告知されていた/位置づけられていた"): ja-red-bull-symphonic-awich-20261117(11/27 요코하마로 4공연 종료 — 지난 회차 이월분), ja-hinatazaka46-hinakuri-2026-kobe-20261121(11/23 종료 — 이월분, 12월 도쿄·아이치 문장은 유지), ja-wolf-alice-japan-2026-tokyo-20261123, ja-wolf-alice-japan-2026-osaka-20261125, ja-iron-maiden-run-for-your-lives-yokohama-20261124, -20261125, ja-martha-argerich-akikos-piano-20261125, ja-queens-of-the-stone-age-2026-20261125(11/28 오사카로 종료), ja-psychic-fes-2026-20261128, ja-tofubeats-live-in-tokyo-2026-20261129, ja-ayaka-20th-anniversary-live-tour-budokan-20261129
+- 의도적 제외(투어 진행 중 본항목): ja-jo0ji-ikari-tour-2026-20261101(12/19까지, presale=true·FC URL 잔존), ja-yonezu-kenshi-ghost-2026-20261106(12/17까지). 그 외 시제 정규식 매치는 지난 회차와 동일 판단(과거 맥락)
+- A-3: ja-post-malone-2026-20261006 approx=true 유지(지난 회차와 동일)
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없는 항목, 공연일 가까운 순)
+- ja-mochida-kaori-presence-tokyo-20261205 — PR TIMES 공지 생존, 12/5 草月ホール 일치. 변경 없음(l-tike `general_sale_url`은 사용자 PC·클라우드 양쪽 타임아웃 — 지난 회차부터 계속되는 환경 문제라 그대로 둠)
+- ja-the-piano-era-2026-20261205 — **`general_sale_url` 교체**: eplus.jp/pianoera2026 이 두 경로 재확인 모두 404 → 검색에 "THE PIANO ERA 2026" 제목으로 잡히는 ローソンチケット 상품 페이지(gLcode=71984)로 교체(l-tike 접속 불가로 본문은 미확인 — 다음 회차 재확인 권장). 취소 공지 없음
+- ja-fkj-tyber-tour-tokyo-20261210 — Live Nation H.I.P. 공식: 10/2 전석 SOLD OUT, "선행에서 규정 매수 도달 시 일반발매 없음". `presale=false`, "一般発売は未定" → 매진·일반발매 없음으로 교정
+- ja-mei-ehara-domino-tokyo-20261211 — CDJournal: 12/11 LIQUIDROOM 18:30/19:30 일치. 어색한 학생권 문장을 원문 표기(一般5,500円/学割4,500円)로 교정, B-4로 `general_sale_url`(eplus.jp/meiehara) 보강
+- ja-kuwata-keisuke-natsumatsuri-2026-add-20261216 — 공식 특설: 12/16 開場17:30/開演18:30 → `release_time` 보강. "詳細は秋頃発表予定"를 확정 개연 시각(요코하마 12/28 18:30·12/30 18:00·12/31 21:30, 18세 미만 입장 불가)·FC 접수(10/30~11/9)·플레이가이드 접수(11/20~26)로 교체
+- ja-mega-shinnosuke-oneman-2026-20261218 — e+: 일반발매(선착) 11/15 10:00~12/14 18:00 접수 중 → `general_sale=true`+datetime·end·URL 보강, 1문장 추가
+- ja-city-garden-machida-20261219 — e+: 일반발매 "予定枚数終了" → `general_sale=false`, 1문장 반영. 공식 사이트·이미지 200
+- ja-murasaki-50th-anniversary-20261219 — **사실 교정**: "ドキュメンタリー映画の公開も控えている"는 틀림 — CDJournal 원문상 영화 『紫 MURASAKI 伝説のロック・スピリッツ』는 2023년 1월 공개 → 과거 사실로 교정. 선행 접수 문장 시제 교정
+- B-3 링크: source/image/예매 URL 13개 — 200 10개, eplus 피아노에라 404(교체), l-tike 2개·musictribunetokyo 1개는 두 경로 모두 타임아웃(환경 문제로 판단, source_url은 유지)
+
+**남은 것**: 트랙 A 대기 없음(진행 중 투어 본항목 jo0ji 12/19·yonezu 12/17 종료 후 처리). 트랙 B 다음 순번: ja-narumiya-yumemiangya-yokohama-20261225, ja-chevon-sanshasanyou-budokan-20261220, ja-scandal-best-xmas-2026-20261224, ja-jeff-parker-eta-ivtet-bluenote-20270111, ja-takahata-mitsuki-premium-live-20270111, ja-sumika-laurens-library-20270123, 그 다음 9/23 묶음(dj-krush·kismyft2·befirst). 피아노에라 l-tike URL 본문 재확인
+**리서처 참고(추가 안 함)**: ① 桑田佳祐 夏祭りツアー 熊本 振替公演 2027-01-26·27 グランメッセ熊本(8월 공연 개최 보류분, 공식 특설) — ja 미등록 여부 확인 권장 ② 신규 미등록 공연 그 외 발견 없음
 
 ---
 
