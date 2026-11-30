@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-30",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -4732,7 +4732,7 @@
       ],
       "developer": "Awich",
       "publisher": "レッドブル・ジャパン",
-      "description": "世界22カ国で39公演を重ねてきたシンフォニック・ライヴ・シリーズ〈Red Bull Symphonic〉が日本に初上陸し、沖縄出身のラッパーAwichが出演する。Tokyo Secret Orchestraと組み、指揮のMika Takayamaのもとで代表曲をオーケストラ用にゼロから作り直した一夜限りのアレンジを披露する。11月17日の大阪・ザ・シンフォニーホールを皮切りに、19日に福岡シンフォニーホール、25日に仙台銀行ホール イズミティ21、27日に横浜みなとみらいホールの全4公演。いずれも開場17時30分・開演19時で、S席9,000円／A席7,500円。",
+      "description": "世界22カ国で39公演を重ねてきたシンフォニック・ライヴ・シリーズ〈Red Bull Symphonic〉の日本初上陸公演として、沖縄出身のラッパーAwichの出演が組まれた。Tokyo Secret Orchestraと組み、指揮のMika Takayamaのもとで代表曲をオーケストラ用にゼロから作り直した一夜限りのアレンジを披露する内容と告知されていた。11月17日の大阪・ザ・シンフォニーホールを皮切りに、19日に福岡シンフォニーホール、25日に仙台銀行ホール イズミティ21、27日に横浜みなとみらいホールの全4公演が組まれた。いずれも開場17時30分・開演19時で、S席9,000円／A席7,500円だった。",
       "genres": [
         "ヒップホップ",
         "オーケストラ",
@@ -4740,10 +4740,10 @@
       ],
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/awich/128596",
-      "presale": true,
-      "presale_datetime": "2026-08-07T18:00:00+09:00",
+      "presale": false,
+      "presale_datetime": null,
       "general_sale": false,
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-highlow-sengoku-lovehate-20261118",
@@ -4917,21 +4917,21 @@
       ],
       "developer": "日向坂46",
       "publisher": null,
-      "description": "日向坂46が毎年12月に開催してきた恒例ライブ「ひなくり」を約4年ぶりに復活させる。2022年を最後に途絶えていたが、今回は単独会場ではなく3都市を回るアリーナツアー形式となる。11月21日から23日の兵庫・神戸ワールド記念ホールを皮切りに、12月9日から11日は東京・国立代々木競技場第一体育館、12月22日から24日は愛知・日本ガイシホールと続き全9公演。チケットはファンクラブ抽選先行およびLemino各種先行の受付は9月9日12時に始まり、兵庫公演の一般販売は11月14日12時から受け付けられている。神戸公演は3日間とも開場16時・開演17時30分。価格はLeminoスペシャルシート1万7000円、全席指定と親子・女性エリアが各1万1000円。",
+      "description": "日向坂46が毎年12月に開催してきた恒例ライブ「ひなくり」を約4年ぶりに復活させた。2022年を最後に途絶えていたが、今回は単独会場ではなく3都市を回るアリーナツアー形式がとられた。11月21日から23日の兵庫・神戸ワールド記念ホールを皮切りに、12月9日から11日は東京・国立代々木競技場第一体育館、12月22日から24日は愛知・日本ガイシホールと続き全9公演。チケットはファンクラブ抽選先行およびLemino各種先行の受付は9月9日12時に始まり、兵庫公演の一般販売は11月14日12時から受け付けられた。神戸公演は3日間とも開場16時・開演17時30分の設定だった。価格はLeminoスペシャルシート1万7000円、全席指定と親子・女性エリアが各1万1000円。",
       "genres": [
         "J-POP"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Hinatazaka46_members_at_Yokohama_Stadium.jpg/330px-Hinatazaka46_members_at_Yokohama_Stadium.jpg",
       "source_url": "https://www.billboard-japan.com/d_news/detail/163948",
       "presale": false,
-      "presale_datetime": "2026-09-09T12:00:00+09:00",
+      "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-14T12:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-11-16"
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-jxj-journey-into-dreaming-japan-20261121",
@@ -5051,7 +5051,7 @@
       ],
       "developer": "Wolf Alice",
       "publisher": "クリエイティブマン・プロダクション",
-      "description": "マーキュリー・プライズ受賞歴を持つロンドンのバンド、ウルフ・アリスによる来日単独公演の東京公演。会場は豊洲のTOYOSU PITで、開場17:00／開演18:00。チケットはオールスタンディング9,900円（税込／1ドリンク別）。招聘はクリエイティブマン・プロダクションが手がける。このあと11月25日には大阪・GORILLA HALLでの公演も控えている。",
+      "description": "マーキュリー・プライズ受賞歴を持つロンドンのバンド、ウルフ・アリスによる来日単独公演の東京公演。会場は豊洲のTOYOSU PITで、開場17:00／開演18:00。チケットはオールスタンディング9,900円（税込／1ドリンク別）。招聘はクリエイティブマン・プロダクションが手がける。11月25日には大阪・GORILLA HALLでの公演も組まれていた。",
       "genres": [
         "ロック",
         "オルタナティヴ",
@@ -5059,10 +5059,10 @@
       ],
       "image_url": null,
       "source_url": "https://www.creativeman.co.jp/event/wolf-alice26/",
-      "updated_at": "2026-09-26",
+      "updated_at": "2026-11-30",
       "presale": false,
-      "general_sale": true,
-      "general_sale_url": "https://www.creativeman.co.jp/event/wolf-alice26/"
+      "general_sale": false,
+      "general_sale_url": null
     },
     {
       "id": "ja-iron-maiden-run-for-your-lives-yokohama-20261124",
@@ -5077,7 +5077,7 @@
       ],
       "developer": "Iron Maiden",
       "publisher": "クリエイティブマン・プロダクション",
-      "description": "アイアン・メイデンが結成50周年を記念して2年にわたり続けてきたワールド・ツアー「RUN FOR YOUR LIVES」の最終公演として行う来日公演の初日。会場はKアリーナ横浜で、開場17:30／開演19:00。セットリストは1980年のデビュー作『Iron Maiden』から1992年の『Fear Of The Dark』までの初期作品を中心に据えた構成が予告されている。チケットはGOLD指定席30,000円からA指定席15,000円まで。",
+      "description": "アイアン・メイデンが結成50周年を記念して2年にわたり続けてきたワールド・ツアー「RUN FOR YOUR LIVES」の最終公演として組まれた来日公演の初日。会場はKアリーナ横浜で、開場17:30／開演19:00。セットリストは1980年のデビュー作『Iron Maiden』から1992年の『Fear Of The Dark』までの初期作品を中心に据えた構成が予告されていた。チケットはGOLD指定席30,000円からA指定席15,000円まで。",
       "genres": [
         "ヘヴィメタル",
         "ハードロック",
@@ -5085,9 +5085,9 @@
       ],
       "image_url": null,
       "source_url": "https://wmg.jp/ironmaiden/news/90652",
-      "updated_at": "2026-09-26",
+      "updated_at": "2026-11-30",
       "presale": false,
-      "general_sale": true
+      "general_sale": false
     },
     {
       "id": "ja-tyondai-braxton-japan-tour-20261124",
@@ -5147,7 +5147,7 @@
       ],
       "developer": "Iron Maiden",
       "publisher": "クリエイティブマン・プロダクション",
-      "description": "アイアン・メイデンの来日公演2日目にして、結成50周年ワールド・ツアー「RUN FOR YOUR LIVES」全体の最終公演。会場はKアリーナ横浜、開場17:30／開演19:00。初期のヒット作を中心に据えた内容で、バンドにとって2年間のツアーを締めくくる一夜となる。チケットはGOLD指定席・バルコニー指定席30,000円、SS指定席20,000円、S指定席17,000円、A指定席15,000円。",
+      "description": "アイアン・メイデンの来日公演2日目にして、結成50周年ワールド・ツアー「RUN FOR YOUR LIVES」全体の最終公演。会場はKアリーナ横浜、開場17:30／開演19:00。初期のヒット作を中心に据えた内容で、バンドにとって2年間のツアーを締めくくる一夜と位置づけられていた。チケットはGOLD指定席・バルコニー指定席30,000円、SS指定席20,000円、S指定席17,000円、A指定席15,000円。",
       "genres": [
         "ヘヴィメタル",
         "ハードロック",
@@ -5155,9 +5155,9 @@
       ],
       "image_url": null,
       "source_url": "https://wmg.jp/ironmaiden/news/90652",
-      "updated_at": "2026-09-26",
+      "updated_at": "2026-11-30",
       "presale": false,
-      "general_sale": true
+      "general_sale": false
     },
     {
       "release_date_approx": false,
@@ -5174,20 +5174,20 @@
         "すみだトリフォニーホール(大ホール)"
       ],
       "developer": "マルタ・アルゲリッチ",
-      "description": "マルタ・アルゲリッチが信頼する音楽家とともに、2日間にわたり異なるプログラムを披露する来日公演の初日。11月25日にすみだトリフォニーホール大ホールで開場18:30・開演19:00。広島で被爆した「明子さんのピアノ」を軸に据え、ドビュッシー「小組曲」やメンデルスゾーンのピアノ三重奏曲第1番第2楽章をこのピアノで演奏する。シューマンのピアノ五重奏曲、藤倉大「明子の日記」、ラフマニノフ「交響的舞曲」も並び、神尾真由子、荒井里桜、笠井大暉、横坂源、酒井茜が共演する。11月16日には曲順の変更が発表され、ドビュッシー「小組曲」は全曲演奏となった。主催はKAJIMOTO、共催はすみだトリフォニーホール。",
+      "description": "マルタ・アルゲリッチが信頼する音楽家とともに、2日間にわたり異なるプログラムを披露するとして組まれた来日公演の初日。11月25日にすみだトリフォニーホール大ホールで開場18:30・開演19:00。広島で被爆した「明子さんのピアノ」を軸に据え、ドビュッシー「小組曲」やメンデルスゾーンのピアノ三重奏曲第1番第2楽章をこのピアノで演奏するプログラムが組まれた。シューマンのピアノ五重奏曲、藤倉大「明子の日記」、ラフマニノフ「交響的舞曲」も並び、神尾真由子、荒井里桜、笠井大暉、横坂源、酒井茜が共演者に名を連ねた。11月16日には曲順の変更が発表され、ドビュッシー「小組曲」は全曲演奏となった。主催はKAJIMOTO、共催はすみだトリフォニーホール。",
       "genres": [
         "クラシック",
         "ピアノ",
         "来日公演"
       ],
       "presale": false,
-      "presale_datetime": "2026-09-03T12:00:00+09:00",
-      "presale_end_datetime": "2026-09-06T18:00:00+09:00",
-      "presale_url": "https://w1.onlineticket.jp/sf/kajimoto/detail/4593790001-P0030001?P1=0019&P6=060&P10=10",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-13T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/sf/detail/4593790001-P0030001P021001?P1=1221",
-      "updated_at": "2026-11-16"
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-queens-of-the-stone-age-2026-20261125",
@@ -5204,7 +5204,7 @@
       ],
       "developer": "QUEENS OF THE STONE AGE",
       "publisher": "CREATIVEMAN PRODUCTIONS",
-      "description": "米ロックバンド、QUEENS OF THE STONE AGE（クイーンズ・オブ・ザ・ストーン・エイジ）が約2年ぶりの来日公演を行う。2026年11月25日のZepp Haneda（TOKYO）を皮切りに、11月26日のZepp Nagoya、11月28日のZepp Nambaを回る東名阪ツアー。約3年ぶりの新曲発表に合わせた来日で、オフィシャル先行は7月22日正午から、一般発売は8月1日午前10時から始まり、東京公演は10月26日にソールドアウトとなった。各公演とも開演19時（大阪は18時）。チケットは1階スタンディング11,000円ほか。",
+      "description": "米ロックバンド、QUEENS OF THE STONE AGE（クイーンズ・オブ・ザ・ストーン・エイジ）が約2年ぶりの来日公演を組んだ。2026年11月25日のZepp Haneda（TOKYO）を皮切りに、11月26日のZepp Nagoya、11月28日のZepp Nambaを回る東名阪ツアー。約3年ぶりの新曲発表に合わせた来日で、オフィシャル先行は7月22日正午から、一般発売は8月1日午前10時から始まり、東京公演は10月26日にソールドアウトとなった。各公演とも開演19時（大阪は18時）。チケットは1階スタンディング11,000円ほか。",
       "genres": [
         "ロック",
         "来日"
@@ -5212,12 +5212,12 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Queens_of_the_Stone_Age_-_SSE_Arena_Wembley_-_Saturday_18th_November_2017_QOTSAWembley181117-29_%2824730972488%29_%28cropped%29.jpg/330px-Queens_of_the_Stone_Age_-_SSE_Arena_Wembley_-_Saturday_18th_November_2017_QOTSAWembley181117-29_%2824730972488%29_%28cropped%29.jpg",
       "source_url": "https://www.cdjournal.com/news/-/128119",
       "presale": false,
-      "presale_datetime": "2026-07-22T12:00:00+09:00",
-      "presale_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2347554",
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-01T10:00:00+09:00",
-      "general_sale_url": "https://l-tike.com/concert/mevent/?mid=367063",
-      "updated_at": "2026-11-16"
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-wolf-alice-japan-2026-osaka-20261125",
@@ -5232,7 +5232,7 @@
       ],
       "developer": "Wolf Alice",
       "publisher": "クリエイティブマン・プロダクション",
-      "description": "ウルフ・アリスの来日単独公演、大阪公演。会場はGORILLA HALLで、開場18:00／開演19:00。チケットはオールスタンディング9,900円（税込／1ドリンク別）で、東京公演と同一価格。11月23日の東京・豊洲PIT公演に続く日本での2公演目にあたり、招聘はクリエイティブマン・プロダクション。最新作を軸にしたセットが披露される見込みとなっている。",
+      "description": "ウルフ・アリスの来日単独公演、大阪公演。会場はGORILLA HALLで、開場18:00／開演19:00。チケットはオールスタンディング9,900円（税込／1ドリンク別）で、東京公演と同一価格。11月23日の東京・豊洲PIT公演に続く日本での2公演目にあたり、招聘はクリエイティブマン・プロダクション。最新作を軸にしたセットが見込まれていた。",
       "genres": [
         "ロック",
         "オルタナティヴ",
@@ -5240,10 +5240,10 @@
       ],
       "image_url": null,
       "source_url": "https://www.creativeman.co.jp/event/wolf-alice26/",
-      "updated_at": "2026-09-26",
+      "updated_at": "2026-11-30",
       "presale": false,
-      "general_sale": true,
-      "general_sale_url": "https://www.creativeman.co.jp/event/wolf-alice26/"
+      "general_sale": false,
+      "general_sale_url": null
     },
     {
       "id": "ja-psychic-fes-2026-20261128",
@@ -5255,7 +5255,7 @@
         "心斎橋BIGCAT（ほか大阪・心斎橋／アメリカ村エリア計6会場）"
       ],
       "developer": "PK shampoo",
-      "description": "PK shampoo（ヤマトパンクス）が主催する大阪・心斎橋のサーキット・フェスで、通算4回目。2026年11月28日にBIGCAT、SUNHALL、FANJ twice、ANIMA、Pangea、HOKAGEの6会場で行われる。今回初めてDAYとNIGHTの二部構成をとり、DAYは開場12:00・開演13:00、NIGHTは21:30開場で翌朝まで続くオールナイト開催となる。出演はキュウソネコカミ、ネクライトーキー、Wienners、挫・人間、小林私、ナードマグネットら、ぴあの公演情報時点で53組（DAY・NIGHT計）ほか。チケットはDAY／NIGHT／ALL／DAY(U18)の4種。",
+      "description": "PK shampoo（ヤマトパンクス）が主催する大阪・心斎橋のサーキット・フェスで、通算4回目。2026年11月28日にBIGCAT、SUNHALL、FANJ twice、ANIMA、Pangea、HOKAGEの6会場で組まれた。今回初めてDAYとNIGHTの二部構成をとり、DAYは開場12:00・開演13:00、NIGHTは21:30開場で翌朝まで続くオールナイト開催とされた。出演はキュウソネコカミ、ネクライトーキー、Wienners、挫・人間、小林私、ナードマグネットら、ぴあの公演情報時点で53組（DAY・NIGHT計）ほか。チケットはDAY／NIGHT／ALL／DAY(U18)の4種。",
       "genres": [
         "ロック",
         "サーキットフェス"
@@ -5322,12 +5322,12 @@
         }
       ],
       "presale": false,
-      "general_sale": true,
+      "general_sale": false,
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "image_url": null,
       "publisher": null,
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-11-30"
     },
     {
       "release_time": "17:00",
@@ -5348,11 +5348,11 @@
       "name": "tofubeats live in Tokyo 2026 “Angels On The Dancefloor”",
       "release_date": "2026-11-29",
       "category": "concert_tour",
-      "description": "tofubeatsが自身過去最大規模として臨むワンマンライブ。2026年11月29日（日）に東京・Kanadevia Hallで開催され、開場16:00／開演17:00。5月に発表したEP『Angels On The Dancefloor』を冠し、公演は3部構成で行われる。第1部はBEAMTWISTER®との光と音のセッション、第2部は過去映像を集めた「tofubeats Chronicle Movie」、第3部がアルバム本編のライブという内容。料金はアリーナ立見6,600円、指定席8,800円（各1ドリンク別）。",
-      "updated_at": "2026-09-26",
+      "description": "tofubeatsが自身過去最大規模と位置づけたワンマンライブ。2026年11月29日（日）に東京・Kanadevia Hallで組まれ、開場16:00／開演17:00。5月に発表したEP『Angels On The Dancefloor』を冠し、公演は3部構成と告知されていた。第1部はBEAMTWISTER®との光と音のセッション、第2部は過去映像を集めた「tofubeats Chronicle Movie」、第3部がアルバム本編のライブという内容だった。料金はアリーナ立見6,600円、指定席8,800円（各1ドリンク別）。",
+      "updated_at": "2026-11-30",
       "presale": false,
-      "presale_end_datetime": "2026-09-24T23:59:00+09:00",
-      "presale_url": "https://eplus.jp/tofubeats/"
+      "presale_end_datetime": null,
+      "presale_url": null
     },
     {
       "id": "ja-endrecheri-billboard-live-tour-2026-tokyo-20261130",
@@ -5633,7 +5633,8 @@
       ],
       "image_url": null,
       "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000163063.html",
-      "general_sale_url": "https://l-tike.com/concert/mevent/?mid=369515"
+      "general_sale_url": "https://l-tike.com/concert/mevent/?mid=369515",
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-the-piano-era-2026-20261205",
@@ -5658,7 +5659,7 @@
       "source_url": "https://www.musictribunetokyo.com/2026/08/the-piano-era-20261256the-vernon-spring.html",
       "general_sale": true,
       "general_sale_datetime": "2026-08-22T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/pianoera2026",
+      "general_sale_url": "https://l-tike.com/order/?gLcode=71984",
       "festival_days": [
         {
           "date": "2026-12-05",
@@ -5676,7 +5677,8 @@
             "橋本秀幸"
           ]
         }
-      ]
+      ],
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-mwam-firestarter-tour-tokyo-20261209",
@@ -5744,7 +5746,7 @@
       ],
       "developer": "FKJ",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "フランス出身のマルチ奏者／シンガー／プロデューサー、FKJによるおよそ2年ぶりの来日公演。2026年12月10日に東京国際フォーラム ホールAで開催され、開場18:00／開演19:00。9月11日発売の最新アルバム『Tyber』を携えたヨーロッパ・北米を巡るワールド・ツアーの一環で、日本では一夜限りの単独公演となる。料金はSS席15,800円／S席11,800円（税込）。主催・招聘・企画・制作はLIVE NATION H.I.P.で、一般発売は未定。",
+      "description": "フランス出身のマルチ奏者／シンガー／プロデューサー、FKJによるおよそ2年ぶりの来日公演。2026年12月10日に東京国際フォーラム ホールAで開催され、開場18:00／開演19:00。9月11日発売の最新アルバム『Tyber』を携えたヨーロッパ・北米を巡るワールド・ツアーの一環で、日本では一夜限りの単独公演となる。料金はSS席15,800円／S席11,800円（税込）。主催・招聘・企画・制作はLIVE NATION H.I.P.で、先行販売の段階でSS席・S席とも完売し、10月2日に全チケットのソールドアウトが発表されたため、一般発売は行われない。",
       "genres": [
         "エレクトロニック",
         "ジャズ",
@@ -5752,10 +5754,11 @@
       ],
       "image_url": null,
       "source_url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-08-26T12:00:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035",
-      "general_sale": false
+      "general_sale": false,
+      "updated_at": "2026-11-30"
     },
     {
       "release_time": null,
@@ -5820,13 +5823,15 @@
       ],
       "developer": "mei ehara",
       "publisher": null,
-      "description": "シンガーソングライターのmei eharaが2026年を締めくくるワンマンライブ。東京公演は12月11日に恵比寿LIQUIDROOMで行われ、同会場でのワンマンは自身初となる。開場18:30・開演19:30、チケットはオールスタンディング5,500円、学割5,500円より安い4,500円の学生券も用意される。11月29日の大阪・Shangri-La公演と合わせた2都市開催で、年内最後のバンドセットによる公演となる。",
+      "description": "シンガーソングライターのmei eharaが2026年を締めくくるワンマンライブ。東京公演は12月11日に恵比寿LIQUIDROOMで行われ、同会場でのワンマンは自身初となる。開場18:30・開演19:30、チケットはスタンディング（一般）5,500円、スタンディング（学割）4,500円。11月29日の大阪・Shangri-La公演と合わせた2都市開催で、年内最後のバンドセットによる公演となる。",
       "genres": [
         "シンガーソングライター",
         "インディーポップ"
       ],
       "image_url": null,
-      "source_url": "https://www.cdjournal.com/news/mei-ehara/129211"
+      "source_url": "https://www.cdjournal.com/news/mei-ehara/129211",
+      "general_sale_url": "https://eplus.jp/meiehara/",
+      "updated_at": "2026-11-30"
     },
     {
       "release_time": null,
@@ -5858,7 +5863,7 @@
       "id": "ja-kuwata-keisuke-natsumatsuri-2026-add-20261216",
       "name": "桑田佳祐「夏祭りツアー 2026」追加公演",
       "release_date": "2026-12-16",
-      "release_time": null,
+      "release_time": "18:30",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -5869,12 +5874,13 @@
       ],
       "developer": "桑田佳祐",
       "publisher": null,
-      "description": "桑田佳祐が、7月に開幕した「夏祭りツアー 2026」の年末追加公演を2026年12月に開催する。夏に実現できなかった大都市会場での公演として、12月16日・17日の愛知・日本ガイシホール、12月22日・23日の大阪城ホール、12月28日・30日・31日の横浜アリーナの3会場・計7公演を追加した。追加分を含めると全国13カ所29公演となり、ソロとしては自身最大規模のアリーナツアーとなる。公演およびチケット受付の詳細は2026年秋頃に発表予定。",
+      "description": "桑田佳祐が、7月に開幕した「夏祭りツアー 2026」の年末追加公演を2026年12月に開催する。夏に実現できなかった大都市会場での公演として、12月16日・17日の愛知・日本ガイシホール、12月22日・23日の大阪城ホール、12月28日・30日・31日の横浜アリーナの3会場・計7公演を追加した。追加分を含めると全国13カ所29公演となり、ソロとしては自身最大規模のアリーナツアーとなる。開演は愛知・大阪公演が18時30分、横浜公演は12月28日18時30分・30日18時・31日21時30分で、大みそか公演は深夜公演のため18歳未満は入場できない。チケットはファンクラブ受付（10月30日～11月9日）に続き、プレイガイド受付が11月20日～26日に行われた。",
       "genres": [
         "J-POP"
       ],
       "image_url": null,
-      "source_url": "https://southernallstars.jp/news/detail/4028"
+      "source_url": "https://southernallstars.jp/news/detail/4028",
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-mega-shinnosuke-oneman-2026-20261218",
@@ -5889,7 +5895,7 @@
       ],
       "developer": "Mega Shinnosuke",
       "publisher": null,
-      "description": "福岡出身のシンガー・ソングライター、Mega Shinnosukeが2026年を締めくくるワンマン・ライヴを東京・恵比寿 The Garden Hallで開催する。12月18日の金曜日、開場18時・開演19時という進行で、前方指定席・後方スタンディングともに6,900円（ドリンク代別）の均一料金となっている。公式アプリ「MEGA CLUB」プレミアム会員先行とオフィシャル最速先行は8月5日19時から8月16日23時59分まで受け付けられ、受付窓口はイープラス。年明けからの全国ワンマン・ツアーに先立つ東京単独公演にあたる。",
+      "description": "福岡出身のシンガー・ソングライター、Mega Shinnosukeが2026年を締めくくるワンマン・ライヴを東京・恵比寿 The Garden Hallで開催する。12月18日の金曜日、開場18時・開演19時という進行で、前方指定席・後方スタンディングともに6,900円（ドリンク代別）の均一料金となっている。公式アプリ「MEGA CLUB」プレミアム会員先行とオフィシャル最速先行は8月5日19時から8月16日23時59分まで受け付けられ、受付窓口はイープラス。一般発売（先着）は11月15日10時から12月14日18時までイープラスで受け付けられている。年明けからの全国ワンマン・ツアーに先立つ東京単独公演にあたる。",
       "genres": [
         "J-POP",
         "オルタナティヴ"
@@ -5900,7 +5906,11 @@
       "presale_datetime": "2026-08-05T19:00:00+09:00",
       "presale_end_datetime": "2026-08-16T23:59:00+09:00",
       "presale_url": "https://eplus.jp/megashinnosuke/",
-      "general_sale": false
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-15T10:00:00+09:00",
+      "general_sale_end_datetime": "2026-12-14T18:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/megashinnosuke/",
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-city-garden-machida-20261219",
@@ -5915,7 +5925,7 @@
       ],
       "developer": null,
       "publisher": "DREAM BOY",
-      "description": "KEN THE 390が主宰するヒップホップ・フェスが、初めて東京・町田で開催される。会場は町田市民ホールで開場14:00・開演15:00、終演は20:00の予定。8月1日発表の第二弾出演者として般若とOCTPATHが加わり、RHYMESTER・梅田サイファー・KEN THE 390と合わせた5組が出演する。町田市とのコラボレーションにより町田市役所1・2階がフリーエリアとして開放される。一般発売は8月4日10:00開始で、A席8,800円からプレミアム指定席19,800円まで。",
+      "description": "KEN THE 390が主宰するヒップホップ・フェスが、初めて東京・町田で開催される。会場は町田市民ホールで開場14:00・開演15:00、終演は20:00の予定。8月1日発表の第二弾出演者として般若とOCTPATHが加わり、RHYMESTER・梅田サイファー・KEN THE 390と合わせた5組が出演する。町田市とのコラボレーションにより町田市役所1・2階がフリーエリアとして開放される。一般発売は8月4日10:00に始まり、イープラスでは予定枚数終了となっている。料金はA席8,800円からプレミアム指定席19,800円まで。",
       "genres": [
         "ヒップホップ",
         "フェス"
@@ -5934,9 +5944,10 @@
           ]
         }
       ],
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-08-04T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/citygarden-machida/"
+      "general_sale_url": "https://eplus.jp/citygarden-machida/",
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-murasaki-50th-anniversary-20261219",
@@ -5951,7 +5962,7 @@
       ],
       "developer": "紫（MURASAKI）",
       "publisher": "HOT STUFF PROMOTION",
-      "description": "沖縄が生んだ伝説的ハード・ロック・バンド、紫がメジャー・デビュー50周年を記念する単独公演を東京・恵比寿 The Garden Hallで行う。12月19日の土曜日、開場16時・開演17時という進行。ゲストには聖飢魔IIのデーモン閣下と、元LAZYで数々のアニメ主題歌を歌ってきた影山ヒロノブが名を連ねる。プレミアムシートやVIP指定席も用意され、オフィシャル先着先行は8月5日12時から8月30日23時59分まで受け付けられる。バンドを追ったドキュメンタリー映画の公開も控えている。",
+      "description": "沖縄が生んだ伝説的ハード・ロック・バンド、紫がメジャー・デビュー50周年を記念する単独公演を東京・恵比寿 The Garden Hallで行う。12月19日の土曜日、開場16時・開演17時という進行。ゲストには聖飢魔IIのデーモン閣下と、元LAZYで数々のアニメ主題歌を歌ってきた影山ヒロノブが名を連ねる。プレミアムシートやVIP指定席も用意され、オフィシャル先着先行は8月5日12時から8月30日23時59分まで受け付けられた。2023年1月にはバンドを追ったドキュメンタリー映画『紫 MURASAKI 伝説のロック・スピリッツ』が公開されている。",
       "genres": [
         "ハードロック",
         "沖縄",
@@ -5962,7 +5973,8 @@
       "presale": false,
       "presale_datetime": "2026-08-05T12:00:00+09:00",
       "presale_end_datetime": "2026-08-30T23:59:00+09:00",
-      "general_sale": false
+      "general_sale": false,
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-chevon-sanshasanyou-budokan-20261220",
@@ -8148,7 +8160,7 @@
       ],
       "developer": "絢香",
       "publisher": null,
-      "description": "デビュー20周年を迎えた絢香が9月から全国20公演で回ってきたホール・アリーナツアーのファイナルで、大阪城ホールと並ぶ2本のアリーナ公演のひとつ。11月29日（日）開場16:00・開演17:00、S席11,000円・A席9,900円（税込）。ファンクラブ先行と10月7日からのプレイガイド先着先行（A席のみ）に続き、10月31日（土）10時からチケットぴあ・イープラス・ローソンチケットで一般発売される。",
+      "description": "デビュー20周年を迎えた絢香が9月から全国20公演で回ってきたホール・アリーナツアーのファイナルで、大阪城ホールと並ぶ2本のアリーナ公演のひとつ。11月29日（日）開場16:00・開演17:00、S席11,000円・A席9,900円（税込）。ファンクラブ先行と10月7日からのプレイガイド先着先行（A席のみ）に続き、10月31日（土）10時からチケットぴあ・イープラス・ローソンチケットで一般発売された。",
       "genres": [
         "J-POP",
         "アリーナ公演",
@@ -8157,10 +8169,10 @@
       "image_url": null,
       "source_url": "https://www.sogotokyo.com/live_information/detail/2683",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-31T10:00:00+09:00",
-      "general_sale_url": "https://ticket.pia.jp/pia/ticketInformation.do?eventCd=2607416&rlsCd=001&lotRlsCd=",
-      "updated_at": "2026-10-28"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-11-30"
     },
     {
       "id": "ja-inoue-yoshio-by-mybest-toyota-arena-tokyo-20270407",
