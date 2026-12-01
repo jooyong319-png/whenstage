@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-01",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -11218,7 +11218,7 @@
       "timezone": "Asia/Seoul",
       "category": "fanmeeting",
       "platforms": [
-        "Korea University Hwajung Gymnasium, Seoul"
+        "Korea University, Seoul(Hwajung Gymnasium)"
       ],
       "developer": "Byeon Woo-seok",
       "publisher": "VARO Entertainment, PINN.ALIVE",
@@ -11236,7 +11236,110 @@
       "general_sale": false,
       "general_sale_datetime": "2026-12-08T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
-      "updated_at": "2026-11-24"
+      "updated_at": "2026-12-01",
+      "related_locale_ids": {
+        "ko": "ko-byeonwooseok-secret-library-encore-seoul-20261230"
+      }
+    },
+    {
+      "id": "en-mamamoo-4ward-finale-seoul-20270102",
+      "name": "MAMAMOO 2026 World Tour [4WARD] Finale in Seoul",
+      "release_date": "2027-01-02",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Ticketlink Live Arena)"
+      ],
+      "developer": "MAMAMOO",
+      "publisher": "RBW, Gemstone Live",
+      "description": "MAMAMOO close their full-group 4WARD world tour back home with two finale shows at Ticketlink Live Arena in Seoul's Olympic Park: January 2 at 5 p.m. and January 3 at 4 p.m. KST. Booking is on Melon Ticket. The fan club presale runs from November 30, 8 p.m. through December 3, and general sale opens December 4 at 8 p.m. KST. The notice lists no separate global sale date. Sound check seats cost 198,000 won, standing and reserved seats 176,000 won, with a limit of two tickets per show per person, ages 8 and up.",
+      "genres": [
+        "K-Pop",
+        "World Tour"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112616225373151787-f819-42e8-a3b1-6fb848e684a6.jpg",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+      "presale": true,
+      "presale_datetime": "2026-11-30T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-03T23:59:00+09:00",
+      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-04T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+      "related_locale_ids": {
+        "ko": "ko-mamamoo-4ward-finale-seoul-20270102"
+      },
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "en-plave-keep-it-manic-encore-seoul-20270122",
+      "name": "2026 PLAVE World Tour [KEEP IT MANIC] Encore in Seoul",
+      "release_date": "2027-01-22",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Gocheok Sky Dome, Seoul"
+      ],
+      "developer": "PLAVE",
+      "publisher": null,
+      "description": "Virtual idol group PLAVE return to Gocheok Sky Dome, their second time at the venue, for three encore nights of the KEEP IT MANIC world tour: January 22 at 7 p.m., January 23 at 6 p.m. and January 24 at 5 p.m. KST. Tickets are sold only through NOL, which links a global booking page on NOL World for overseas fans. The PLLI membership presale opens December 1 at 8 p.m. KST for that evening only, and general sale opens December 4 at 8 p.m. KST. VIP seats cost 198,000 won and general seats 154,000 won, ages 12 and up.",
+      "genres": [
+        "K-Pop",
+        "Virtual Idol",
+        "World Tour"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016784_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202611191523007",
+      "presale": true,
+      "presale_datetime": "2026-12-01T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-01T23:59:00+09:00",
+      "presale_url": "https://world.nol.com/en/ticket/products/26016784",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-04T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://world.nol.com/en/ticket/products/26016784",
+      "related_locale_ids": {
+        "ko": "ko-plave-keep-it-manic-encore-seoul-20270122"
+      },
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "en-super-junior-de-destival-incheon-20270109",
+      "name": "2027 SUPER JUNIOR-D&E Live Tour D&ESTIVAL: The 15/15 in Incheon",
+      "release_date": "2027-01-09",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Inspire Arena, Incheon"
+      ],
+      "developer": "SUPER JUNIOR-D&E",
+      "publisher": null,
+      "description": "Donghae and Eunhyuk mark 15 years as SUPER JUNIOR-D&E with the D&ESTIVAL: The 15/15 tour, opening with two shows at Inspire Arena (now billed as NAVER Arena at Inspire) on Yeongjong Island, Incheon: January 9 at 6 p.m. and January 10 at 4 p.m. KST. The fan club presale for official membership holders ran November 30. General sale opens December 2 at 8 p.m. KST on NOL, which links an international booking page on NOL World. VIP seats cost 198,000 won and regular seats 168,000 won; the show runs about 120 minutes, ages 7 and up.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016656_p.gif",
+      "source_url": "https://nol.yanolja.com/ticket/products/26016656",
+      "presale": false,
+      "presale_datetime": "2026-11-30T20:00:00+09:00",
+      "presale_end_datetime": "2026-11-30T23:59:00+09:00",
+      "presale_url": "https://world.nol.com/en/ticket/products/26016656",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-02T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://world.nol.com/en/ticket/products/26016656",
+      "related_locale_ids": {
+        "ko": "ko-superjunior-de-destival-incheon-20270109"
+      },
+      "updated_at": "2026-12-01"
     }
   ]
 }
