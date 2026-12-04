@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-04",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -4729,18 +4729,18 @@
       ],
       "developer": "공유",
       "publisher": "매니지먼트 숲",
-      "description": "배우 공유가 데뷔 26년 만에 처음 여는 아시아 팬미팅 투어 'The Long Take'의 마지막 도시로 11월 28일 서울 서대문구 연세대학교 신촌캠퍼스 대강당 무대에 오른다. 투어는 10월 4일 요코하마를 시작으로 방콕·자카르타·마카오·마닐라를 거쳐 서울로 이어지는 6개 도시 일정이며, 포문을 연 요코하마 공연은 전석 매진됐다. 서울 공연 티켓은 티켓링크에서 10월 27일 오후 8시 사전 인증을 마친 팬카페 회원 선예매, 29일 오후 8시 일반 예매로 열린다.",
+      "description": "배우 공유가 데뷔 26년 만에 처음 연 아시아 팬미팅 투어 'The Long Take'의 마지막 도시 무대가 11월 28일 서울 서대문구 연세대학교 신촌캠퍼스 대강당에 잡혔다. 투어는 10월 4일 요코하마를 시작으로 방콕·자카르타·마카오·마닐라를 거쳐 서울로 이어지는 6개 도시 일정이었으며, 포문을 연 요코하마 공연은 전석 매진됐다. 서울 공연 티켓은 티켓링크에서 10월 27일 오후 8시 사전 인증을 마친 팬카페 회원 선예매, 29일 오후 8시 일반 예매로 열렸다.",
       "genres": [
         "팬미팅",
         "배우"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gong_Yoo_in_2021_-_3.png",
       "source_url": "https://www.slist.kr/news/articleView.html?idxno=770788",
-      "presale": true,
-      "presale_datetime": "2026-10-27T20:00:00+09:00",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-29T20:00:00+09:00",
-      "updated_at": "2026-10-29",
+      "presale": false,
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "en": "en-gong-yoo-the-long-take-seoul-20261128"
       }
@@ -4802,7 +4802,7 @@
       "related_locale_ids": {
         "en": "en-khalid-always-summer-somewhere-seoul-20261205"
       },
-      "updated_at": "2026-10-29"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-yuuri-live-2026-seoul-20261205",
@@ -4831,7 +4831,7 @@
       "related_locale_ids": {
         "en": "en-yuuri-live-2026-incheon-20261205"
       },
-      "updated_at": "2026-10-29"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-slowdive-live-2026-seoul-20261208",
@@ -4865,7 +4865,7 @@
       "related_locale_ids": {
         "en": "en-slowdive-live-2026-seoul-20261208"
       },
-      "updated_at": "2026-10-29"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-domi-jdbeck-who-asked-seoul-20261212",
@@ -4880,7 +4880,7 @@
       ],
       "developer": "도미 앤 제이디 벡(DOMi & JD BECK)",
       "publisher": "엠피엠지·민트페이퍼",
-      "description": "그래미 후보에 오른 재즈 듀오 도미 앤 제이디 벡이 2026년 12월 12일 오후 7시 서울 중구 공감홀에서 첫 단독 내한공연 'WHO ASKED? TOUR DOMi & JD BECK LIVE IN SEOUL'을 연다. 프랑스 출신 키보디스트 도미와 미국 드러머 제이디 벡으로 구성된 팀으로, 2022년 데뷔작 'NOT TiGHT'으로 그래미 2개 부문 후보에 올랐고 방탄소년단 RM의 솔로 앨범에도 참여했다. 약 4년 만의 두 번째 정규 'WHO ASKED?' 발매 이후 도는 월드투어의 일환이며, 티켓은 8월 25일 오후 7시 NOL티켓에서 열린다.",
+      "description": "그래미 후보에 오른 재즈 듀오 도미 앤 제이디 벡이 2026년 12월 12일 오후 7시 서울 중구 공감홀에서 첫 단독 내한공연 'WHO ASKED? TOUR DOMi & JD BECK LIVE IN SEOUL'을 연다. 프랑스 출신 키보디스트 도미와 미국 드러머 제이디 벡으로 구성된 팀으로, 2022년 데뷔작 'NOT TiGHT'으로 그래미 2개 부문 후보에 올랐고 방탄소년단 RM의 솔로 앨범에도 참여했다. 약 4년 만의 두 번째 정규 'WHO ASKED?' 발매 이후 도는 월드투어의 일환이며, 티켓은 8월 25일 오후 7시 NOL티켓에서 열렸다.",
       "genres": [
         "재즈",
         "콘서트",
@@ -4891,11 +4891,11 @@
       "presale": false,
       "general_sale": true,
       "general_sale_datetime": "2026-08-25T19:00:00+09:00",
-      "general_sale_url": null,
+      "general_sale_url": "https://tickets.interpark.com/goods/26012221",
       "related_locale_ids": {
         "en": "en-domi-jd-beck-who-asked-seoul-20261212"
       },
-      "updated_at": "2026-10-29"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-leeseungchul-the-voice-incheon-20261212",
@@ -4960,7 +4960,7 @@
       "related_locale_ids": {
         "en": "en-wave-to-earth-the-pieces-tour-seoul-20261218"
       },
-      "updated_at": "2026-10-29"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-mumyeongjeonseol-busan-encore-20261231",
@@ -6171,7 +6171,7 @@
       ],
       "developer": "말콤 토드(Malcolm Todd)",
       "publisher": null,
-      "description": "미국 싱어송라이터 말콤 토드가 12월 2일 오후 8시 서울 영등포 명화라이브홀에서 첫 단독 내한공연을 연다. 'Do That Again Tour'의 서울 일정으로, 스탠딩과 지정석이 각각 12만1000원에 책정됐고 얼티밋·어쿠스틱·얼리 엔트리 VIP 등 패키지 상품도 별도로 판매된다. 관람 연령은 만 15세 이상이다. 아티스트 선예매는 9월 21일 낮 12시, 일반 예매는 9월 22일 낮 12시 NOL 티켓 단독으로 열린다.",
+      "description": "미국 싱어송라이터 말콤 토드가 12월 2일 오후 8시 서울 영등포 명화라이브홀에서 첫 단독 내한공연 일정을 잡았다. 'Do That Again Tour'의 서울 일정으로, 스탠딩과 지정석이 각각 12만1000원에 책정됐고 얼티밋·어쿠스틱·얼리 엔트리 VIP 등 패키지 상품도 별도로 판매됐다. 관람 연령은 만 15세 이상이었다. 아티스트 선예매는 9월 21일 낮 12시, 일반 예매는 9월 22일 낮 12시 NOL 티켓 단독으로 열렸다.",
       "genres": [
         "팝",
         "내한공연"
@@ -6179,17 +6179,17 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26013394_p.gif",
       "source_url": "https://tickets.interpark.com/goods/26013394",
       "presale": false,
-      "presale_datetime": "2026-09-21T12:00:00+09:00",
+      "presale_datetime": null,
       "presale_end_datetime": null,
-      "presale_url": "https://tickets.interpark.com/goods/26013394",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-22T12:00:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013394",
+      "general_sale_url": null,
       "related_locale_ids": {
         "en": "en-malcolm-todd-do-that-again-seoul-20261202"
       },
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-redoor-memory-seoul-20260926",
@@ -6482,7 +6482,7 @@
       ],
       "developer": "다이나믹 듀오(Dynamic Duo)",
       "publisher": null,
-      "description": "다이나믹 듀오가 11월 27일부터 29일까지 사흘간 서울 올림픽공원 올림픽홀에서 단독 콘서트 '가끔씩 오래 보자'를 연다. 정규 7집 수록곡 제목에서 출발해 2023년부터 해마다 이어온 브랜드 공연으로, 서울 공연은 3년 연속 전 회차 전석 매진을 기록했다. 올해는 서울에 이어 12월 부산과 대전까지 3개 도시를 도는 구성으로 규모를 키웠다. 일반 예매는 9월 29일 오후 8시 NOL 티켓에서 단독으로 열린다.",
+      "description": "다이나믹 듀오가 11월 27일부터 29일까지 사흘간 서울 올림픽공원 올림픽홀에서 단독 콘서트 '가끔씩 오래 보자' 일정을 잡았다. 정규 7집 수록곡 제목에서 출발해 2023년부터 해마다 이어온 브랜드 공연으로, 서울 공연은 3년 연속 전 회차 전석 매진을 기록했다. 올해는 서울에 이어 12월 부산과 대전까지 3개 도시를 도는 구성으로 규모를 키웠다. 일반 예매는 9월 29일 오후 8시 NOL 티켓에서 단독으로 열렸다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -6493,11 +6493,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-29T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013810",
-      "updated_at": "2026-10-29",
+      "general_sale_url": null,
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "en": "en-dynamic-duo-once-in-a-while-seoul-20261127"
       }
@@ -6921,7 +6921,7 @@
       ],
       "developer": "조용필 & 위대한탄생",
       "publisher": null,
-      "description": "'가왕' 조용필이 밴드 위대한탄생과 함께 11월 27일부터 29일까지 사흘간 서울 KSPO DOME에서 단독 콘서트를 연다. 27일 오후 7시, 28일 오후 6시, 29일 오후 5시에 각각 시작하며 공연 시간은 총 130분이다. 반세기가 넘는 활동 기간의 대표곡과 음악적 발자취를 한자리에서 정리하는 무대로 준비됐다. 티켓은 VIP석 17만6000원부터 A석 11만원까지 네 등급이며 9월 18일 오후 2시 예스24 티켓 단독 판매로 예매가 시작됐다.",
+      "description": "'가왕' 조용필이 밴드 위대한탄생과 함께 11월 27일부터 29일까지 사흘간 서울 KSPO DOME에서 단독 콘서트 일정을 잡았다. 27일 오후 7시, 28일 오후 6시, 29일 오후 5시에 각각 시작하는 일정이었고 공연 시간은 총 130분으로 안내됐다. 반세기가 넘는 활동 기간의 대표곡과 음악적 발자취를 한자리에서 정리하는 무대로 준비됐다. 티켓은 VIP석 17만6000원부터 A석 11만원까지 네 등급이며 9월 18일 오후 2시 예스24 티켓 단독 판매로 예매가 시작됐다.",
       "genres": [
         "K-POP",
         "록",
@@ -6933,11 +6933,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-18T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.yes24.com/Perf/60153",
-      "updated_at": "2026-10-29",
+      "general_sale_url": null,
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "en": "en-cho-yong-pil-great-birth-seoul-20261127"
       }
@@ -7990,7 +7990,7 @@
       ],
       "developer": "엔믹스(NMIXX)",
       "publisher": null,
-      "description": "엔믹스(NMIXX)가 첫 월드투어 'EPISODE 1: ZERO FRONTIER'의 마지막 무대를 인천 인스파이어 아레나에서 사흘간 꾸민다. 공연은 11월 27일(금) 오후 7시, 28일(토) 오후 5시, 29일(일) 오후 4시다. 티켓은 NOL 티켓(인터파크)에서 팬클럽 NSWER 4기 선예매가 10월 26일 오후 8시부터 11시 59분까지 회차당 1인 1매로 열렸고, 일반예매는 27일 오후 8시에 시작돼 전 회차 전석 매진됐다. 전석 지정석 15만4000원, 만 7세 이상 관람가이며 모바일 티켓으로만 입장한다.",
+      "description": "엔믹스(NMIXX)가 첫 월드투어 'EPISODE 1: ZERO FRONTIER'의 마지막 무대를 인천 인스파이어 아레나에서 사흘간 꾸미는 일정을 잡았다. 공연은 11월 27일(금) 오후 7시, 28일(토) 오후 5시, 29일(일) 오후 4시로 편성됐다. 티켓은 NOL 티켓(인터파크)에서 팬클럽 NSWER 4기 선예매가 10월 26일 오후 8시부터 11시 59분까지 회차당 1인 1매로 열렸고, 일반예매는 27일 오후 8시에 시작돼 전 회차 전석 매진됐다. 전석 지정석 15만4000원, 만 7세 이상 관람가이며 모바일 티켓으로만 입장하는 방식이었다.",
       "genres": [
         "K-POP",
         "콘서트"
@@ -7998,17 +7998,17 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26013946_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26013946",
       "presale": false,
-      "presale_datetime": "2026-10-26T20:00:00+09:00",
-      "presale_end_datetime": "2026-10-26T23:59:00+09:00",
-      "presale_url": "https://tickets.interpark.com/goods/26013946",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-27T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013946",
+      "general_sale_url": null,
       "related_locale_ids": {
         "en": "en-nmixx-zero-frontier-finale-incheon-20261127"
       },
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-billlie-the-heist-squad-fancon-seoul-20261115",
@@ -8136,11 +8136,11 @@
       "general_sale": true,
       "general_sale_datetime": "2026-10-07T20:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
+      "general_sale_url": "https://ticket.melon.com/performance/index.htm?prodId=213943",
       "related_locale_ids": {
         "en": "en-epik-high-2027-concert-seoul-20270122"
       },
-      "updated_at": "2026-10-22"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-bulnabang-monster-farm-seoul-20261223",
@@ -8155,7 +8155,7 @@
       ],
       "developer": "불나방스타쏘세지클럽",
       "publisher": "프라이빗커브",
-      "description": "밴드 불나방스타쏘세지클럽이 12월 23일(수) 오후 7시 30분 세종문화회관 S씨어터에서 연말 콘서트 '모여봐요 괴물의 농장'을 연다. 프라이빗커브의 '아름다운 싱어송라이터 시리즈 2026' 첫 라인업으로, 지난 6월 약 7년 만에 낸 신곡 '괴물쇼' 이후 처음 여는 연말 단독 무대다. 러닝타임은 80분, R석 7만7000원 전석 지정석이며 티켓은 10월 28일 낮 12시 멜론티켓과 세종문화티켓에서 동시에 열린다.",
+      "description": "밴드 불나방스타쏘세지클럽이 12월 23일(수) 오후 7시 30분 세종문화회관 S씨어터에서 연말 콘서트 '모여봐요 괴물의 농장'을 연다. 프라이빗커브의 '아름다운 싱어송라이터 시리즈 2026' 첫 라인업으로, 지난 6월 약 7년 만에 낸 신곡 '괴물쇼' 이후 처음 여는 연말 단독 무대다. 러닝타임은 80분, R석 7만7000원 전석 지정석이며 티켓은 10월 28일 낮 12시 멜론티켓과 세종문화티켓에서 동시에 열렸다.",
       "genres": [
         "밴드",
         "인디",
@@ -8171,7 +8171,7 @@
       "general_sale_datetime": "2026-10-28T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13108",
-      "updated_at": "2026-10-22"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-baekhyunjin-health-seoul-20261226",
@@ -8186,7 +8186,7 @@
       ],
       "developer": "백현진",
       "publisher": "프라이빗커브",
-      "description": "싱어송라이터이자 미술가 백현진이 12월 26일(토) 오후 7시와 27일(일) 오후 6시 이틀간 세종문화회관 S씨어터에서 연말 콘서트 '건강!'을 연다. 같은 극장에서 이어지는 프라이빗커브 '아름다운 싱어송라이터 시리즈 2026'의 두 번째 공연으로, 불나방스타쏘세지클럽(23일) 다음 주말에 열린다. R석 8만8000원 전석 지정석이고, 티켓은 10월 28일 오후 2시 멜론티켓과 세종문화티켓에서 예매할 수 있다.",
+      "description": "싱어송라이터이자 미술가 백현진이 12월 26일(토) 오후 7시와 27일(일) 오후 6시 이틀간 세종문화회관 S씨어터에서 연말 콘서트 '건강!'을 연다. 같은 극장에서 이어지는 프라이빗커브 '아름다운 싱어송라이터 시리즈 2026'의 두 번째 공연으로, 불나방스타쏘세지클럽(23일) 다음 주말에 열린다. R석 8만8000원 전석 지정석이고, 티켓 예매는 10월 28일 오후 2시 멜론티켓과 세종문화티켓에서 시작됐다.",
       "genres": [
         "싱어송라이터",
         "콘서트"
@@ -8201,7 +8201,7 @@
       "general_sale_datetime": "2026-10-28T14:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13109",
-      "updated_at": "2026-10-22"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "ko-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128",
@@ -8216,22 +8216,22 @@
       ],
       "developer": "에스파(aespa)",
       "publisher": "SM엔터테인먼트",
-      "description": "에스파(aespa)가 데뷔 6주년을 맞아 팬덤 MY와 만나는 팬미팅 'MY 보고싶다 ae가'를 11월 28일(토) 오후 6시와 29일(일) 오후 4시, 서울 고려대학교 화정체육관에서 두 차례 연다. 티켓은 멜론티켓 단독 판매로, 위버스 팬클럽 국내 선예매가 10월 27일 오후 8시, 글로벌 선예매가 28일 오후 8시에 열리고 일반예매는 29일 오후 8시에 시작한다. 전석 지정석 12만1000원, 회차당 1인 1매, 7세 이상 관람가이며 온라인 생중계 예매는 따로 공지된다.",
+      "description": "에스파(aespa)가 데뷔 6주년을 맞아 팬덤 MY와 만나는 팬미팅 'MY 보고싶다 ae가'를 11월 28일(토) 오후 6시와 29일(일) 오후 4시, 서울 고려대학교 화정체육관에서 두 차례 열기로 일정을 잡았다. 티켓은 멜론티켓 단독 판매로, 위버스 팬클럽 국내 선예매가 10월 27일 오후 8시, 글로벌 선예매가 28일 오후 8시에 열렸고 일반예매는 29일 오후 8시에 시작됐다. 전석 지정석 12만1000원, 회차당 1인 1매, 7세 이상 관람가였으며 온라인 생중계 예매는 따로 공지하기로 했다.",
       "genres": [
         "K-POP",
         "팬미팅"
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/10/2026102117065915d084d1-cd9e-41d0-b35a-b8ef780110da.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13116",
-      "presale": true,
-      "presale_datetime": "2026-10-27T20:00:00+09:00",
+      "presale": false,
+      "presale_datetime": null,
       "presale_end_datetime": null,
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13116",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-29T20:00:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13116",
-      "updated_at": "2026-10-29",
+      "general_sale_url": null,
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "en": "en-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128"
       }
