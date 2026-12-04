@@ -2,9 +2,34 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-11-25 | ← |
-| en | 2026-11-27 | |
+| ko | 2026-12-04 | |
+| en | 2026-11-27 | ← |
 | ja | 2026-11-30 | |
+
+---
+
+## 2026-12-04 · ko
+
+로테이션상 ko가 가장 오래된 점검일(2026-11-25)이라 선택. 대상 창: 2026-10-05 ~ 2027-02-02(오늘 ±60일), 창 안 항목 145건(끝난 것 81 / 예정 64). 코드는 손대지 않았고 `data/concerts.ko.json`만 수정(파일 상단 `last_updated` 2026-12-04). push 전 `validate-data.mjs` 통과(기존 en 설명 복사 묶음 경고만). 이번 회차는 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-04`.
+
+**트랙 A (졸업 처리) — 6건**
+- A-1/A-2 끝난 공연(11/27~12/2)의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 존재하는 예매 URL·datetime 필드 null) + description 시제 교정(새 사실 추가 없음, 진행 단정 대신 "일정을 잡았다/열렸다/안내됐다"): ko-dynamicduo-once-in-a-while-seoul-20261127(11/29 종료, NOL URL 잔존 — 12월 부산·대전 문장은 유지), ko-joyongpil-great-birth-seoul-20261127(11/29 종료, yes24 URL 잔존), ko-nmixx-zero-frontier-finale-incheon-20261127(11/29 종료 — 지난 회차 확인 건), ko-gongyoo-the-long-take-seoul-20261128(presale/general_sale=true 잔존), ko-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128(11/29 종료, 멜론 URL·플래그 잔존), ko-malcolmtodd-do-that-again-seoul-20261202
+- A-3: 끝난 항목 중 approx=true 없음(ko-postmalone은 창 밖으로 빠짐)
+- 확인 후 손대지 않음: jarasum·roykim-year-end·lisa·triples·txt·riize·bol4의 "예정" 매치는 과거 맥락 — 지난 회차 판단과 동일
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순)
+- ko-bulnabang-monster-farm-seoul-20261223 — 멜론 오픈공지 13108 생존, 공연일시 12/23(수) 19:30 일치. 티켓 오픈 문장 시제 교정
+- ko-baekhyunjin-health-seoul-20261226 — 멜론 오픈공지 13109 생존, 12/26(토) 19:00·12/27(일) 18:00 일치. 예매 문장 시제 교정
+- ko-epikhigh-2027-concert-seoul-20270122 — 멜론 상품 213943 '에픽하이 콘서트' 2027.01.22~24 KSPO DOME 확인, iMBC 기사와 일치. B-4로 `general_sale_url`(멜론 상품 페이지) 보강. source_url(tvreport)은 PC curl 403(봇 차단)이나 검색 색인에 정상 노출 — 유지
+- ko-khalid-always-summer-somewhere-goyang-20261205 — NOL 26009919 2026.12.05 일치, 취소 공지 없음. 변경 없음
+- ko-yuuri-live-2026-seoul-20261205 — NOL 26010352 2026.12.05~06 일치, 일간스포츠(11/15) 인천 인스파이어 아레나 개최 재확인. 변경 없음
+- ko-slowdive-live-2026-seoul-20261208 — NOL 26012276 2026.12.08 일치, 취소 공지 없음. 변경 없음
+- ko-domi-jdbeck-who-asked-seoul-20261212 — NOL 26012221 2026.12.12 일치. B-4로 `general_sale_url`(인터파크 상품 URL) 보강, 티켓 오픈 문장 시제 교정
+- ko-wavetoearth-seoul-20261219 — NOL 26012666 2026.12.18~20 일치. 변경 없음
+- B-3 링크: source/image/예매 URL 14개 — 13개 200, tvreport 1개 403(봇 차단, 위 참고). 취소·연기 공지 없음
+
+**남은 것**: 트랙 A 대기 없음(12/5 이후 끝나는 항목은 다음 회차). 트랙 B 다음 순번(10/29 묶음 남은 것): ko-parkjinyoung-wet-seoul-20261224, ko-hanroro-question-mark-incheon-20270102, ko-fujiikaze-prema-world-tour-seoul-20270109, ko-maroon5-live-in-korea-goyang-20270127, 그 다음 11/2 묶음(kanaboon·mumyeongjeonseol·kimjanghoon 12/5는 다음 회차엔 종료 — 졸업 처리로, leeseungyoon 12/11·byunjinsub 12/19)
+**리서처 참고(추가 안 함)**: 신규 미등록 공연 발견 없음. 지난 회차 ko-and2ble `release_date`(12/05 vs 실제 첫날 12/04) 건은 여전히 미해결 상태로 보임 — 운영자 판단 필요
 
 ---
 
