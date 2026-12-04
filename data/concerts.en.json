@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-04",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -10397,8 +10397,8 @@
     {
       "id": "en-nct-wish-into-the-wish-face-our-wish-seoul-20270115",
       "name": "NCT WISH 2nd Concert Tour 'INTO THE WISH : Face Our WISH' in Seoul",
-      "release_date": "2027-01-15",
-      "release_time": "18:00",
+      "release_date": "2027-01-14",
+      "release_time": "19:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "concert_tour",
@@ -10407,21 +10407,21 @@
       ],
       "developer": "NCT WISH",
       "publisher": "SM Entertainment, DREAM MAKER ENTERTAINMENT",
-      "description": "NCT WISH open their second concert tour, INTO THE WISH : Face Our WISH, with two nights at Gocheok Sky Dome in Seoul: January 15, 2027 at 6 p.m. KST and January 16 at 5 p.m. KST. It is the group's first time headlining the domed ballpark, and Seoul comes before Asian stops in Kaohsiung, Bangkok and Manila. Melon Ticket sells it: the NCTzen WISH membership presale runs November 2 at 8 p.m. KST on the domestic page and November 3 at 8 p.m. KST on the passport-verified global page, with general sale on November 4 at 8 p.m. KST. VIP seats (220,000 won, includes soundcheck) and general seats (165,000 won); ages 7 and up.",
+      "description": "NCT WISH open their second concert tour, INTO THE WISH : Face Our WISH, with three nights at Gocheok Sky Dome in Seoul: January 14, 2027 at 7 p.m. KST, January 15 at 6 p.m. and January 16 at 5 p.m. The Thursday show was added in late November after the original two dates sold out. It is the group's first time headlining the domed ballpark, ahead of Asian stops in Kaohsiung, Bangkok and Manila. For the added night, Melon Ticket ran the NCTzen WISH membership presale on December 2 (Korean page) and December 3 (passport-verified global page), and general sale opens December 4 at 8 p.m. KST. VIP seats cost 220,000 won including soundcheck, general seats 165,000 won; ages 7 and up.",
       "genres": [
         "K-Pop",
         "Concert"
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/10/20261016144124431fdf89-cf33-4d16-b26a-a586a49610f7.jpg",
-      "source_url": "https://www.soompi.com/article/1876986wpp/nct-wish-announces-stops-for-2nd-concert-tour-into-the-wish-face-our-wish",
-      "presale": true,
-      "presale_datetime": "2026-11-02T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-03T23:59:00+09:00",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
+      "presale": false,
+      "presale_datetime": "2026-12-03T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-03T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
       "general_sale": true,
-      "general_sale_datetime": "2026-11-04T20:00:00+09:00",
+      "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_url": "https://ticket.melon.com/performance/index.htm?prodId=214071",
-      "updated_at": "2026-10-27",
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "ko": "ko-nctwish-face-our-wish-seoul-20270115"
       }
@@ -10803,8 +10803,8 @@
     {
       "id": "en-hyukoh-33-tour-seoul-20270116",
       "name": "HYUKOH [33] TOUR - SEOUL",
-      "release_date": "2027-01-16",
-      "release_time": "18:00",
+      "release_date": "2027-01-15",
+      "release_time": "20:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "concert_tour",
@@ -10813,21 +10813,21 @@
       ],
       "developer": "HYUKOH",
       "publisher": "DOOROODOOROO Artist Company, Wonderrock",
-      "description": "HYUKOH opens its first solo world tour in about five years at Olympic Hall on Saturday, January 16, at 6 p.m. and Sunday, January 17, at 5 p.m. KST, ahead of the new full-length album '33'. Tickets go on sale exclusively through Melon Ticket on November 12 at 8 p.m. KST, priced from 132,000 won (A seats) to 154,000 won (standing and R seats). After Seoul the band heads to Taipei Music Center, Toyosu PIT in Tokyo, seven North American cities, London and Big Ears Festival.",
+      "description": "HYUKOH opens its first solo world tour in about five years with three nights at Olympic Hall in Seoul: Friday, January 15 at 8 p.m., Saturday, January 16 at 6 p.m. and Sunday, January 17 at 5 p.m. KST, ahead of the new full-length album '33'. The Friday show was added after the weekend dates sold out, with tickets opening exclusively on Melon Ticket on December 1 at 8 p.m. KST. Prices run from 132,000 won (A seats) to 154,000 won (standing and R seats). After Seoul the band heads to Taipei Music Center, Toyosu PIT in Tokyo, seven North American cities, London and Big Ears Festival.",
       "genres": [
         "Indie Rock",
         "Concert"
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261105181538bc8e3528-c310-463f-ac06-b454e5d75d4c.jpg",
-      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13227",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13379",
       "presale": false,
       "presale_datetime": null,
       "presale_url": null,
       "general_sale": true,
-      "general_sale_datetime": "2026-11-12T20:00:00+09:00",
+      "general_sale_datetime": "2026-12-01T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13227",
-      "updated_at": "2026-11-10",
+      "updated_at": "2026-12-04",
       "related_locale_ids": {
         "ko": "ko-hyukoh-33-tour-seoul-20270116"
       }
@@ -11089,8 +11089,8 @@
     {
       "id": "en-exo-kase-silent-city-fancon-seoul-20270109",
       "name": "EXO-KASE Fancon Tour – SILENT CITY in SEOUL",
-      "release_date": "2027-01-09",
-      "release_time": "18:00",
+      "release_date": "2027-01-08",
+      "release_time": "19:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "fanmeeting",
@@ -11099,24 +11099,24 @@
       ],
       "developer": "EXO-KASE",
       "publisher": "SM Entertainment",
-      "description": "EXO-KASE, the new unit of EXO's Kai and Sehun, opens its first fan-concert tour, SILENT CITY, at Korea University's Hwajeong Gymnasium in Seoul with two shows: Saturday, January 9, 2027 at 6 p.m. KST and Sunday, January 10 at 5 p.m. KST. Seoul is the first of eight Asian stops, followed by Kuala Lumpur, Macau, Jakarta, Tokyo, Bangkok, Taipei and Manila. Overseas fans buy through Melon Ticket Global with an overseas-issued card: EXO-L members verified on Weverse get a global presale on November 24 at 8 p.m. KST (one day after the Korean-page presale), and general sale opens November 25 at 8 p.m. KST. Fan club verification for the global page runs until November 24 at 11:59 p.m. KST. Seats cost 165,000 won (VIP) or 143,000 won, two tickets per person per show, ages 7 and up.",
+      "description": "EXO-KASE, the unit of EXO's Kai and Sehun, opens its first fan-concert tour, SILENT CITY, with three shows at Korea University's Hwajeong Gymnasium in Seoul: Friday, January 8, 2027 at 7 p.m. KST, Saturday, January 9 at 6 p.m. and Sunday, January 10 at 5 p.m. The Friday show was added after the first two sold out. Seoul is the first of eight Asian stops, followed by Kuala Lumpur, Macau, Jakarta, Tokyo, Bangkok, Taipei and Manila. Overseas fans buy through Melon Ticket Global with an overseas-issued card; for the added show the EXO-L global presale ran December 2 at 7 p.m. KST and general sale opened December 3 at 7 p.m. KST. Seats cost 165,000 won (VIP) or 143,000 won, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Fan Meeting"
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611131048559733f470-b56d-4294-a0c3-6fc3d2d07410.jpg",
-      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13280",
-      "presale": true,
-      "presale_datetime": "2026-11-24T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-24T23:59:00+09:00",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
+      "presale": false,
+      "presale_datetime": "2026-12-02T19:00:00+09:00",
+      "presale_end_datetime": "2026-12-02T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": false,
-      "general_sale_datetime": "2026-11-25T20:00:00+09:00",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-03T19:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
       "related_locale_ids": {
         "ko": "ko-exo-kase-silent-city-fancon-seoul-20270109"
       },
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "en-exo-kase-waking-up-the-city-20261201",
@@ -11340,6 +11340,58 @@
         "ko": "ko-superjunior-de-destival-incheon-20270109"
       },
       "updated_at": "2026-12-01"
+    },
+    {
+      "id": "en-stray-kids-run-it-seoul-special-20270101",
+      "name": "Stray Kids World Tour <RUN IT SEOUL SPECIAL>",
+      "release_date": "2027-01-01",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Gocheok Sky Dome, Seoul"
+      ],
+      "developer": "Stray Kids",
+      "publisher": "JYP Entertainment",
+      "description": "Stray Kids start 2027 with RUN IT SEOUL SPECIAL, two shows at Gocheok Sky Dome in Seoul on January 1 and 2, 2027, a home-crowd special within the RUN IT world tour that opened at KSPO Dome last summer. JYP Entertainment announced the dates on November 24. The STAY fan club presale is scheduled for December 7 and 8 KST, with general sale on December 9. Exact sale times, start times and the ticketing site were still to be posted on the group's official channels, so check those before setting an alarm.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202611250900007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "en-akmu-paradise-of-rumors-encore-goyang-20270102",
+      "name": "2026 AKMU Concert <Paradise of Rumors> Encore - Goyang",
+      "release_date": "2027-01-02",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KINTEX, Goyang(Hall 1)"
+      ],
+      "developer": "AKMU",
+      "publisher": null,
+      "description": "Sibling duo AKMU bring Paradise of Rumors back for a two-day encore in Hall 1 of KINTEX in Goyang, just northwest of Seoul, on January 2 and 3, 2027. The encore follows the October run at KSPO Dome and a regional tour, and moves the show into a larger exhibition-hall setting. Tickets were handled by YES24 Ticket in November, beginning with a fan club presale, so availability now depends on resale returns and any cancellations on that site. Start times were not confirmed in the reports checked.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202611051510007",
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-04"
     }
   ]
 }
