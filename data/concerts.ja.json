@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-05",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -9029,6 +9029,305 @@
       "image_url": "https://www.mari-hamada.com/special/2027live/banner.jpg",
       "description": "大阪から18日後、2027年2月28日（日）に東京ガーデンシアターで開かれる浜田麻里の記念公演。開場17:00／開演18:00で、主催はウドー音楽事務所、後援はJVCケンウッド・ビクターエンタテインメント。先行はファンクラブ「MARI FAMILY」優先予約、『INCLINATION Ⅳ』封入シリアルによるCD先行、ウドー・メンバーズ先行の3段階で行われ、バルコニー（3〜5階）はS席扱い。公式サイトでは全公演完売と告知されている。",
       "source_url": "https://www.udo.jp/shows/MariHamada27"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-18T14:00:00+09:00",
+      "presale_end_datetime": "2026-12-06T23:59:00+09:00",
+      "presale_url": "https://smtown-official.jp/news/detail.php?nid=L06tD2wOb9Y=",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-05",
+      "id": "ja-taeyeon-fly-in-tokyo-keio-arena-20270417",
+      "name": "TAEYEON CONCERT - F.L.Y. in Tokyo",
+      "release_date": "2027-04-17",
+      "release_time": "18:00",
+      "category": "concert_tour",
+      "platforms": [
+        "京王アリーナTOKYO"
+      ],
+      "developer": "TAEYEON",
+      "publisher": null,
+      "genres": [
+        "K-POP",
+        "来日公演"
+      ],
+      "image_url": "https://fcdn2.smtown-official.jp/files/images/2213_633f5a416e9df6a9798d6fa96682613e.jpg",
+      "description": "少女時代のテヨンが2027年1月のソウル公演から始まるアジアツアー「TAEYEON CONCERT - F.L.Y.」の日本公演として、京王アリーナTOKYOで2日間のステージに立つ。4月17日（土）は17:00開場／18:00開演、18日（日）は15:00開場／16:00開演。全席指定15,800円で、5,000円を加えたプレミアムシートも用意される。少女時代日本オフィシャルSNS先行とSMTOWN OFFICIAL JAPAN先行の抽選受付は12月6日23:59まで、当落発表は12月11日20:00予定。",
+      "source_url": "https://smtown-official.jp/news/detail.php?nid=L06tD2wOb9Y="
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-12-04T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/mogwai/",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-19T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/mogwai/",
+      "updated_at": "2026-12-05",
+      "id": "ja-mogwai-30-tokyo-sgc-hall-ariake-20270326",
+      "name": "MOGWAI/30 東京特別公演",
+      "release_date": "2027-03-26",
+      "release_time": "19:00",
+      "category": "concert_tour",
+      "platforms": [
+        "SGC HALL ARIAKE（東京・有明）"
+      ],
+      "developer": "Mogwai",
+      "publisher": "SMASH",
+      "genres": [
+        "ポストロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://cdn.fujirockfestival.com/smash/tour/SUGXqPyFifhT0xWrBfMgqp5X50OmvQXjLsUoSiPh.jpg",
+      "description": "グラスゴーのポストロック・バンド、モグワイが結成30周年を記念した来日公演を2027年3月26日（金）にSGCホール有明で一夜限り開催する。開場18:00／開演19:00で、アリーナ・スタンディングとスタンド指定席はいずれも前売12,000円。イープラスのオフィシャル先行（先着）が12月4日17:00から13日まで、SMASH friends優先予約が12月11日から14日まで行われ、一般発売は12月19日10:00からイープラス・ぴあ・ローソンチケットで。未就学児は入場不可。",
+      "source_url": "https://mikiki.tokyo.jp/articles/-/46870"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-24T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-06T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/converge/",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-12T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/converge/",
+      "updated_at": "2026-12-05",
+      "id": "ja-converge-japan-tour-2027-osaka-20270113",
+      "name": "CONVERGE JAPAN TOUR 2027 大阪公演",
+      "release_date": "2027-01-13",
+      "release_time": "18:40",
+      "category": "concert_tour",
+      "platforms": [
+        "Yogibo META VALLEY"
+      ],
+      "developer": "Converge",
+      "publisher": "SMASH",
+      "genres": [
+        "ハードコア",
+        "メタル",
+        "来日公演"
+      ],
+      "image_url": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+      "description": "米ボストンのハードコア・バンド、コンヴァージによる東名阪ツアー。大阪公演は2027年1月13日（水）、なんばEKIKAN内のYogibo META VALLEYでツアーの幕を開ける。ゲストはVMO a.k.a Violent Magic Orchestraと、ハンガリー出身のドラマー、バラージュ・パンディ。問い合わせはSMASH WEST。開場18:00／開演18:40、スタンディング前売9,000円（ドリンク代別）。一般発売は12月12日10:00から。",
+      "source_url": "https://smash-jpn.com/live/?id=4822"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-24T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-06T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/converge/",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-12T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/converge/",
+      "updated_at": "2026-12-05",
+      "id": "ja-converge-japan-tour-2027-nagoya-20270114",
+      "name": "CONVERGE JAPAN TOUR 2027 名古屋公演",
+      "release_date": "2027-01-14",
+      "release_time": "18:40",
+      "category": "concert_tour",
+      "platforms": [
+        "NAGOYA CLUB QUATTRO"
+      ],
+      "developer": "Converge",
+      "publisher": "SMASH",
+      "genres": [
+        "ハードコア",
+        "メタル",
+        "来日公演"
+      ],
+      "image_url": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+      "description": "米ボストンのハードコア・バンド、コンヴァージによる東名阪ツアー。名古屋公演は2027年1月14日（木）、名古屋パルコ東館8階のNAGOYA CLUB QUATTROで行われる中日。ゲストには日本のグラインドコアの古参UNHOLY GRAVEと、バラージュ・パンディが名を連ねる。開場18:00／開演18:40、スタンディング前売9,000円（ドリンク代別）。一般発売は12月12日10:00から。",
+      "source_url": "https://smash-jpn.com/live/?id=4822"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-24T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-06T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/converge/",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-12T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/converge/",
+      "updated_at": "2026-12-05",
+      "id": "ja-converge-japan-tour-2027-tokyo-20270115",
+      "name": "CONVERGE JAPAN TOUR 2027 東京公演",
+      "release_date": "2027-01-15",
+      "release_time": "18:40",
+      "category": "concert_tour",
+      "platforms": [
+        "LIQUIDROOM（東京・恵比寿）"
+      ],
+      "developer": "Converge",
+      "publisher": "SMASH",
+      "genres": [
+        "ハードコア",
+        "メタル",
+        "来日公演"
+      ],
+      "image_url": "https://cdn.fujirockfestival.com/smash/tour/LA4dhBNtyCYmqmIDRW2asYQYZRiTqRFF6HjCWnhf.jpg",
+      "description": "米ボストンのハードコア・バンド、コンヴァージによる東名阪ツアー。東京公演は2027年1月15日（金）、恵比寿LIQUIDROOMでの最終日。ゲストはkamomekamome、MERZBOWとバラージュ・パンディのデュオ、gejiの3組で、3都市のうち最も多い顔ぶれとなる。開場18:00／開演18:40、スタンディング前売9,000円（ドリンク代別）。一般発売は12月12日10:00から。",
+      "source_url": "https://smash-jpn.com/live/?id=4822"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-26T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://diskgarage.com/sp/yes2027/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-02-06T10:00:00+09:00",
+      "general_sale_url": "https://diskgarage.com/sp/yes2027/",
+      "updated_at": "2026-12-05",
+      "category": "concert_tour",
+      "developer": "YES",
+      "genres": [
+        "プログレッシブ・ロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://diskgarage.com/sp/yes2027/img/about/yes.jpg",
+      "source_url": "https://amass.jp/193241/",
+      "id": "ja-yes-fragile-japan-tour-2027-tokyo-kanadevia-20270527",
+      "name": "YES：THE FRAGILE JAPAN TOUR 2027 東京公演",
+      "release_date": "2027-05-27",
+      "release_time": "19:00",
+      "platforms": [
+        "Kanadevia Hall"
+      ],
+      "publisher": "J-WAVE／BAYFM78",
+      "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。ツアーは2027年5月27日（木）・28日（金）の2日間、Kanadevia Hall（旧TOKYO DOME CITY HALL）で開幕し、両日とも開場18:00／開演19:00。入場時にドリンク代500円が別途必要。主催はJ-WAVE／BAYFM78。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-26T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://diskgarage.com/sp/yes2027/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-02-06T10:00:00+09:00",
+      "general_sale_url": "https://diskgarage.com/sp/yes2027/",
+      "updated_at": "2026-12-05",
+      "category": "concert_tour",
+      "developer": "YES",
+      "genres": [
+        "プログレッシブ・ロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://diskgarage.com/sp/yes2027/img/about/yes.jpg",
+      "source_url": "https://amass.jp/193241/",
+      "id": "ja-yes-fragile-japan-tour-2027-hiroshima-20270530",
+      "name": "YES：THE FRAGILE JAPAN TOUR 2027 広島公演",
+      "release_date": "2027-05-30",
+      "release_time": "17:00",
+      "platforms": [
+        "広島上野学園ホール"
+      ],
+      "publisher": "広島エフエム",
+      "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。広島公演は2027年5月30日（日）、広島上野学園ホールで開場16:00／開演17:00と、ツアーで唯一の夕方開演。当初予定されていたJMSアステールプラザから会場を移しての開催で、主催は広島エフエム。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-26T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://diskgarage.com/sp/yes2027/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-02-06T10:00:00+09:00",
+      "general_sale_url": "https://diskgarage.com/sp/yes2027/",
+      "updated_at": "2026-12-05",
+      "category": "concert_tour",
+      "developer": "YES",
+      "genres": [
+        "プログレッシブ・ロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://diskgarage.com/sp/yes2027/img/about/yes.jpg",
+      "source_url": "https://amass.jp/193241/",
+      "id": "ja-yes-fragile-japan-tour-2027-osaka-20270601",
+      "name": "YES：THE FRAGILE JAPAN TOUR 2027 大阪公演",
+      "release_date": "2027-06-01",
+      "release_time": "19:00",
+      "platforms": [
+        "フェスティバルホール（大阪）"
+      ],
+      "publisher": "リバティ・コンサーツ",
+      "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。大阪公演は2027年6月1日（火）、フェスティバルホールで開場18:00／開演19:00。延期前の2026年ツアーでは初日を飾るはずだった会場で、振替後も同じホールで行われる。主催はリバティ・コンサーツ。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-26T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://diskgarage.com/sp/yes2027/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-02-06T10:00:00+09:00",
+      "general_sale_url": "https://diskgarage.com/sp/yes2027/",
+      "updated_at": "2026-12-05",
+      "category": "concert_tour",
+      "developer": "YES",
+      "genres": [
+        "プログレッシブ・ロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://diskgarage.com/sp/yes2027/img/about/yes.jpg",
+      "source_url": "https://amass.jp/193241/",
+      "id": "ja-yes-fragile-japan-tour-2027-aichi-20270602",
+      "name": "YES：THE FRAGILE JAPAN TOUR 2027 愛知公演",
+      "release_date": "2027-06-02",
+      "release_time": "19:00",
+      "platforms": [
+        "COMTEC PORTBASE（名古屋）"
+      ],
+      "publisher": "CBCテレビ",
+      "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。愛知公演は2027年6月2日（水）、名古屋・COMTEC PORTBASEで開場18:00／開演19:00。入場時にドリンク代600円が必要で、車椅子席（S席料金）は一般発売後にCBCテレビ事業部で受け付ける。主催はCBCテレビ。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "presale": true,
+      "presale_datetime": "2026-11-26T17:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://diskgarage.com/sp/yes2027/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-02-06T10:00:00+09:00",
+      "general_sale_url": "https://diskgarage.com/sp/yes2027/",
+      "updated_at": "2026-12-05",
+      "category": "concert_tour",
+      "developer": "YES",
+      "genres": [
+        "プログレッシブ・ロック",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://diskgarage.com/sp/yes2027/img/about/yes.jpg",
+      "source_url": "https://amass.jp/193241/",
+      "id": "ja-yes-fragile-japan-tour-2027-tachikawa-20270604",
+      "name": "YES：THE FRAGILE JAPAN TOUR 2027 立川公演",
+      "release_date": "2027-06-04",
+      "release_time": "19:00",
+      "platforms": [
+        "TACHIKAWA STAGE GARDEN（立川）"
+      ],
+      "publisher": "J-WAVE／BAYFM78",
+      "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。ツアー最終公演は2027年6月4日（金）、東京・立川ステージガーデンで開場18:00／開演19:00。延期前は昭和女子大学人見記念講堂での3日間が予定されていた東京公演のうち、立川での1日がツアーを締めくくる。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
     }
   ]
 }
