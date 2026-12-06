@@ -24,7 +24,8 @@ const nextConfig = {
    * **엣지가 응답을 보관하지 못해** 모든 요청이 프리렌더 저장소까지 내려간다.
    * `/ko`만 가끔 `HIT`이고 상세·목록은 전부 `PRERENDER`였다.
    *
-   * 이 사이트는 **배포할 때만 내용이 바뀌는 완전 정적 사이트**다(SSG + dynamicParams=false).
+   * 상세·목록은 배포할 때 내용이 바뀌는 정적 페이지다(SSG + dynamicParams=false).
+   * 로케일 홈은 날짜 의존 상태를 1시간 ISR로 갱신하므로 아래 공통 캐시에서 제외한다.
    * 리서처가 데이터를 갱신하면 push → 재배포가 일어나고, 배포는 엣지 캐시를 갈아엎는다.
    * 따라서 엣지에 오래 두어도 낡은 내용이 나갈 수 없다.
    *
@@ -57,7 +58,8 @@ const nextConfig = {
       },
       {
         // `_next/static`(불변 자산)과 API는 Next·Vercel이 알아서 처리하므로 건드리지 않는다.
-        source: '/((?!_next/static|_next/image|api).*)',
+        // /ko·/en·/ja(및 후행 슬래시)는 page.tsx의 ISR 캐시 정책을 그대로 사용한다.
+        source: '/((?!_next/static|_next/image|api|(?:ko|en|ja)/?$).*)',
         headers: [
           {
             key: 'Cache-Control',

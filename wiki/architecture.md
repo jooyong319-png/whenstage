@@ -1,5 +1,11 @@
 # 아키텍처
 
+## 2026-10-24 홈 갱신 구조 보강
+로케일 홈 `/ko`·`/en`·`/ja`는 `page.tsx`의 `revalidate = 3600`으로 요청 기반 ISR을 사용한다.
+`next.config.js`의 24시간 공통 캐시 대상에서 홈을 제외했다. 다른 상세·목록은 기존 방식 유지.
+클라이언트 마운트 후 날짜 갱신은 유지하되, 초기 HTML도 배포 사이에 재생성한다.
+매시간 정각 실행·최신성 보장은 아니며, 실제 배포 후 재생성과 ISR 비용 확인이 남아 있다. 상세: [[seo-recovery]].
+
 ## gcalen에서 그대로 재사용한 것
 - Next.js 14 App Router SSG 구조, `app/(locale)/[lang]/...` 병렬 다국어 라우팅(ko/en/ja 완전 대칭)
 - 캘린더/리스트 뷰(`CalendarView`, `ListView`, `GameRow`, `GameModal`)

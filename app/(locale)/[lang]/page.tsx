@@ -12,6 +12,11 @@ interface Props {
   params: Promise<{ lang: string }>;
 }
 
+// 홈의 오늘·D-day·예매 상태는 배포 없이도 갱신되어야 한다.
+// 1시간이 지난 뒤 요청이 오면 백그라운드에서 HTML을 재생성한다.
+// next.config.js의 24시간 공통 캐시에서는 홈을 제외해 Next의 ISR 정책을 따른다.
+export const revalidate = 3600;
+
 function isLocale(v: string): v is Locale {
   return (LOCALES as string[]).includes(v);
 }

@@ -923,3 +923,5 @@ web_fetch로 안 보인다 → Claude in Chrome"이라고 썼는데 리서처 �
 - 엣지 캐시 설정(`next.config.js` headers)과 `dynamicParams = false`는 그대로 동작함을 응답 헤더로 확인했다.
   없는 주소(404)는 이제 `no-store`로 나가 엣지에 쌓이지 않는다.
 - Edge Runtime을 쓰던 `app/api/asset/og-image`·`app-icon`은 같은 날 nodejs로 옮겼다(폰트를 `assets/fonts`에서 직접 읽어 넘긴다). 로컬 Windows에서 500이 나면 폰트 경로부터 볼 것.
+## 2026-10-24 — 날짜 의존 홈만 1시간 ISR
+로케일 홈에 `revalidate = 3600`을 두고 24시간 공통 캐시에서 제외했다. 전체 SSR 전환 대신 홈 3개만 요청 기반 재생성하여 비용 범위를 제한한다. 마운트 후 날짜 갱신은 유지한다. ISR은 정각 cron이나 1시간 최신성 보장이 아니다. 배포 후 응답·재생성·사용량 확인이 필요하다. 조사와 검증 한계: [[seo-recovery]].
