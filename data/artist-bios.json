@@ -1537,6 +1537,18 @@
         "agency": "바로엔터테인먼트",
         "members": "솔로",
         "debut": null
+      },
+      "라포엠": {
+        "text": "라포엠(LA POEM)은 JTBC 크로스오버 오디션 '팬텀싱어3'에서 결성돼 2020년 7월 3일 최종 우승을 차지한 4인조 크로스오버 그룹이다. 테너 유채훈·박기훈, 바리톤 정민성, 카운터테너 최성훈이 모였으며, 클래식 발성을 바탕으로 가곡·칸초네·대중가요를 아우르는 무대를 선보인다. 2020년 첫 미니앨범 'Scene#1'을 발표했고, 오케스트라와 함께하는 공연 브랜드 '라포엠 심포니'를 이어 오고 있다.",
+        "agency": "드라마하우스 스튜디오",
+        "members": "4인조",
+        "debut": "2020.07.03"
+      },
+      "슈퍼주니어-D&E": {
+        "text": "슈퍼주니어-D&E는 슈퍼주니어 멤버 동해와 은혁이 2011년 12월 16일 디지털 싱글 '떴다 오빠'로 출발한 유닛이다. 일본에서 앨범과 투어로 먼저 입지를 다졌고, 2015년 첫 한국 미니앨범 'The Beat Goes On'을 냈다. 2023년 두 사람이 공동대표로 오드엔터테인먼트를 세워 유닛 활동을 이어 가고 있으며, 슈퍼주니어 완전체 활동은 SM엔터테인먼트에서 계속한다.",
+        "agency": "오드엔터테인먼트",
+        "members": "2인조",
+        "debut": "2011.12.16"
       }
     },
     "en": {
@@ -3705,6 +3717,24 @@
         "agency": null,
         "members": null,
         "debut": null
+      },
+      "PLAVE": {
+        "text": "PLAVE is a five-member virtual boy group formed by Seoul-based studio VLAST, made up of Yejun, Noah, Bamby, Eunho and Hamin. They debuted on March 12, 2023 with the single album Asterum, and the members take part in writing, composing and choreographing their own material, performing through real-time motion capture. In March 2024 'Way 4 Luv' made them the first virtual group to win a Korean music show, and in November 2025 they sold out two nights at Seoul's Gocheok Sky Dome.",
+        "agency": "VLAST",
+        "members": "5 members",
+        "debut": "2023-03-12"
+      },
+      "SUPER JUNIOR-D&E": {
+        "text": "SUPER JUNIOR-D&E is the duo of Super Junior members Donghae and Eunhyuk, who first released music as a unit with the digital single 'Oppa, Oppa' on December 16, 2011. They built much of their early following in Japan through Japanese albums and tours, including Nippon Budokan shows in 2014, before releasing their first Korean EP, The Beat Goes On, in 2015. In 2023 the pair founded their own agency, ODE Entertainment, as co-CEOs, while group activities with Super Junior remain with SM Entertainment.",
+        "agency": "ODE Entertainment",
+        "members": "Duo",
+        "debut": "2011-12-16"
+      },
+      "Stray Kids": {
+        "text": "Stray Kids is an eight-member boy group under JYP Entertainment: Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin and I.N. They debuted on March 25, 2018, and stand out for self-production, with the in-house unit 3RACHA (Bang Chan, Changbin and Han) writing and producing most of their music. Known for a loud, genre-mixing sound, they have grown into one of K-pop's biggest touring acts.",
+        "agency": "JYP Entertainment",
+        "members": "8 members",
+        "debut": "2018-03-25"
       }
     },
     "ja": {
@@ -5189,6 +5219,30 @@
         "agency": null,
         "members": "ソロ",
         "debut": "1983"
+      },
+      "TAEYEON": {
+        "text": "TAEYEON（テヨン）は2007年8月に少女時代のリーダー兼メインボーカルとしてデビューし、2015年10月にミニアルバム『I』でソロデビューした。表題曲「I」をはじめ「Rain」「Fine」「Four Seasons」「INVU」など多くのヒット曲を持ち、韓国を代表する女性ソロ歌手の一人とされる。日本では2018年のデジタルシングル「Stay」でデビューし、2019年に初の日本ツアー「~Signal~」を行った。",
+        "agency": "SM Entertainment",
+        "members": "ソロ",
+        "debut": "2015年10月（ソロ）"
+      },
+      "Mogwai": {
+        "text": "Mogwai（モグワイ）は1995年にスコットランド・グラスゴーで結成されたポストロック・バンドで、スチュアート・ブレイスウェイト、ドミニク・エイチソン、マーティン・ブロック、バリー・バーンズの4人で活動している。1997年のデビュー・アルバム『Mogwai Young Team』以来、轟音と静寂を行き来するインストゥルメンタル主体のサウンドで知られる。2021年の『As the Love Continues』で初の全英アルバム・チャート1位を獲得したほか、仏ドラマ『レ・ルヴナン』のサウンドトラックも手がけた。",
+        "agency": "Rock Action Records",
+        "members": "4人組",
+        "debut": "1995年結成"
+      },
+      "Converge": {
+        "text": "Converge（コンヴァージ）は1990年に米マサチューセッツ州セーラムで結成されたハードコア/メタルコア・バンド。ジェイコブ・バノン（Vo）、カート・バロウ（G）、ネイト・ニュートン（B）、ベン・コラー（Dr）の4人で、カオティックで激しい展開を持つサウンドは後続のバンドに大きな影響を与えた。2001年の『Jane Doe』は代表作として高く評価されている。",
+        "agency": "Epitaph / Deathwish",
+        "members": "4人組",
+        "debut": "1990年結成"
+      },
+      "YES": {
+        "text": "YES（イエス）は1968年にロンドンで結成されたプログレッシヴ・ロック・バンド。ジョン・アンダーソンやクリス・スクワイアらによって始まり、1971年の『こわれもの（Fragile）』とシングル「ラウンドアバウト」、1972年の『危機（Close to the Edge）』でプログレの代表格となった。1983年の『90125（ロンリー・ハート）』はバンド最大のヒット作で、2017年にはロックの殿堂入りを果たした。現在はスティーヴ・ハウ、ジェフ・ダウンズらの5人編成で活動している。",
+        "agency": null,
+        "members": "5人組",
+        "debut": "1968年結成"
       }
     }
   }
