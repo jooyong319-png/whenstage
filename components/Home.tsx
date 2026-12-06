@@ -54,6 +54,20 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
   const wishlist = useWishlist();
   const wishFilter = useWishlistFilter(); // 위시만 보기 토글 — 본문 상단행 ★(§F)
   const wishlistOnly = wishFilter.on;
+  const wishToggleRef = useRef<HTMLButtonElement>(null);
+  const emptyWishlist = wishlistOnly && !initialGames.some(game => wishlist.has(game.id));
+  const wishlistCopy = lang === 'en'
+    ? { title: 'No saved events in this region yet', description: 'Open an event and choose Favorite to find it here.', active: 'Showing saved events only', reset: 'View all events' }
+    : lang === 'ja'
+      ? { title: 'この地域のお気に入りはまだありません', description: '公演の詳細で「お気に入り」を押すと、ここで確認できます。', active: 'お気に入りのみ表示中', reset: 'すべての予定を見る' }
+      : { title: '이 지역에 찜한 공연이 아직 없어요', description: '공연 상세에서 찜하기를 누르면 여기서 모아볼 수 있어요.', active: '찜한 일정만 보고 있어요', reset: '전체 일정 보기' };
+  const showAllEvents = () => {
+    if (wishlistOnly) wishFilter.toggle();
+    setFilters(f => ({ ...f, search: '', category: null, platform: null, days: -1 }));
+    const month = new Date(now); month.setDate(1); setCalendarCursor(month);
+    wishToggleRef.current?.focus();
+  };
+
 
   // mount 직후 1회: 실제 현재 시각/이번 달로 교체 (하이드레이션 이후라 에러 아님)
   useEffect(() => {
@@ -213,15 +227,10 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
   return (
     <ServerNowProvider value={serverNow}>
     <div className={styles.home}>
-      <HeroSpotlight
-        slides={heroSlides}
-        cardImages={cardImages}
-        tickerItems={tickerItems}
-        now={now}
-        lang={lang}
-        heroTitle={ui.heroTitle}
-        heroSubtitle={ui.heroSubtitle}
-      />
+      <header className={styles.exploreHead}>
+        <h1>{ui.heroTitle}</h1>
+        <p>{ui.heroSubtitle}</p>
+      </header>
       <div className={styles.layout}>
         <div className={styles.main}>
           <motion.div
@@ -240,6 +249,7 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
             />
             <button
               type="button"
+              ref={wishToggleRef}
               className={`${styles.wishToggle} ${wishlistOnly ? styles.wishToggleOn : ''}`}
               onClick={wishFilter.toggle}
               aria-pressed={wishlistOnly}
@@ -251,17 +261,23 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
             </button>
           </motion.div>
 
-      {/* 예매가 먼저다 — 사람들이 찾는 건 "언제 예매가 열리나"(2026-10-13). 목록 보기에선 숨긴다 */}
-      {/* "왜 WhenStage인가" — 가수 팔로우 = 예매 전 알림(2026-10-13) */}
-      {!showList && <FollowNudge games={initialGames} />}
-      {!showList && <TicketingBoard games={filteredGames} now={now} onPick={openModal} />}
+      {wishlistOnly && (
+        <section className={styles.wishlistNotice} aria-label={wishlistCopy.active}>
+          <div role="status">
+            <h2>{emptyWishlist ? wishlistCopy.title : wishlistCopy.active}</h2>
+            {emptyWishlist && <p>{wishlistCopy.description}</p>}
+          </div>
+          <button type="button" onClick={showAllEvents}>{wishlistCopy.reset}</button>
+        </section>
+      )}
+      {/* 비어 있는 찜은 날짜를 바꿔도 해결되지 않으므로 전용 복귀 안내를 표시한다. */}
 
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: 'easeOut', delay: 0.08 }}
       >
-      {showList ? (
+      {emptyWishlist ? null : showList ? (
         <ListView
           query={filters.search}
           games={listGames}
@@ -285,11 +301,24 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
       )}
       </motion.div>
 
-          {!showList && (
+          {!showList && !emptyWishlist && <TicketingBoard games={filteredGames} now={now} onPick={openModal} />}
+          {!showList && !emptyWishlist && <FollowNudge games={initialGames} />}
+          {!showList && !emptyWishlist && (
+            <HeroSpotlight
+              slides={heroSlides}
+              cardImages={cardImages}
+              tickerItems={tickerItems}
+              now={now}
+              lang={lang}
+              heroSubtitle={ui.heroSubtitle}
+            />
+          )}
+
+          {!showList && !emptyWishlist && (
             <UpcomingStrip games={upcomingForStrip} cardImages={cardImages} now={now} onPick={openModal} />
           )}
 
-          {!showList && <LatestNews items={latestNews} />}
+          {!showList && !emptyWishlist && <LatestNews items={latestNews} />}
 
           <p className={styles.lastUpdated}>
             {t.lastUpdated}: {formatShortDate(lastUpdated.slice(0, 10))}

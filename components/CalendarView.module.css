@@ -9,7 +9,7 @@
 /* ─── 본문: 캘린더(좌) + 오늘의 일정 패널(우) ─── */
 .body {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
   gap: 1.4rem;
   align-items: start;
 }
@@ -218,7 +218,7 @@
 }
 .scheduleGrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.8rem;
 }
 @media (max-width: 560px) {
@@ -240,7 +240,7 @@
   border-top: 1px solid var(--border);
 }
 .nextUpLabel {
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -255,3 +255,13 @@
   .cellDate { width: 26px; height: 26px; font-size: 0.78rem; }
   .cellDateNum { width: 24px; height: 24px; }
 }
+
+.calendarToggle { display: none; }
+.navBtn { width: 44px; height: 44px; flex-shrink: 0; }
+.todayBtn { min-height: 44px; }
+@media (max-width: 900px) {
+  .calendarToggle { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; width: 100%; min-height: 48px; padding: .75rem; margin-bottom: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-elev); color: var(--text); font: inherit; font-size: .85rem; cursor: pointer; }
+  .calColCollapsed { display: none; }
+}
+.calendarToggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 360px) { .header { gap: .3rem; } .label { font-size: 1rem; } .todayBtn { padding: .4rem .5rem; } }

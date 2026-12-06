@@ -1,5 +1,5 @@
 'use client';
-import { useMemo, useState, useEffect, useRef, type CSSProperties } from 'react';
+import { useMemo, useState, useEffect, useRef, useId, type CSSProperties } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import type { Game, FilterKey } from '@/lib/types';
 import { CATEGORY_META } from '@/lib/types';
@@ -98,6 +98,12 @@ function buildCells(cursor: Date, games: Game[], now: Date): Cell[] {
 export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlist, onPick, now, category, onCategory }: Props) {
   const lang = useLocale();
   const t = CAL[lang];
+  const calendarId = useId();
+  const [calendarExpanded, setCalendarExpanded] = useState(false);
+  const calendarToggleLabel = lang === 'en'
+    ? (calendarExpanded ? 'Hide calendar' : 'Choose a date')
+    : lang === 'ja' ? (calendarExpanded ? 'カレンダーを閉じる' : '日付を選ぶ')
+    : (calendarExpanded ? '달력 접기' : '날짜 선택 · 달력 보기');
   const cells = useMemo(() => buildCells(cursor, games, now), [cursor, games, now]);
   const monthLabel = new Intl.DateTimeFormat(
     lang === 'en' ? 'en-US' : lang === 'ja' ? 'ja-JP' : 'ko-KR',
@@ -219,8 +225,13 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
     <section className={styles.view}>
       <CategoryFilterBar category={category} onCategory={onCategory} className={styles.calCatBar} />
 
+      <button type="button" className={styles.calendarToggle}
+        aria-expanded={calendarExpanded} aria-controls={calendarId}
+        onClick={() => setCalendarExpanded(value => !value)}>
+        <span>{monthLabel}</span><span>{calendarToggleLabel} <span aria-hidden="true">{calendarExpanded ? '−' : '+'}</span></span>
+      </button>
       <div className={styles.body}>
-        <div className={styles.calCol}>
+        <div id={calendarId} className={`${styles.calCol} ${!calendarExpanded ? styles.calColCollapsed : ''}`}>
           <header className={styles.header}>
             <button type="button" className={styles.navBtn} onClick={prev} aria-label={t ? t.prevMonth : '이전 달'}>‹</button>
             <h2 className={styles.label}>{monthLabel}</h2>

@@ -15,16 +15,15 @@ interface Props {
   tickerItems: Game[];
   now: Date;
   lang: Locale;
-  heroTitle: string;                     // 가치 제안 킥커(SEO h1)
   heroSubtitle: string;                  // 티커 없을 때 폴백 문구
 }
 
 const AUTO_MS = 6000;
 
 // 홈 히어로 — 시네마틱 스포트라이트 캐러셀. 상위 대형 공연 이미지를 배경으로 자동 순환하고,
-// 그 위에 "지금 주목"(공연명·D-day·날짜·카테고리)을 얹는다. 호버/포커스 시 정지, 좌우·도트 조작,
+// 그 위에 "지금 주목"(공연명·D-day·날짜·카테고리)을 얹는다. 호버/포커스 시 정지, 이전·다음 조작,
 // prefers-reduced-motion이면 자동 전환 없이 수동 조작만. 슬라이드가 없으면 기존 글로우 히어로.
-export function HeroSpotlight({ slides, cardImages, tickerItems, now, lang, heroTitle, heroSubtitle }: Props) {
+export function HeroSpotlight({ slides, cardImages, tickerItems, now, lang, heroSubtitle }: Props) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   const hasCarousel = slides.length > 1;
@@ -147,28 +146,8 @@ export function HeroSpotlight({ slides, cardImages, tickerItems, now, lang, hero
         />
       ))}
 
-      {hasCarousel && (
-        <div className={styles.heroControls}>
-          <button type="button" className={styles.heroArrow} onClick={() => go(-1)} aria-label={prevLabel}>‹</button>
-          <div className={styles.heroDots} role="tablist" aria-label={spotlightLabel}>
-            {slides.map((g, i) => (
-              <button
-                key={g.id}
-                type="button"
-                role="tab"
-                aria-selected={i === active}
-                aria-label={`${i + 1} / ${slides.length}`}
-                className={`${styles.heroDot} ${i === active ? styles.heroDotOn : ''}`}
-                onClick={() => setActive(i)}
-              />
-            ))}
-          </div>
-          <button type="button" className={styles.heroArrow} onClick={() => go(1)} aria-label={nextLabel}>›</button>
-        </div>
-      )}
-
       <div className={styles.heroInner}>
-        <h1 className={styles.heroTitle}>{heroTitle}</h1>
+        <h2 className={styles.heroTitle}>{spotlightLabel}</h2>
         {cur && curCat && (
           <a key={cur.id} href={`/${lang}/concert/${cur.id}`} className={styles.spotlight}>
             <span className={styles.spotlightEyebrow}>
@@ -183,6 +162,19 @@ export function HeroSpotlight({ slides, cardImages, tickerItems, now, lang, hero
               <span className={styles.spotlightBadge} style={{ background: curCat.color }}>{CATEGORY_LABELS[lang][cur.category]}</span>
             </span>
           </a>
+        )}
+        {hasCarousel && (
+          <div className={styles.heroControls} role="group" aria-label={spotlightLabel}>
+            <button type="button" className={styles.heroArrow} onClick={() => go(-1)} aria-label={prevLabel}>
+              <span aria-hidden="true">‹</span><span>{prevLabel}</span>
+            </button>
+            <span className={styles.heroCount} aria-live={paused ? 'polite' : 'off'} aria-atomic="true">
+              <strong>{String(active + 1).padStart(2, '0')}</strong><span aria-hidden="true"> / </span><span>{String(slides.length).padStart(2, '0')}</span>
+            </span>
+            <button type="button" className={styles.heroArrow} onClick={() => go(1)} aria-label={nextLabel}>
+              <span>{nextLabel}</span><span aria-hidden="true">›</span>
+            </button>
+          </div>
         )}
         {tickerItems.length > 0 ? (
           <div className={styles.tickerWrap}>

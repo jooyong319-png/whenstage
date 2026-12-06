@@ -116,7 +116,7 @@ export function ScheduleCard({ game, kind, onPick, now }: Props) {
       </div>
       {game.developer && (
         <div className={styles.artist}>
-          <span className={styles.artistBadge} style={{ background: cat.color }}>{lang ? CATEGORY_LABELS[lang][game.category] : cat.short}</span>
+          <span className={styles.artistBadge}>{lang ? CATEGORY_LABELS[lang][game.category] : cat.short}</span>
           <span className={styles.artistName}>{game.developer}</span>
         </div>
       )}
