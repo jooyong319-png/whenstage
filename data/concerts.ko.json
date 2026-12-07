@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -8067,14 +8067,14 @@
       "presale_datetime": "2026-12-02T20:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://ticket.melon.com/performance/index.htm?prodId=214071",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/performance/index.htm?prodId=214071",
       "related_locale_ids": {
         "en": "en-nct-wish-into-the-wish-face-our-wish-seoul-20270115"
       },
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-mma-2026-20261114",
@@ -8748,14 +8748,14 @@
       "source_url": "https://www.news1.kr/entertain/celebrity-topic/6365971",
       "presale": false,
       "presale_datetime": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-01T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13379",
       "related_locale_ids": {
         "en": "en-hyukoh-33-tour-seoul-20270116"
       },
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-jeffbernat-luv-language-tour-seoul-20270218",
@@ -8967,11 +8967,11 @@
       "presale": false,
       "presale_datetime": "2026-11-30T19:00:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-03T19:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-07",
       "related_locale_ids": {
         "en": "en-exo-kase-silent-city-fancon-seoul-20270109"
       }
@@ -9213,11 +9213,11 @@
       "presale_datetime": "2026-11-30T20:00:00+09:00",
       "presale_end_datetime": "2026-12-03T23:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-plave-keep-it-manic-encore-seoul-20270122",
@@ -9244,11 +9244,11 @@
       "presale_datetime": "2026-12-01T20:00:00+09:00",
       "presale_end_datetime": "2026-12-01T23:59:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/26016784",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016784",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-jx-core-encore-busan-20270101",
@@ -9274,11 +9274,11 @@
       "presale_datetime": "2026-11-27T20:00:00+09:00",
       "presale_end_datetime": "2026-11-27T23:59:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/26016892",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-11-30T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016892",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-superjunior-de-destival-incheon-20270109",
@@ -9304,11 +9304,11 @@
       "presale_datetime": "2026-11-30T20:00:00+09:00",
       "presale_end_datetime": "2026-11-30T23:59:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/26016656",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-02T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016656",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ko-lapoem-symphony-seoul-20270102",
@@ -9334,11 +9334,132 @@
       "presale_datetime": "2026-11-30T19:00:00+09:00",
       "presale_end_datetime": "2026-12-02T23:59:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/P0004954",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-03T17:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/P0004954",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": "ko-straykids-run-it-seoul-special-20270101",
+      "name": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
+      "release_date": "2027-01-01",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고척스카이돔"
+      ],
+      "developer": "스트레이 키즈",
+      "publisher": "JYP엔터테인먼트",
+      "description": "스트레이 키즈가 월드투어 'RUN IT'의 서울 스페셜 공연으로 새해를 연다. 1월 1일(금) 오후 6시와 2일(토) 오후 5시 고척스카이돔에서 두 차례 열리며, 지난여름 KSPO DOME 투어 개막 공연이 전 회차 매진된 데 이어 규모를 키워 돔 무대로 옮겼다. NOL 티켓에서 팬클럽 선예매가 12월 7일(국내)·8일(글로벌) 오후 7시에 차례로 열리고, 일반 예매는 12월 9일(수) 오후 7시에 시작된다. 만 7세 이상 관람가다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
+      "source_url": "https://www.starnewskorea.com/en/music/2026/11/25/2026112513083562507",
+      "presale": false,
+      "presale_datetime": "2026-12-07T19:00:00+09:00",
+      "presale_end_datetime": "2026-12-08T23:59:00+09:00",
+      "presale_url": "https://nol.yanolja.com/ticket/products/26016788",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-09T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016788",
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": "ko-kessokuband-to-asia-goyang-20270508",
+      "name": "KESSOKUBAND ASIA TOUR 2027 \"To Asia.\"",
+      "release_date": "2027-05-08",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "킨텍스(제1전시장 1·2홀)"
+      ],
+      "developer": "결속밴드(KESSOKU BAND)",
+      "publisher": "리벳(LIVET)",
+      "description": "애니메이션 '봇치 더 록!'의 작중 밴드 결속밴드가 첫 아시아 투어 'To Asia.'의 서울 공연으로 두 번째 내한 무대에 선다. 5월 8일(토) 오후 7시 고양 킨텍스 제1전시장 1·2홀에서 열리며, 오사카(3월)에서 시작해 서울을 거쳐 홍콩으로 이어지는 일정이다. 성우 4인과 세션 밴드가 함께 무대에 오른다. 멜론티켓에서 12월 10일(목) 오후 8시 예매가 열리고, 특전이 포함된 S석 16만5000원·A석 13만8000원, 8세 이상 관람가다.",
+      "genres": [
+        "애니메이션",
+        "록",
+        "내한"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204152704e0f47b74-6372-4a44-8373-ed66ebc879f3.png",
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=787639",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-10T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": "ko-rescene-notes-blooming-seoul-20270219",
+      "name": "2027 RESCENE CONCERT IN SEOUL 〈NOTES : BLOOMING〉",
+      "release_date": "2027-02-19",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "올림픽공원(올림픽홀)"
+      ],
+      "developer": "리센느(RESCENE)",
+      "publisher": "더뮤즈엔터테인먼트·쿠팡플레이",
+      "description": "걸그룹 리센느가 데뷔 후 첫 단독 콘서트 〈NOTES : BLOOMING〉을 연다. 2월 19일부터 21일까지 사흘간 서울 올림픽공원 올림픽홀에서 열리며, 소속사 더뮤즈엔터테인먼트와 쿠팡플레이가 공동 주최한다. 예매는 쿠팡플레이 모바일 앱에서만 진행된다. 사전 설문을 마친 공식 팬클럽 '리마인' 회원 중 와우 멤버십 인증자 대상 선예매가 12월 10일(목) 오후 8시, 와우 회원 대상 일반 예매가 11일(금) 오후 8시에 열린다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202611232249007",
+      "presale": false,
+      "presale_datetime": "2026-12-10T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-11T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": "ko-mumyeongjeonseol-seoul-encore-20270220",
+      "name": "2027 무명전설 전국투어 콘서트 - 서울앵콜",
+      "release_date": "2027-02-20",
+      "release_time": "13:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고려대학교 화정체육관"
+      ],
+      "developer": "무명전설 TOP7",
+      "publisher": null,
+      "description": "MBN '무명전설' TOP7의 전국투어가 서울 앵콜 공연으로 이어진다. 2월 20일(토) 오후 1시·6시, 21일(일) 오후 1시 세 차례 고려대학교 화정체육관에서 열리며, 성리·하루·장한별·황윤성·정연호·이창민·이루네가 출연한다. 연말 부산 앵콜에 이어 해를 넘겨 서울로 돌아오는 무대다. 멜론티켓과 NOL 티켓에서 동시 판매 중이며 R석 15만4000원·S석 14만3000원·A석 12만1000원, 공연 시간 120분, 8세 이상 관람가다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017346_p.gif",
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16292944",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017346",
+      "updated_at": "2026-12-07"
     }
   ]
 }
