@@ -84,6 +84,11 @@ export default async function LocaleRootLayout(
   return (
     <html lang={lang} suppressHydrationWarning>
       <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2847198878846961"
+          crossOrigin="anonymous"
+        />
         <AppHead />
       </head>
       <body>
