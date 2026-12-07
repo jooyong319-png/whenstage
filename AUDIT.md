@@ -3,8 +3,31 @@
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
 | ko | 2026-12-04 | |
-| en | 2026-11-27 | ← |
-| ja | 2026-11-30 | |
+| en | 2026-12-07 | |
+| ja | 2026-11-30 | ← |
+
+---
+
+## 2026-12-07 · en
+
+로테이션상 en이 가장 오래된 점검일(2026-11-27)이라 선택. 대상 창: 2026-10-08 ~ 2027-02-05(오늘 ±60일), 창 안 항목 204건(끝난 것 147 / 예정 57). 코드는 손대지 않았고 `data/concerts.en.json`만 수정(파일 상단 `last_updated` 2026-12-07). push 전 `validate-data.mjs` 통과(기존 설명 복사 묶음 경고만 — Ghost·Bryan Adams·Jonas Brothers). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목은 `updated_at=2026-12-07`(예외 1건, 아래).
+
+**트랙 A (졸업 처리) — 17건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 존재하는 예매 URL·datetime 필드 null) + description 과거형(새 사실 추가 없음 — 진행 단정 대신 "was billed to / was scheduled to"로, 투어 잔여 일정 서술은 유지): en-dynamic-duo-once-in-a-while-seoul-20261127, en-cho-yong-pil-great-birth-seoul-20261127, en-nmixx-zero-frontier-finale-incheon-20261127("Show times have not yet been listed" 문장은 시효가 지나 삭제), en-gong-yoo-the-long-take-seoul-20261128, en-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128, en-rock-the-bells-festival-2026-20261129, en-lord-huron-broken-bottle-nashville-20261201, en-syd-beard-tour-brooklyn-20261201, en-amorphis-insomnium-seattle-20261202, en-beat-fall-tour-inglewood-20261202, en-malcolm-todd-do-that-again-seoul-20261202, en-esdeekid-council-house-rat-london-20261203, en-panic-is-coming-again-seoul-20261204(12/6 종료), en-khalid-always-summer-somewhere-seoul-20261205, en-yuuri-live-2026-incheon-20261205, en-rain-the-smoke-seoul-20261205(12/6 종료), en-and2ble-winter-inside-fancon-seoul-20261205(서울 12/6 종료, 요코하마 12/11·12 문장 유지)
+- 의도적 제외: en-yo-la-tengo-hanukkah-new-york-20261204 — 12/4~12/11 8일 연속 레지던시 진행 중(`festival_days` 없음, release_date=첫날). 12/12 이후 졸업 처리
+- A-3: 끝난 항목 중 approx=true 없음(en-post-malone은 창 밖으로 빠짐). en-nexz "will" 매치는 지난 회차와 동일 판단(과거 맥락)
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없는 항목, 공연일 가까운 순. en-jonas-brothers-…-denver는 설명 복사 묶음 때문에 `updated_at`을 못 찍어 지난 회차 확인으로 갈음하고 건너뜀)
+- **en-the-darkness-cardiff-20261213 / -brighton-20261215 / -london-20261216 — 서포트 교체 반영**(지난 회차 이월 최우선분): Nation.Cymru(카디프 12/13, Feeder·A 스페셜 게스트)·지난 회차 확인한 밴드 공식/Planet Rock 근거로 Brothers Osborne → Feeder 교체. 취소·연기 없음
+- en-syd-beard-tour-los-angeles-20261216 — Discotech: 12/16 The Wiltern 판매 중. B-4로 `general_sale_url`(Ticketmaster 이벤트 페이지) 보강 — PC curl 401(티켓마스터 봇 차단 패턴)
+- en-jonas-brothers-burning-up-all-over-again-belmont-park-20261219 — Songkick·TickPick: 12/19 UBS Arena 19:30 유지. "Deleasa joins" 문법만 "join"으로 교정. ⚠️ 설명 복사 묶음(덴버 69%·프루덴셜 65%·필라델피아 54%)이라 `updated_at`을 찍으면 `validate-data.mjs`가 막음 → `updated_at` 미갱신
+- en-backstreet-boys-into-the-millennium-nye-las-vegas-20261231 — FOX5(8/10)·Pollstar: 12/31·1/1·1/2 Sphere 유지. 지난 예매 문장 과거형 교정, 끝난 선예매 `presale=false`
+- en-70000-tons-of-metal-2027-20270114 — KNAC: 1/14~18 Freedom of the Seas, 마이애미↔푸에르토플라타, 3,000장 일치. 변경 없음
+- en-david-byrnes-night-manchester-20270115 — ents24: 1/15(금) New Century 19:00, 취소 공지 없음. B-4로 `release_time` 19:00 보강
+- B-3 링크: source/image/예매 URL 13개 — aegpresents·wikimedia 이미지·pollstar·ticketmaster.com(아티스트 페이지 2)·blabbermouth·universe·nme 200. ticketmaster.co.uk 3개 401, xfinitymobilearena 406, jambase 403 — 지난 회차와 같은 봇 차단 패턴이고 같은 공연을 다루는 다른 페이지로 생존 확인해 그대로 둠
+
+**남은 것**: 트랙 A — Yo La Tengo 레지던시(12/11 종료 후), 이번 주 종료 공연들(slowdive 12/8, The Darkness 글래스고~버밍엄 등). 트랙 B 다음 순번: en-eagles-sphere-residency-las-vegas-20270115, en-john-mulaney-takes-manhattan-msg-20270115, en-aespa-synk-complaexity-london-20270116, en-system-of-a-down-faith-no-more-sydney-20270122, en-david-byrnes-night-london-20270123, en-simple-minds-sacrosanct-20270129, 그 다음 9/22 묶음(maroon-5-seoul 등)
+**운영자/리서처 참고(추가 안 함)**: ① Jonas Brothers 투어 항목 설명 복사 묶음 때문에 Auditor가 덴버·벨몬트파크 `updated_at`을 못 찍는다 — 설명 차별화는 리서처 몫(지난 회차부터 반복) ② Consequence 일정에 Backstreet Boys Sphere 12/26 공연이 보임 — en 미등록 여부 확인 권장(미검증) ③ 그 외 신규 미등록 공연 발견 없음
 
 ---
 
