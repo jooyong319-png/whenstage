@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -182,14 +182,15 @@
       ],
       "developer": "Ghost",
       "publisher": null,
-      "description": "Ghost played AO Arena in Manchester on 2025-04-15 during the European opening leg of Skeletour, the tour behind their sixth album Skeletá. The Manchester date was the tour's opening night. The band enforced a phone-free policy, with audiences locking devices into Yondr pouches for the duration. The run later crossed North America and closed in Inglewood, California in February 2026 after 73 shows.",
+      "description": "Ghost opened Skeletour at AO Arena in Manchester on April 15, 2025, ten days before their sixth album Skeletá came out. The set began with Peacefield and gave live debuts to The Future Is a Foreign Land and Darkness at the Heart of My Love, while Majesty returned to the set for the first time since 2019. Phones were sealed in Yondr pouches that fans kept with them for the whole show.",
       "genres": [
         "Metal",
         "Hard Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2023_Sweden_Rock_-_4309_%2853048871172%29.jpg/500px-2023_Sweden_Rock_-_4309_%2853048871172%29.jpg",
-      "source_url": "https://en.wikipedia.org/wiki/Skeletour"
+      "source_url": "https://en.wikipedia.org/wiki/Skeletour",
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-ghost-skeletour-glasgow-20250416",
@@ -204,14 +205,15 @@
       ],
       "developer": "Ghost",
       "publisher": null,
-      "description": "Ghost played OVO Hydro in Glasgow on 2025-04-16 during the European opening leg of Skeletour, the tour behind their sixth album Skeletá. The band enforced a phone-free policy, with audiences locking devices into Yondr pouches for the duration. The run later crossed North America and closed in Inglewood, California in February 2026 after 73 shows.",
+      "description": "Ghost's second Skeletour night came at OVO Hydro in Glasgow on April 16, 2025, the evening after the Manchester opener and more than a week before Skeletá reached shops on April 25. It was the only Scottish stop of the four-date UK run, which moved on to The O2 in London three days later. Glasgow fans were asked to lock their phones away for the night.",
       "genres": [
         "Metal",
         "Hard Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2023_Sweden_Rock_-_4309_%2853048871172%29.jpg/500px-2023_Sweden_Rock_-_4309_%2853048871172%29.jpg",
-      "source_url": "https://en.wikipedia.org/wiki/Skeletour"
+      "source_url": "https://en.wikipedia.org/wiki/Skeletour",
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-ghost-skeletour-birmingham-20250420",
@@ -226,14 +228,15 @@
       ],
       "developer": "Ghost",
       "publisher": null,
-      "description": "Ghost played Utilita Arena Birmingham in Birmingham on 2025-04-20 during the European opening leg of Skeletour, the tour behind their sixth album Skeletá. The band enforced a phone-free policy, with audiences locking devices into Yondr pouches for the duration. The run later crossed North America and closed in Inglewood, California in February 2026 after 73 shows.",
+      "description": "Ghost closed the UK leg of Skeletour at Utilita Arena Birmingham on April 20, 2025, one night after playing The O2 in London. Two days later the band crossed to mainland Europe, starting in Antwerp, and Skeletá was only released on April 25, so the Birmingham crowd heard the new songs before the record was out. As across the UK run, the show was phone-free.",
       "genres": [
         "Metal",
         "Hard Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2023_Sweden_Rock_-_4309_%2853048871172%29.jpg/500px-2023_Sweden_Rock_-_4309_%2853048871172%29.jpg",
-      "source_url": "https://en.wikipedia.org/wiki/Skeletour"
+      "source_url": "https://en.wikipedia.org/wiki/Skeletour",
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-kendrick-lamar-sza-grand-national-arlington-20250426",
@@ -8196,10 +8199,10 @@
         "K-Pop",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014056_p.gif",
       "source_url": "https://www.kpopmap.com/k-pop-duo-davichi-announce-2026-concert-at-kspo-dome/",
-      "updated_at": "2026-10-02",
-      "presale": true,
+      "updated_at": "2026-12-08",
+      "presale": false,
       "presale_datetime": "2026-10-06T18:00:00+09:00",
       "general_sale": true,
       "general_sale_datetime": "2026-10-08T19:00:00+09:00",
@@ -8567,9 +8570,9 @@
         "R&B",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014222_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26014222",
-      "updated_at": "2026-10-06",
+      "updated_at": "2026-12-08",
       "general_sale": true,
       "general_sale_datetime": "2026-10-06T14:00:00+09:00",
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26014222",
@@ -8895,9 +8898,9 @@
         "Pop Rock",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/500px-Maroon_5_Current_Lineup_Collage.jpg",
       "source_url": "https://www.koreajoongangdaily.com/lifestyle/maroon-5-to-return-to-korea-for-first-concert-in-the-country-in-nearly-3-years/12807503",
-      "updated_at": "2026-09-22",
+      "updated_at": "2026-12-08",
       "general_sale": true,
       "general_sale_datetime": "2026-08-14T12:00:00+09:00",
       "general_sale_url": "https://www.livenation.kr/en/event/maroon-5-asia-2027-in-seoul-seoul-tickets-edp1689735",
@@ -9614,9 +9617,9 @@
         "Funk",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bruno_Mars_b%26w_%28cropped%29.jpg",
       "source_url": "https://www.koreaherald.com/article/10855606",
-      "updated_at": "2026-09-22",
+      "updated_at": "2026-12-08",
       "general_sale": true,
       "general_sale_datetime": "2026-09-14T12:00:00+09:00",
       "general_sale_url": "https://www.livenation.kr/en/event/bruno-mars-the-romantic-tour-seoul-tickets-edp1693110",
@@ -10613,7 +10616,7 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/10/202610271109036583336e-f66c-4496-b9b8-7ef400f033f3.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-04T20:00:00+09:00",
       "presale_end_datetime": "2026-11-05T23:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
@@ -10623,7 +10626,7 @@
       "related_locale_ids": {
         "ko": "ko-nflying-once-upon-a-snowball-seoul-20261224"
       },
-      "updated_at": "2026-10-30"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-kyuhyun-continue-asia-tour-seoul-20261218",
@@ -10739,7 +10742,7 @@
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26015783_p.gif",
       "source_url": "https://www.starnewskorea.com/en/star/2026/10/30/2026103016580558394",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-06T20:00:00+09:00",
       "presale_end_datetime": "2026-11-12T14:00:00+09:00",
       "presale_url": "https://world.nol.com/en/ticket/products/26015783",
@@ -10749,7 +10752,7 @@
       "related_locale_ids": {
         "ko": "ko-sungsikyung-year-end-concert-seoul-20261231"
       },
-      "updated_at": "2026-11-03"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-cravity-sonorous-seoul-20261114",
@@ -10899,7 +10902,7 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261104111722d90a1bab-6f44-49dc-ba1d-44d341df58f7.jpg",
       "source_url": "https://otakukart.com/flare-u-announces-first-ever-fan-concert-tour-where-ure-beginning-in-seoul-this-december/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-12T20:00:00+09:00",
       "presale_end_datetime": "2026-11-12T23:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
@@ -10910,7 +10913,7 @@
       "related_locale_ids": {
         "ko": "ko-flare-u-where-ure-seoul-20261226"
       },
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-young-tak-tak-show5-busan-20270116",
@@ -10932,7 +10935,7 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261102153820641a2e02-eae3-4cea-b115-6c58d06b5d84.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13197",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-10T20:00:00+09:00",
       "presale_end_datetime": "2026-11-12T13:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13197",
@@ -10943,7 +10946,7 @@
       "related_locale_ids": {
         "ko": "ko-youngtak-tak-show5-busan-20270116"
       },
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-08"
     },
     {
       "release_date_approx": false,
@@ -11179,17 +11182,17 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026111315220611104a2f-2804-457c-8cc6-74ee876d870d.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13294",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-24T20:00:00+09:00",
       "presale_end_datetime": "2026-11-24T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-11-25T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
       "related_locale_ids": {
         "ko": "ko-theboyz-zeneration3-seoul-20261224"
       },
-      "updated_at": "2026-11-20"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-ive-show-what-i-am-encore-seoul-20270129",
@@ -11243,14 +11246,14 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261120130818387a0c1a-2932-4bcc-8735-e436dbf77e05.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "presale": false,
+      "presale": true,
       "presale_datetime": "2026-12-07T20:00:00+09:00",
       "presale_end_datetime": "2026-12-07T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
       "general_sale": false,
       "general_sale_datetime": "2026-12-08T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-08",
       "related_locale_ids": {
         "ko": "ko-byeonwooseok-secret-library-encore-seoul-20261230"
       }
@@ -11275,18 +11278,18 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112616225373151787-f819-42e8-a3b1-6fb848e684a6.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-30T20:00:00+09:00",
       "presale_end_datetime": "2026-12-03T23:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
       "related_locale_ids": {
         "ko": "ko-mamamoo-4ward-finale-seoul-20270102"
       },
-      "updated_at": "2026-12-01"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-plave-keep-it-manic-encore-seoul-20270122",
@@ -11309,18 +11312,18 @@
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016784_p.gif",
       "source_url": "https://sports.khan.co.kr/en/article/202611191523007",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-01T20:00:00+09:00",
       "presale_end_datetime": "2026-12-01T23:59:00+09:00",
       "presale_url": "https://world.nol.com/en/ticket/products/26016784",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://world.nol.com/en/ticket/products/26016784",
       "related_locale_ids": {
         "ko": "ko-plave-keep-it-manic-encore-seoul-20270122"
       },
-      "updated_at": "2026-12-01"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "en-super-junior-de-destival-incheon-20270109",
@@ -11368,20 +11371,23 @@
       ],
       "developer": "Stray Kids",
       "publisher": "JYP Entertainment",
-      "description": "Stray Kids start 2027 with RUN IT SEOUL SPECIAL, two shows at Gocheok Sky Dome in Seoul on January 1 and 2, 2027, a home-crowd special within the RUN IT world tour that opened at KSPO Dome last summer. JYP Entertainment announced the dates on November 24. The STAY fan club presale is scheduled for December 7 and 8 KST, with general sale on December 9. Exact sale times, start times and the ticketing site were still to be posted on the group's official channels, so check those before setting an alarm.",
+      "description": "Stray Kids open 2027 with RUN IT SEOUL SPECIAL, two shows at Gocheok Sky Dome in Seoul on January 1 and 2, a home-crowd special within the RUN IT world tour that began at KSPO Dome last summer. Tickets are sold on NOL (formerly Interpark). The STAY fan club presale opened on the Korean NOL page on December 7 at 7 p.m. KST, and the global NOL page follows on December 8 at 7 p.m. KST. General sale starts December 9 at 7 p.m. KST. SR seats cost 165,000 won, R seats 143,000 won and S seats 132,000 won, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
       "source_url": "https://sports.khan.co.kr/en/article/202611250900007",
-      "presale": false,
-      "presale_datetime": null,
-      "presale_url": null,
+      "presale": true,
+      "presale_datetime": "2026-12-08T19:00:00+09:00",
+      "presale_url": "https://nol.yanolja.com/ticket/products/26016788",
       "general_sale": false,
-      "general_sale_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-12-04"
+      "general_sale_datetime": "2026-12-09T19:00:00+09:00",
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016788",
+      "updated_at": "2026-12-08",
+      "related_locale_ids": {
+        "ko": "ko-straykids-run-it-seoul-special-20270101"
+      }
     },
     {
       "id": "en-akmu-paradise-of-rumors-encore-goyang-20270102",
@@ -11406,6 +11412,103 @@
       "presale": false,
       "general_sale": false,
       "updated_at": "2026-12-04"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-08",
+      "id": "en-kessoku-band-to-asia-goyang-20270508",
+      "name": "KESSOKU BAND ASIA TOUR 2027 \"To Asia.\" in Seoul",
+      "release_date": "2027-05-08",
+      "release_time": "19:00",
+      "category": "concert_tour",
+      "platforms": [
+        "KINTEX, Goyang(Exhibition Center 1 Halls 1-2)"
+      ],
+      "developer": "KESSOKU BAND",
+      "publisher": "LIVET, Wonderlock",
+      "description": "KESSOKU BAND, the in-story band from the anime Bocchi the Rock!, bring their first Asia tour, To Asia., to Halls 1 and 2 of KINTEX Exhibition Center 1 in Goyang, just outside Seoul, on Saturday, May 8, 2027 at 7 p.m. KST. The tour opens in Osaka in March. Tickets go on sale on Melon Ticket on December 10 at 8 p.m. KST; Melon also runs a global booking page, though no separate global sale date was posted. S seats, which come with an extra perk, cost 165,000 won and A seats 138,000 won, ages 8 and up, running about 90 minutes.",
+      "genres": [
+        "Anime",
+        "Rock",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204152704e0f47b74-6372-4a44-8373-ed66ebc879f3.png",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-10T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
+      "related_locale_ids": {
+        "ko": "ko-kessokuband-to-asia-goyang-20270508"
+      }
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-08",
+      "id": "en-rescene-notes-blooming-seoul-20270219",
+      "name": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
+      "release_date": "2027-02-19",
+      "release_time": null,
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "RESCENE",
+      "publisher": "The Muse Entertainment, Coupang Play",
+      "description": "RESCENE stage their first solo concert, NOTES : BLOOMING, over three days at Olympic Hall in Seoul's Olympic Park from February 19 to 21, 2027, co-hosted by their agency The Muse Entertainment and Coupang Play. Tickets are sold only in the Coupang Play mobile app, and both rounds require a Coupang WOW membership; no separate global sale was announced. Members of the REMINE fan club who completed the pre-survey get a presale on December 10 at 8 p.m. KST, and general sale for all WOW members opens December 11 at 8 p.m. KST. The limit is two tickets per show, and entry uses non-transferable wristbands issued after an ID check.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202611232249007",
+      "presale": false,
+      "presale_datetime": "2026-12-10T20:00:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-11T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-rescene-notes-blooming-seoul-20270219"
+      }
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-08",
+      "id": "en-yoasobi-super-planet-goyang-20270417",
+      "name": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 \"Super Planet\" in Goyang",
+      "release_date": "2027-04-17",
+      "release_time": "19:30",
+      "category": "concert_tour",
+      "platforms": [
+        "Goyang Stadium, Goyang"
+      ],
+      "developer": "YOASOBI",
+      "publisher": null,
+      "description": "Japanese duo YOASOBI finish their 11-city Asia-Oceania tour, Super Planet, at Goyang Stadium just outside Seoul on Saturday, April 17, 2027 at 7:30 p.m. KST. It is their first Korean stadium show, following an arena date in Incheon in December 2024. Melon Ticket is the only seller, with a global booking page alongside the Korean one. Sales opened November 30, 2026: a YOASOBI GLOBAL MEMBERSHIP presale at 6 p.m. KST, then general sale at 8 p.m. All seats are reserved, SR 187,000 won, R 154,000 won and S 143,000 won, up to three tickets per show, ages 8 and up.",
+      "genres": [
+        "J-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16289995",
+      "presale": false,
+      "presale_datetime": "2026-11-30T18:00:00+09:00",
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null
     }
   ]
 }
