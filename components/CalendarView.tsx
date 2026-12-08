@@ -100,6 +100,8 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
   const t = CAL[lang];
   const calendarId = useId();
   const [calendarExpanded, setCalendarExpanded] = useState(false);
+  const [expandedKey, setExpandedKey] = useState<string | null>(null);
+  const scheduleId = useId();
   const calendarToggleLabel = lang === 'en'
     ? (calendarExpanded ? 'Hide calendar' : 'Choose a date')
     : lang === 'ja' ? (calendarExpanded ? 'カレンダーを閉じる' : '日付を選ぶ')
@@ -172,6 +174,7 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
   };
 
   function onCellClick(cell: Cell) {
+    setExpandedKey(null);
     if (!cell.inMonth) {
       // 인접월 셀: 그 달로 점프 + 그 날짜 선택
       onCursorChange(new Date(cell.date.getFullYear(), cell.date.getMonth(), 1));
@@ -195,9 +198,7 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
     return out.sort((a, b) => compareName(a.game.name, b.game.name));
   }, [selectedISO, games]);
 
-  // "다가오는 일정" 미리보기 — 선택 날짜와 무관하게 오늘 이후 가까운 순 최대 4개(출시/선예매/
-  // 일반예매). 우측 패널이 그날 일정 1~2개로 짧게 끝나 아래가 비는 걸 채우고, 캘린더 높이와
-  // 균형을 맞춘다. 이미 그날 패널에 뜬 항목은 제외해 중복 방지.
+  // 선택 날짜와 중복되지 않는 다음 일정 최대 4개를 캘린더 아래 별도 영역에 표시.
   const upcomingPreview = useMemo<CalEntry[]>(() => {
     const todayISO = toISO(now);
     const shown = new Set(panelEntries.map(e => `${e.game.id}-${e.kind}`));
@@ -216,6 +217,14 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
       .slice(0, 4);
   }, [games, now, panelEntries]);
 
+  const expansionKey = selectedISO + ':' + category;
+  const allEntriesVisible = expandedKey === expansionKey;
+  const visibleEntries = allEntriesVisible ? panelEntries : panelEntries.slice(0, 4);
+  const countLabel = lang === 'en' ? `${panelEntries.length} events`
+    : lang === 'ja' ? `全${panelEntries.length}件` : `전체 ${panelEntries.length}개`;
+  const moreLabel = lang === 'en' ? `Show ${panelEntries.length - 4} more`
+    : lang === 'ja' ? `残り${panelEntries.length - 4}件を見る` : `나머지 ${panelEntries.length - 4}개 보기`;
+  const lessLabel = lang === 'en' ? 'Show fewer' : lang === 'ja' ? '折りたたむ' : '접기';
   const isToday = selectedISO === toISO(now);
   const panelTitle = isToday
     ? (t ? t.todaySchedule : '오늘의 일정')
@@ -342,48 +351,60 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
         </div>
 
         <div className={styles.sidePanel} ref={panelRef}>
-          <h3 className={styles.sidePanelTitle}>{panelTitle}</h3>
-          <AnimatePresence mode="wait">
-            {panelEntries.length === 0 ? (
-              <motion.div
-                key={`empty-${selectedISO}`}
-                className={styles.dayEmptyWrap}
-                initial={{ opacity: 0, x: 14 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -14 }}
-                transition={{ duration: 0.22, ease: 'easeOut' }}
-              >
-                <p className={styles.dayEmpty}>{t ? t.noScheduleThisDate : '이 날짜엔 일정이 없어요.'}</p>
-              </motion.div>
-            ) : (
-              <motion.div
-                key={`filled-${selectedISO}`}
-                className={styles.scheduleGrid}
-                initial={{ opacity: 0, x: 14 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -14 }}
-                transition={{ duration: 0.22, ease: 'easeOut' }}
-              >
-                {panelEntries.map(({ game: g, kind }) => (
-                  <ScheduleCard key={`${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} />
-                ))}
-              </motion.div>
-            )}
-          </AnimatePresence>
-
-          {/* 다가오는 일정 미리보기 — 선택 날짜와 무관하게 항상 아래에 노출(패널 빈 공간 채우기) */}
-          {upcomingPreview.length > 0 && (
-            <div className={styles.nextUp}>
-              <p className={styles.nextUpLabel}>{t ? t.nextSchedule : '다음 일정'}</p>
-              <div className={styles.scheduleGrid}>
-                {upcomingPreview.map(({ game: g, kind }) => (
-                  <ScheduleCard key={`next-${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} />
-                ))}
-              </div>
-            </div>
+          <div className={styles.panelHeading}><h3 className={styles.sidePanelTitle}>{panelTitle}</h3><span className={styles.entryCount}>{countLabel}</span></div>
+          <div id={scheduleId}>
+            <AnimatePresence mode="wait">
+              {panelEntries.length === 0 ? (
+                <motion.div
+                  key={`empty-${selectedISO}`}
+                  className={styles.dayEmptyWrap}
+                  initial={{ opacity: 0, x: 14 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -14 }}
+                  transition={{ duration: 0.22, ease: 'easeOut' }}
+                >
+                  <p className={styles.dayEmpty}>{t ? t.noScheduleThisDate : '이 날짜엔 일정이 없어요.'}</p>
+                </motion.div>
+              ) : (
+                <motion.div
+                  key={`filled-${selectedISO}`}
+                  className={styles.scheduleGrid}
+                  initial={{ opacity: 0, x: 14 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -14 }}
+                  transition={{ duration: 0.22, ease: 'easeOut' }}
+                >
+                  {visibleEntries.map(({ game: g, kind }) => (
+                    <ScheduleCard key={`${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} compact />
+                  ))}
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+          {panelEntries.length > 4 && (
+            <button type="button" className={styles.showMore} aria-expanded={allEntriesVisible}
+              aria-controls={scheduleId}
+              onClick={() => {
+                if (allEntriesVisible) panelRef.current?.scrollIntoView({ block: 'start' });
+                setExpandedKey(allEntriesVisible ? null : expansionKey);
+              }}>
+              {allEntriesVisible ? lessLabel : moreLabel}
+            </button>
           )}
         </div>
       </div>
+
+      {/* 다음 일정은 선택한 날짜 목록과 분리한다. */}
+      {upcomingPreview.length > 0 && (
+        <div className={styles.nextUp}>
+          <h3 className={styles.nextUpLabel}>{t ? t.nextSchedule : '다음 일정'}</h3>
+          <div className={styles.upcomingGrid}>
+            {upcomingPreview.map(({ game: g, kind }) => (
+              <ScheduleCard key={`next-${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} compact />
+            ))}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -18,10 +18,11 @@ interface Props {
   kind: ScheduleKind;
   onPick: (id: string) => void;
   now: Date;
+  compact?: boolean;
 }
 
 // 캘린더 옆 "오늘의 일정" 패널 카드 — 아이콘+제목, 일시, 아티스트, (선예매/일반예매면) 예매 CTA.
-export function ScheduleCard({ game, kind, onPick, now }: Props) {
+export function ScheduleCard({ game, kind, onPick, now, compact = false }: Props) {
   const lang = useLocale();
   const t = CAL[lang];
   const cat = CATEGORY_META[game.category];
@@ -71,8 +72,8 @@ export function ScheduleCard({ game, kind, onPick, now }: Props) {
 
   return (
     <motion.div
-      className={styles.card}
-      whileHover={{ y: -4, transition: { type: 'spring', stiffness: 400, damping: 22 } }}
+      className={`${styles.card} ${compact ? styles.compact : ''}`}
+      whileHover={{ y: compact ? 0 : -4, transition: { type: 'spring', stiffness: 400, damping: 22 } }}
       whileTap={{ scale: 0.97 }}
     >
       {/* 카드 클릭 영역을 분리 — 예매 링크(아래)와 중첩 안 되게(nested-interactive 방지).
@@ -114,7 +115,7 @@ export function ScheduleCard({ game, kind, onPick, now }: Props) {
         {kindTag && <span className={styles.kindTag}>{kindTag}</span>}
         {dateLabel}
       </div>
-      {game.developer && (
+      {!compact && game.developer && (
         <div className={styles.artist}>
           <span className={styles.artistBadge}>{lang ? CATEGORY_LABELS[lang][game.category] : cat.short}</span>
           <span className={styles.artistName}>{game.developer}</span>
