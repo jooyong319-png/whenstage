@@ -3749,7 +3749,7 @@
       ],
       "developer": "A.B.C-Z",
       "publisher": null,
-      "description": "A.B.C-Zが10枚目のアルバム『The Way of L.O.V-E』を携えた全国コンサート・ツアーを開催する。10月14日・15日の大阪オリックス劇場を皮切りに、10月19日・20日に愛知の刈谷市総合文化センター 大ホール、10月31日・11月1日に東京ガーデンシアター、11月24日に福岡サンパレスを回る4都市7公演。2027年にデビュー15周年を迎える5人が、さまざまな形の\"L.O.V-E\"を提示するミクスチャー・リバイバル・アルバムの楽曲をステージで届ける。",
+      "description": "A.B.C-Zが10枚目のアルバム『The Way of L.O.V-E』を携えた全国コンサート・ツアーとして組まれた。10月14日・15日の大阪オリックス劇場を皮切りに、10月19日・20日に愛知の刈谷市総合文化センター 大ホール、10月31日・11月1日に東京ガーデンシアター、11月24日に福岡サンパレスを回る4都市7公演の日程だった。2027年にデビュー15周年を迎える5人が、さまざまな形の\"L.O.V-E\"を提示するミクスチャー・リバイバル・アルバムの楽曲をステージで届ける公演として告知されていた。",
       "genres": [
         "J-POP",
         "アイドル"
@@ -3757,7 +3757,8 @@
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/abc-z/128426",
       "presale": false,
-      "general_sale": false
+      "general_sale": false,
+      "updated_at": "2026-12-09"
     },
     {
       "release_date_approx": false,
@@ -4758,7 +4759,7 @@
       ],
       "developer": "宝塚歌劇団×LDH JAPAN",
       "publisher": null,
-      "description": "宝塚歌劇団とLDH JAPANのコラボレーション第5弾となるライブイベント「HiGH&LOW THE 戦国 LOVE&HATE」の有明アリーナ公演。2024年の「HiGH&LOW THE 戦国」の続編で、演劇と音楽を融合させた構成の公演として発表された。11月18日（水）・19日（木）の2日間、各日13:00開場／14:00開演と18:00開場／19:00開演の1日2回、計4回公演。宙組の水美舞斗ら宝塚歌劇団10名に加え、藤原樹・浦川翔平（THE RAMPAGE）、中島颯太・堀夏喜（FANTASTICS）らが出演する。チケットは全席指定14,300円（税込）で未就学児は入場不可。ファンクラブ・ticketbookの各先行は10月17日で終了し、一般発売は10月24日（土）からticketbookほか各プレイガイドで行われた。",
+      "description": "宝塚歌劇団とLDH JAPANのコラボレーション第5弾となるライブイベント「HiGH&LOW THE 戦国 LOVE&HATE」の有明アリーナ公演。2024年の「HiGH&LOW THE 戦国」の続編で、演劇と音楽を融合させた構成の公演として発表された。11月18日（水）・19日（木）の2日間、各日13:00開場／14:00開演と18:00開場／19:00開演の1日2回、計4回公演。宙組の水美舞斗ら宝塚歌劇団10名に加え、藤原樹・浦川翔平（THE RAMPAGE）、中島颯太・堀夏喜（FANTASTICS）らが出演すると発表されていた。チケットは全席指定14,300円（税込）で未就学児は入場不可。ファンクラブ・ticketbookの各先行は10月17日で終了し、一般発売は10月24日（土）からticketbookほか各プレイガイドで行われた。",
       "genres": [
         "J-POP",
         "舞台",
@@ -4771,7 +4772,7 @@
       "presale_url": null,
       "general_sale": false,
       "general_sale_url": null,
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-yonezu-kenshi-ghost-osakajo-hall-20261118",
@@ -4867,7 +4868,7 @@
       ],
       "developer": "5 SECONDS OF SUMMER",
       "publisher": null,
-      "description": "オーストラリア出身のバンド、5 SECONDS OF SUMMER（5SOS）が8年ぶりの来日公演を開催する。6thアルバム『Everyone's A Star!』を引っ提げ、2026年11月21日に東京・SGC HALL ARIAKEで単独公演を行う。開場17時／開演18時。11月21日公演は即日完売となり、翌11月22日にも同会場での追加公演が決定した。世界的な人気を誇るポップ・ロックバンドの待望の再来日となる。",
+      "description": "オーストラリア出身のバンド、5 SECONDS OF SUMMER（5SOS）が8年ぶりの来日公演として組まれた。6thアルバム『Everyone's A Star!』を引っ提げ、2026年11月21日に東京・SGC HALL ARIAKEでの単独公演が予定された。開場17時／開演18時。11月21日公演は即日完売となり、翌11月22日にも同会場での追加公演が決定した。世界的な人気を誇るポップ・ロックバンドの待望の再来日だった。",
       "genres": [
         "ポップ",
         "ロック",
@@ -4875,7 +4876,9 @@
       ],
       "image_url": null,
       "source_url": "https://tower.jp/article/news/2026/04/28/tg015",
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-09",
+      "presale": false,
+      "general_sale": false
     },
     {
       "id": "ja-fujii-kaze-piano-recital-20261121",
@@ -5029,14 +5032,16 @@
       ],
       "developer": "大野和士（指揮）",
       "publisher": "新国立劇場",
-      "description": "ベンジャミン・ブリテン没後50年にあたり、新国立劇場が代表作『ピーター・グライムズ』を14年ぶりに、しかも新制作で上演する。演出・照明はロバート・カーセンで、2023年にミラノ・スカラ座で初演され話題を呼んだプロダクションを持ち込む。指揮はオペラ芸術監督の大野和士。タイトル・ロールにはスカラ座で同役を歌ったブランドン・ジョヴァノヴィッチ、エレンには英国のソプラノ、サリー・マシューズが立つ。公演は11月23日・26日・29日、12月2日・5日の全5回で、開場13時15分・開演14時。",
+      "description": "ベンジャミン・ブリテン没後50年にあたり、新国立劇場が代表作『ピーター・グライムズ』を14年ぶりに、しかも新制作で上演する公演として組まれた。演出・照明はロバート・カーセンで、2023年にミラノ・スカラ座で初演され話題を呼んだプロダクションを持ち込む。指揮はオペラ芸術監督の大野和士。タイトル・ロールにはスカラ座で同役を歌ったブランドン・ジョヴァノヴィッチ、エレンには英国のソプラノ、サリー・マシューズが配役された。公演は11月23日・26日・29日、12月2日・5日の全5回で、開場13時15分・開演14時。",
       "genres": [
         "オペラ",
         "クラシック"
       ],
       "image_url": null,
       "source_url": "https://www.nntt.jac.go.jp/opera/petergrimes/",
-      "updated_at": "2026-11-16"
+      "updated_at": "2026-12-09",
+      "presale": false,
+      "general_sale": false
     },
     {
       "id": "ja-wolf-alice-japan-2026-tokyo-20261123",
@@ -5102,7 +5107,7 @@
       ],
       "developer": "Tyondai Braxton",
       "publisher": "BEATINK",
-      "description": "バトルスの共同創設者として知られる作曲家／プロデューサーのタイヨンダイ・ブラクストンが、最新アルバム『Splayed Werks』を携えて11年ぶりに来日する一夜限りの公演。電子音楽からポストクラシカルまでを横断してきたソロ20年の集大成にあたる作品を、東京・草月ホールのステージで披露する。スペシャルゲストとしてジム・オルーク＋石橋英子の出演も決定した。開場18:00／開演19:00、前売9,000円（税込・全席指定）で未就学児童は入場不可。",
+      "description": "バトルスの共同創設者として知られる作曲家／プロデューサーのタイヨンダイ・ブラクストンが、最新アルバム『Splayed Werks』を携えて11年ぶりの来日として組まれた一夜限りの公演。電子音楽からポストクラシカルまでを横断してきたソロ20年の集大成にあたる作品を、東京・草月ホールのステージで披露する構成とされた。スペシャルゲストとしてジム・オルーク＋石橋英子の出演も決定した。開場18:00／開演19:00、前売9,000円（税込・全席指定）で未就学児童は入場不可。",
       "genres": [
         "エクスペリメンタル",
         "エレクトロニック",
@@ -5110,7 +5115,9 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/TB_PublicRecordsBrooklyn_2022.png",
       "source_url": "https://www.cdjournal.com/news/tyondai-braxton/129281",
-      "updated_at": "2026-11-16"
+      "updated_at": "2026-12-09",
+      "presale": false,
+      "general_sale": false
     },
     {
       "id": "ja-ego-wrappin-phantom-of-love-20261125",
@@ -5395,14 +5402,16 @@
       ],
       "developer": "TWO DOOR CINEMA CLUB",
       "publisher": "CREATIVEMAN PRODUCTIONS",
-      "description": "北アイルランド出身のバンド、TWO DOOR CINEMA CLUB（トゥー・ドア・シネマ・クラブ）が、デビュー15周年を記念した約7年ぶりの単独来日公演を開催する。2026年11月30日の東京・SGC HALL ARIAKEを皮切りに、12月1日に名古屋・DIAMOND HALL、12月2日に大阪・Zepp Osaka Baysideを回る。デビュー作『Tourist History』の再現に加えベスト・ヒットを織り交ぜたセットリストで届ける。各公演とも開場18時／開演19時で、東京公演にはサポートアクトとしてchilldspotが出演する。",
+      "description": "北アイルランド出身のバンド、TWO DOOR CINEMA CLUB（トゥー・ドア・シネマ・クラブ）が、デビュー15周年を記念した約7年ぶりの単独来日公演として組まれた。2026年11月30日の東京・SGC HALL ARIAKEを皮切りに、12月1日に名古屋・DIAMOND HALL、12月2日に大阪・Zepp Osaka Baysideを回る日程だった。デビュー作『Tourist History』の再現に加えベスト・ヒットを織り交ぜたセットリストで届けると告知されていた。各公演とも開場18時／開演19時で、東京公演にはサポートアクトとしてchilldspotが出演すると告知されていた。",
       "genres": [
         "インディーロック",
         "来日"
       ],
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/two-door-cinema-club/126242",
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-09",
+      "presale": false,
+      "general_sale": false
     },
     {
       "id": "ja-art-garfunkel-tokyo-20261201",
@@ -5417,7 +5426,7 @@
       ],
       "developer": "Art Garfunkel",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "[中止] グラミー賞を8度受賞し「Voice of Generations」と称されるアート・ガーファンクルが、本格的なライブ復帰を果たした2026年に行う日本ツアーの東京公演。サイモン＆ガーファンクル時代の「明日に架ける橋」「サウンド・オブ・サイレンス」「ボクサー」やソロ期の「ブライト・アイズ」「ワンダフル・ワールド」などを軸にした構成が予告されている。開場18:00・開演19:00、S指定席17,500円／A指定席15,000円（税込）。全5公演の日本ツアーの4本目にあたる。その後、アーティスト側のやむを得ない事情により日本ツアー全5公演の中止が主催者から発表され、購入済みチケットは10月31日まで各プレイガイドで払い戻しされる。",
+      "description": "[中止] グラミー賞を8度受賞し「Voice of Generations」と称されるアート・ガーファンクルが、本格的なライブ復帰を果たした2026年に行う予定だった日本ツアーの東京公演。サイモン＆ガーファンクル時代の「明日に架ける橋」「サウンド・オブ・サイレンス」「ボクサー」やソロ期の「ブライト・アイズ」「ワンダフル・ワールド」などを軸にした構成が予告されていた。開場18:00・開演19:00、S指定席17,500円／A指定席15,000円（税込）。全5公演の日本ツアーの4本目にあたるはずだった。その後、アーティスト側のやむを得ない事情により日本ツアー全5公演の中止が主催者から発表され、購入済みチケットは10月31日まで各プレイガイドで払い戻しされた。",
       "genres": [
         "フォーク",
         "ポップス"
@@ -5425,12 +5434,12 @@
       "image_url": null,
       "source_url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
       "presale": false,
-      "presale_datetime": "2026-08-24T12:00:00+09:00",
-      "presale_end_datetime": "2026-08-31T23:59:00+09:00",
-      "presale_url": "https://l-tike.com/artgarfunkel/",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-10-03T10:00:00+09:00",
-      "updated_at": "2026-10-17"
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-09"
     },
     {
       "release_date_approx": false,
@@ -5447,20 +5456,20 @@
         "サントリーホール"
       ],
       "developer": "マルタ・アルゲリッチ",
-      "description": "アルゲリッチ来日公演の2日目は、赤坂サントリーホールで12月1日に開催される昼公演。開場13:30・開演14:00で、ショパンを起点にアジアのピアニストが対等に共演する企画として組まれた。マズルカや幻想曲、バラード第1番・第2番、幻想ポロネーズに加え、ジュンヒョン・リーと中瀬絢音の新作が世界初演される。モーツァルトの2台のためのソナタ、ラヴェル「ラ・ヴァルス」、シューベルトの幻想曲ではアルゲリッチが酒井茜、イム・ドンヒョク、五十嵐薫子と共演する。11月16日に主催者から曲順変更と曲目・出演者追加が発表され、現行プログラムではチェロの趙静とアルゲリッチによるショパン「序奏と華麗なるポロネーズ」も組まれている。主催はKAJIMOTO。",
+      "description": "アルゲリッチ来日公演の2日目は、赤坂サントリーホールで12月1日に開催された昼公演。開場13:30・開演14:00で、ショパンを起点にアジアのピアニストが対等に共演する企画として組まれた。マズルカや幻想曲、バラード第1番・第2番、幻想ポロネーズに加え、ジュンヒョン・リーと中瀬絢音の新作が世界初演される。モーツァルトの2台のためのソナタ、ラヴェル「ラ・ヴァルス」、シューベルトの幻想曲ではアルゲリッチが酒井茜、イム・ドンヒョク、五十嵐薫子と共演する。11月16日に主催者から曲順変更と曲目・出演者追加が発表され、現行プログラムではチェロの趙静とアルゲリッチによるショパン「序奏と華麗なるポロネーズ」も組まれている。主催はKAJIMOTO。",
       "genres": [
         "クラシック",
         "ピアノ",
         "来日公演"
       ],
       "presale": false,
-      "presale_datetime": "2026-09-03T12:00:00+09:00",
-      "presale_end_datetime": "2026-09-06T18:00:00+09:00",
-      "presale_url": "https://w1.onlineticket.jp/sf/kajimoto/detail/4593790001-P0030002?P1=0019&P6=060&P10=10",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-13T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/sf/detail/4593790001-P0030002P021002?P1=1221",
-      "updated_at": "2026-11-23"
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-moonriders-winter-super-moon-20261201",
@@ -5475,17 +5484,17 @@
       ],
       "developer": "ムーンライダーズ",
       "publisher": null,
-      "description": "デビュー50周年を迎えたムーンライダーズが、記念アルバム『e.d morrison /』のリリースを受けて開く冬のスペシャル公演。開場17:45・開演18:30で、ゲストに大貫妙子、清水ミチコ、野宮真貴らを迎え、コーラスには7月7日のドントラ40周年公演で結成されたCrescent Lits（岡田紫苑、konore、山口美和子）も参加する。チケットは8月26日から先行抽選受付が始まっている。9月の梅田・名古屋・渋谷・大分をまわるレコ発ツアーに続く大箱公演にあたる。",
+      "description": "デビュー50周年を迎えたムーンライダーズが、記念アルバム『e.d morrison /』のリリースを受けて開いた冬のスペシャル公演。開場17:45・開演18:30で、ゲストに大貫妙子、清水ミチコ、野宮真貴らを迎え、コーラスには7月7日のドントラ40周年公演で結成されたCrescent Lits（岡田紫苑、konore、山口美和子）も参加すると告知されていた。チケットは8月26日から先行抽選受付が始まっていた。9月の梅田・名古屋・渋谷・大分をまわるレコ発ツアーに続く大箱公演にあたった。",
       "genres": [
         "ロック",
         "日本のロック"
       ],
       "image_url": "https://www.cdjournal.com/image/jacket/large/Z3/Z351006780.jpg",
       "source_url": "https://www.cdjournal.com/news/moonriders/129112",
-      "presale": true,
-      "presale_url": "https://ticket.tickebo.jp/sn/moonriders-live2026-add_hp",
+      "presale": false,
+      "presale_url": null,
       "general_sale": false,
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-number-i-no3-osaka-20261202",
@@ -5526,7 +5535,7 @@
       ],
       "developer": "Khalid",
       "publisher": "Live Nation H.I.P.",
-      "description": "米テキサス出身のシンガー・ソングライター、カリード（Khalid）が12月3日に東京ガーデンシアターで公演を行う。単独での来日はおよそ8年ぶり。昨年発表したアルバム『After the Sun Goes Down』を携えたワールド・ツアー\"It's Always Summer Somewhere\"の一環で、開場18時・開演19時。チケットはGOLD席42,800円、SS席18,800円、S席12,800円、A席9,800円（すべて税込）で、ミート＆グリートなどのVIPアップグレードも用意される。A席はすでに完売している。",
+      "description": "米テキサス出身のシンガー・ソングライター、カリード（Khalid）が12月3日に東京ガーデンシアターでの公演が組まれた。単独での来日はおよそ8年ぶり。昨年発表したアルバム『After the Sun Goes Down』を携えたワールド・ツアー\"It's Always Summer Somewhere\"の一環で、開場18時・開演19時。チケットはGOLD席42,800円、SS席18,800円、S席12,800円、A席9,800円（すべて税込）で、ミート＆グリートなどのVIPアップグレードも用意された。A席は完売していた。",
       "genres": [
         "R&B",
         "来日"
@@ -5535,7 +5544,7 @@
       "source_url": "https://nme-jp.com/news/170008/",
       "presale": false,
       "general_sale": false,
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-art-garfunkel-osaka-20261204",
@@ -5550,7 +5559,7 @@
       ],
       "developer": "Art Garfunkel",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "[中止] アート・ガーファンクルの2026年日本ツアーを締めくくる大阪公演。会場はオリックス劇場で開場18:00・開演19:00、S指定席17,500円／A指定席15,000円（税込）。2025年にテルアビブで5万人規模のステージに立ったことをきっかけに歌い続ける決意を語った彼が、伝説的なバンドを従えたワールドツアーの一環として来日する。京都・三重・群馬・東京に続く5公演目で、問い合わせはキョードーインフォメーションが担当する。その後、アーティスト側のやむを得ない事情により日本ツアー全5公演の中止が主催者から発表され、購入済みチケットは10月31日まで各プレイガイドで払い戻しされる。",
+      "description": "[中止] アート・ガーファンクルの2026年日本ツアーを締めくくる予定だった大阪公演。会場はオリックス劇場で開場18:00・開演19:00、S指定席17,500円／A指定席15,000円（税込）。2025年にテルアビブで5万人規模のステージに立ったことをきっかけに歌い続ける決意を語った彼が、伝説的なバンドを従えたワールドツアーの一環として来日する予定だった。京都・三重・群馬・東京に続く5公演目として組まれ、問い合わせはキョードーインフォメーションが担当していた。その後、アーティスト側のやむを得ない事情により日本ツアー全5公演の中止が主催者から発表され、購入済みチケットは10月31日まで各プレイガイドで払い戻しされた。",
       "genres": [
         "フォーク",
         "ポップス"
@@ -5558,12 +5567,12 @@
       "image_url": null,
       "source_url": "https://www.creativeman.co.jp/artist/2026/11artgarfunkel/",
       "presale": false,
-      "presale_datetime": "2026-08-24T12:00:00+09:00",
-      "presale_end_datetime": "2026-08-31T23:59:00+09:00",
-      "presale_url": "https://l-tike.com/artgarfunkel/",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-10-03T10:00:00+09:00",
-      "updated_at": "2026-10-17"
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-roth-bart-baron-gishiki-tokyo-20261204",
@@ -5578,7 +5587,7 @@
       ],
       "developer": "ROTH BART BARON",
       "publisher": "ディスクガレージ",
-      "description": "三船雅也を中心とするROTH BART BARONが2026年11月から展開する全国ツアー〈TOUR 26-27 “GISHIKI”〉の東京公演。草月ホールで行われるこの日はストリングス編成での特別なアレンジが予告されており、バンドの持ち味である重層的なアンサンブルをホールの響きで聴かせる構成となる。開場18:15／開演19:00、チケットは一般8,000円・学生3,300円。",
+      "description": "三船雅也を中心とするROTH BART BARONが2026年11月から展開する全国ツアー〈TOUR 26-27 “GISHIKI”〉の東京公演。草月ホールで行われたこの日はストリングス編成での特別なアレンジが予告されており、バンドの持ち味である重層的なアンサンブルをホールの響きで聴かせる構成とされていた。開場18:15／開演19:00、チケットは一般8,000円・学生3,300円。",
       "genres": [
         "インディーロック",
         "フォーク",
@@ -5586,9 +5595,10 @@
       ],
       "image_url": null,
       "source_url": "https://diskgarage.com/digaonline/news/235950",
-      "general_sale": true,
-      "general_sale_url": "https://eplus.jp/rothbartbaron/",
-      "updated_at": "2026-11-23"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09",
+      "presale": false
     },
     {
       "id": "ja-tatsuro-yamashita-performance-2026-20261204",
@@ -5626,15 +5636,17 @@
       ],
       "developer": "持田香織",
       "publisher": "Forko／J-WAVE",
-      "description": "Every Little Thingのヴォーカルとしても知られる持田香織が、東京の会場だけを巡るライブ・プロジェクト〈TOKYO TOUR TRILOGY〉の完結編として開催する公演。Part 1 “FUTURE”、Part 2 “PAST”に続く第三部のテーマは“PRESENCE”で、会場は赤坂の草月ホール。バンドにはハタヤテツヤ、伊賀航、栗原務、MEGが参加する。開場16:00／開演17:00、主催はForkoとJ-WAVE。",
+      "description": "Every Little Thingのヴォーカルとしても知られる持田香織が、東京の会場だけを巡るライブ・プロジェクト〈TOKYO TOUR TRILOGY〉の完結編として開催した公演。Part 1 “FUTURE”、Part 2 “PAST”に続く第三部のテーマは“PRESENCE”で、会場は赤坂の草月ホール。バンドにはハタヤテツヤ、伊賀航、栗原務、MEGが参加すると告知されていた。開場16:00／開演17:00、主催はForkoとJ-WAVE。",
       "genres": [
         "J-POP",
         "ポップス"
       ],
       "image_url": null,
       "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000163063.html",
-      "general_sale_url": "https://l-tike.com/concert/mevent/?mid=369515",
-      "updated_at": "2026-11-30"
+      "general_sale_url": null,
+      "updated_at": "2026-12-09",
+      "presale": false,
+      "general_sale": false
     },
     {
       "id": "ja-the-piano-era-2026-20261205",
@@ -5649,7 +5661,7 @@
       ],
       "developer": null,
       "publisher": "ザ・ピアノエラ・アソシエーション／スキヤキ・オフィス",
-      "description": "ジャンルにとらわれず「いま」のピアノ音楽を集めるフェスティバル〈THE PIANO ERA〉が、7回目となる2026年12月5日・6日にめぐろパーシモンホール 大ホールで開催される。両日とも15:00開場・16:00開演で、ブラジル、アルゼンチン、ポーランド、イギリス、日本から6組が出演する。初日はアントニオ・ロウレイロ・ニュートリオ、アンドレス・ベエウサエルト、中村佳穂が、2日目はスワヴェク・ヤスクウケ、The Vernon Spring、橋本秀幸が登場する。チケットは2日通し券18,000円、単日券9,500円などで、一般発売は8月22日10:00から。",
+      "description": "ジャンルにとらわれず「いま」のピアノ音楽を集めるフェスティバル〈THE PIANO ERA〉が、7回目となる2026年12月5日・6日にめぐろパーシモンホール 大ホールで開催された。両日とも15:00開場・16:00開演で、ブラジル、アルゼンチン、ポーランド、イギリス、日本から6組が出演するラインナップが組まれた。初日はアントニオ・ロウレイロ・ニュートリオ、アンドレス・ベエウサエルト、中村佳穂が、2日目はスワヴェク・ヤスクウケ、The Vernon Spring、橋本秀幸が登場する日程だった。チケットは2日通し券18,000円、単日券9,500円などで、一般発売は8月22日10:00から。",
       "genres": [
         "ピアノ",
         "フェスティバル",
@@ -5657,9 +5669,9 @@
       ],
       "image_url": null,
       "source_url": "https://www.musictribunetokyo.com/2026/08/the-piano-era-20261256the-vernon-spring.html",
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-22T10:00:00+09:00",
-      "general_sale_url": "https://l-tike.com/order/?gLcode=71984",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "festival_days": [
         {
           "date": "2026-12-05",
@@ -5678,7 +5690,8 @@
           ]
         }
       ],
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-09",
+      "presale": false
     },
     {
       "id": "ja-mwam-firestarter-tour-tokyo-20261209",
@@ -6000,7 +6013,8 @@
       "presale": false,
       "general_sale": true,
       "general_sale_datetime": "2026-06-20T10:00:00+09:00",
-      "general_sale_url": "https://w.pia.jp/t/chevon-tour2026/"
+      "general_sale_url": "https://w.pia.jp/t/chevon-tour2026/",
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-mwam-firestarter-tour-osaka-20261221",
@@ -6055,7 +6069,7 @@
       "id": "ja-scandal-best-xmas-2026-20261224",
       "name": "SCANDAL「BEST★Xmas 2026」",
       "release_date": "2026-12-24",
-      "release_time": null,
+      "release_time": "19:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -6064,14 +6078,16 @@
       ],
       "developer": "SCANDAL",
       "publisher": null,
-      "description": "SCANDALが毎年恒例としてきたクリスマス・ライヴの2026年版。2026年12月24日に東京・豊洲PITで開催される。バンドは2026年8月24日に、2027年8月21日をもって活動を終了することを発表しており、本公演は活動終了までの1年間に組まれた一連のライヴのひとつにあたる。開催日と会場のみが先行して告知され、公演の詳細は後日発表とされている。",
+      "description": "SCANDALが毎年恒例としてきたクリスマス・ライヴの2026年版。2026年12月24日に東京・豊洲PITで開催される。バンドは2026年8月24日に、2027年8月21日をもって活動を終了することを発表しており、本公演は活動終了までの1年間に組まれた一連のライヴのひとつにあたる。公演タイトルは「BEST★Xmas 2026」で、開場18:00・開演19:00。チケットはスタンディング7,000円、学割スタンディング6,000円（税込・ドリンク代別・整理番号付）。",
       "genres": [
         "ロック",
         "ガールズバンド",
         "クリスマスライブ"
       ],
       "image_url": null,
-      "source_url": "https://skream.jp/news/2026/08/scandal_final_tour_last_oneman.php"
+      "source_url": "https://skream.jp/news/2026/08/scandal_final_tour_last_oneman.php",
+      "general_sale_url": "https://eplus.jp/scandal/",
+      "updated_at": "2026-12-09"
     },
     {
       "release_time": "18:00",
@@ -6132,16 +6148,21 @@
       ],
       "developer": "なるみや",
       "publisher": null,
-      "description": "TikTok発のシンガー・ソングライター、なるみやが初の全国ツアー「夢見行脚」の全公演ソールドアウトを受けて発表した追加公演。2026年12月25日に神奈川・横浜ランドマークホールで行われ、開場17:15／開演18:00。ファンクラブ抽選受付は8月20日21時から始まっている。全国7都市を巡った初ツアーの締めくくりとして、クリスマス当日に横浜で開催される点も注目される。",
+      "description": "TikTok発のシンガー・ソングライター、なるみやが初の全国ツアー「夢見行脚」の全公演ソールドアウトを受けて発表した追加公演。2026年12月25日に神奈川・横浜ランドマークホールで行われ、開場17:15／開演18:00。チケットは全席指定5,800円（税込・ドリンク代別）。ファンクラブ抽選（8月20日21時〜30日）などの各先行は終了し、10月30日20時から先着順の一般販売が行われている。全国7都市を巡った初ツアーの締めくくりとして、クリスマス当日に横浜で開催される点も注目される。",
       "genres": [
         "J-POP",
         "シンガーソングライター"
       ],
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/-/129015",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-08-20T21:00:00+09:00",
-      "presale_url": "https://narumiya-official.jp/yumemiangya/"
+      "presale_url": "https://narumiya-official.jp/yumemiangya/",
+      "presale_end_datetime": "2026-08-30T23:59:00+09:00",
+      "general_sale": true,
+      "general_sale_datetime": "2026-10-30T20:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/naru_sleep/",
+      "updated_at": "2026-12-09"
     },
     {
       "release_time": null,
@@ -6374,14 +6395,15 @@
       ],
       "image_url": "https://www.bluenote.co.jp/jp/artists/fb/20270111fb.jpg",
       "source_url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-09-09T12:00:00+09:00",
       "presale_url": "https://www.bluenote.co.jp/jp/artists/jeff-parker/",
       "general_sale": true,
       "general_sale_datetime": "2026-09-15T12:00:00+09:00",
       "general_sale_url": "https://reserve.bluenote.co.jp/reserve/schedule/",
       "release_date_approx": false,
-      "timezone": "Asia/Tokyo"
+      "timezone": "Asia/Tokyo",
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-takahata-mitsuki-premium-live-20270111",
@@ -6396,7 +6418,7 @@
       ],
       "developer": "高畑充希",
       "publisher": null,
-      "description": "俳優・高畑充希が芸能生活20周年を記念した音楽プロジェクトの締めくくりとして開催する、一夜限りのスペシャル・ライブ。会場は東京ガーデンシアターで開場17:00／開演18:00、指定席は12,000円（税込）。高畑のワンマン公演は2015年に東京・大阪のビルボードライブで行われた10周年記念ライブ以来12年ぶりとなる。2026年11月11日発売のアルバム『I'm All Yours』を携えたステージで、公演後には抽選で150名を招待するお見送り会も予定されている。チケットの最速先行は8月18日7時から受け付ける。",
+      "description": "俳優・高畑充希が芸能生活20周年を記念した音楽プロジェクトの締めくくりとして開催する、一夜限りのスペシャル・ライブ。会場は東京ガーデンシアターで開場17:00／開演18:00、指定席は12,000円、注釈付指定席は10,000円（いずれも税込）。高畑のワンマン公演は2015年に東京・大阪のビルボードライブで行われた10周年記念ライブ以来12年ぶりとなる。2026年11月11日発売のアルバム『I'm All Yours』を携えたステージで、公演後には抽選で150名を招待するお見送り会も予定されている。チケットは8月18日7時からの最速先行などを経て、10月10日10時に一般発売が始まった。",
       "genres": [
         "J-POP",
         "ワンマン公演",
@@ -6404,9 +6426,13 @@
       ],
       "image_url": null,
       "source_url": "https://takahatamitsuki-live.com/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-08-18T07:00:00+09:00",
-      "presale_url": "https://w.pia.jp/t/takahatamitsuki2027/"
+      "presale_url": "https://w.pia.jp/t/takahatamitsuki2027/",
+      "general_sale": true,
+      "general_sale_datetime": "2026-10-10T10:00:00+09:00",
+      "general_sale_url": "https://w.pia.jp/t/takahatamitsuki2027/",
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-number-i-no3-fukuoka-20270116",
@@ -6569,7 +6595,7 @@
       ],
       "developer": "sumika",
       "publisher": "FOB企画",
-      "description": "ロックバンドsumikaが2027年1月23日、埼玉・三郷市文化会館 大ホールを皮切りに、全国のホール＆アリーナをまわる自身最大規模のライブツアー『Laurens Library』を開催する。約3か月にわたり全24公演を予定し、ツアーファイナルは4月24日・25日の大阪城ホール2デイズで締めくくられる。2026年7月24日の日本武道館公演〈Unique〉のファイナルで発表された新ツアーで、ファンクラブ「ATTiC ROOM」先行受付が8月3日まで実施されている。",
+      "description": "ロックバンドsumikaが2027年1月23日、埼玉・三郷市文化会館 大ホールを皮切りに、全国のホール＆アリーナをまわる自身最大規模のライブツアー『Laurens Library』を開催する。約3か月にわたり全24公演を予定し、ツアーファイナルは4月24日・25日の大阪城ホール2デイズで締めくくられる。2026年7月24日の日本武道館公演〈Unique〉のファイナルで発表された新ツアーで、ファンクラブ「ATTiC ROOM」先行受付は8月3日まで実施された。",
       "genres": [
         "邦ロック",
         "バンド",
@@ -6584,7 +6610,8 @@
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": null
+      "general_sale_url": null,
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-maroon-5-tokyo-dome-20270130",
@@ -6653,7 +6680,7 @@
       ],
       "developer": "グレッチェン・パーラト",
       "publisher": "ブルーノート東京",
-      "description": "現代ジャズを代表するヴォーカリスト、グレッチェン・パーラトが5年ぶりのソロ名義アルバム『The Wise Ones』を携えて行う来日公演。2027年1月31日から2月2日までの3日間、ブルーノート東京で各日2ステージ制で開催される。バンドにはテイラー・アイグスティ（p, key）、アラン・ハンプトン（b, g）、マーク・ジュリアナ（ds）が帯同。初日は1stが開場15:30／開演16:30、2ndが開場18:30／開演19:30。ミュージック・チャージは9,500円（税込）で、予約はJam Session会員先行が8月22日12時、一般が8月29日12時からウェブのみで受け付ける。",
+      "description": "現代ジャズを代表するヴォーカリスト、グレッチェン・パーラトが5年ぶりのソロ名義アルバム『The Wise Ones』を携えて行う来日公演。2027年1月31日から2月2日までの3日間、ブルーノート東京で各日2ステージ制で開催される。バンドにはテイラー・アイグスティ（p, key）、アラン・ハンプトン（b, g）、マーク・ジュリアナ（ds）が帯同。初日は1stが開場15:30／開演16:30、2ndが開場18:30／開演19:30。ミュージック・チャージは9,500円（税込）で、予約はJam Session会員先行が8月22日12時、一般が8月29日12時からウェブのみで受け付けている。",
       "genres": [
         "ジャズ",
         "ヴォーカル",
@@ -6661,12 +6688,13 @@
       ],
       "image_url": "https://www.bluenote.co.jp/jp/artists/fb/20270131fb.jpg",
       "source_url": "https://www.bluenote.co.jp/jp/artists/gretchen-parlato/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-08-22T12:00:00+09:00",
       "presale_url": "https://reserve.bluenote.co.jp/reserve/schedule/show_event_info/4006/",
       "general_sale": true,
       "general_sale_datetime": "2026-08-29T12:00:00+09:00",
-      "general_sale_url": "https://reserve.bluenote.co.jp/reserve/schedule/show_event_info/4006/"
+      "general_sale_url": "https://reserve.bluenote.co.jp/reserve/schedule/show_event_info/4006/",
+      "updated_at": "2026-12-09"
     },
     {
       "release_time": "18:00",
@@ -6703,16 +6731,17 @@
       ],
       "developer": "あいみょん",
       "publisher": null,
-      "description": "あいみょんがメジャーデビュー10周年を記念して行う自身最大規模の全国アリーナツアーで、正式タイトルが【AIMYON TOUR 2027 - cosmic % -】に決定した。2027年2月6日の神奈川・ぴあアリーナMMで開幕し、Kアリーナ横浜、大阪城ホール、国立代々木競技場第一体育館などを含む全国18会場・36公演を重ね、2027年7月11日の沖縄サントリーアリーナで千秋楽を迎える。チケットはファンクラブ「AIM」先行が前半公演10月3日12:00〜10月19日、後半公演1月8日12:00〜1月18日、9月9日発売のベストアルバム『AIMYON BEST ALBUM - 唇を追え！ -』封入のCD先行が前半10月21日12:00〜11月2日、後半1月21日12:00〜1月29日に受け付けられる。",
+      "description": "あいみょんがメジャーデビュー10周年を記念して行う自身最大規模の全国アリーナツアーで、正式タイトルが【AIMYON TOUR 2027 - cosmic % -】に決定した。2027年2月6日の神奈川・ぴあアリーナMMで開幕し、Kアリーナ横浜、大阪城ホール、国立代々木競技場第一体育館などを含む全国18会場・36公演を重ね、2027年7月11日の沖縄サントリーアリーナで千秋楽を迎える。チケットはファンクラブ「AIM」先行が前半公演10月3日12:00〜10月19日、後半公演1月8日12:00〜1月18日、9月9日発売のベストアルバム『AIMYON BEST ALBUM - 唇を追え！ -』封入のCD先行が前半10月21日12:00〜11月2日、後半1月21日12:00〜1月29日に設定されている。",
       "genres": [
         "J-POP",
         "アリーナツアー"
       ],
       "image_url": null,
       "source_url": "https://www.billboard-japan.com/d_news/detail/165305",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
-      "presale_datetime": "2026-10-03T12:00:00+09:00"
+      "presale_datetime": "2026-10-03T12:00:00+09:00",
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-ann-and-me-oneman-tour-ann-zepp-shinjuku-20270206",
@@ -7940,7 +7969,7 @@
       ],
       "developer": "Evanescence",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "エイミー・リー率いるエヴァネッセンスの単独来日ツアーの東京公演。SGC HALL ARIAKEで12月1日（火）・2日（水）の2日間開催され、いずれも開場18:00・開演19:00。サポートアクトには、アニメ発のガールズバンドAve Mujicaが出演する。チケットはアリーナスタンディング・指定席ともに16,500円（税込）で、オフィシャル抽選先行やプレオーダーを経て、7月18日10:00から先着順の一般発売が行われている。東京2公演の後、12月4日に大阪公演が控える。",
+      "description": "エイミー・リー率いるエヴァネッセンスの単独来日ツアーの東京公演。SGC HALL ARIAKEで12月1日（火）・2日（水）の2日間開催され、いずれも開場18:00・開演19:00。サポートアクトには、アニメ発のガールズバンドAve Mujicaが出演すると告知されていた。チケットはアリーナスタンディング・指定席ともに16,500円（税込）で、オフィシャル抽選先行やプレオーダーを経て、7月18日10:00から先着順の一般発売が行われていた。東京2公演の後、12月4日に大阪公演が組まれていた。",
       "genres": [
         "来日公演",
         "ロック",
@@ -7949,10 +7978,10 @@
       "image_url": null,
       "source_url": "https://tinpanblog.com/evanescence-japan-tour-december-2026-guide/",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/evanescence/",
-      "updated_at": "2026-10-14"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-evanescence-japan-2026-osaka-20261204",
@@ -7967,7 +7996,7 @@
       ],
       "developer": "Evanescence",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "12月4日（金）のZepp Osaka Baysideは、エヴァネッセンス2026年来日ツアー3公演の最終日で、関西では唯一の公演となる。開場18:00・開演19:00で、東京と同じくAve Mujicaがサポートアクトを務める。ライブハウスでの開催のため料金体系が東京と異なり、1Fスタンディング16,500円、2F指定席19,000円（いずれも税込・ドリンク代別）。e+での先着販売は7月18日10:00に始まり、12月1日18:00まで受け付けられる。",
+      "description": "12月4日（金）のZepp Osaka Baysideは、エヴァネッセンス2026年来日ツアー3公演の最終日で、関西では唯一の公演として組まれた。開場18:00・開演19:00で、東京と同じくAve Mujicaがサポートアクトを務めると告知されていた。ライブハウスでの開催のため料金体系が東京と異なり、1Fスタンディング16,500円、2F指定席19,000円（いずれも税込・ドリンク代別）。e+での先着販売は7月18日10:00に始まり、12月1日18:00まで受け付けられた。",
       "genres": [
         "来日公演",
         "ロック",
@@ -7976,10 +8005,10 @@
       "image_url": null,
       "source_url": "https://eplus.jp/evanescence/",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/evanescence/",
-      "updated_at": "2026-10-14"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09"
     },
     {
       "id": "ja-six60-right-here-right-now-tokyo-20261214",
@@ -8437,13 +8466,13 @@
       "publisher": null,
       "image_url": "https://helloproject.com/upload/images/207bd62260b06e4e3b63b2658194ed6380353235d3bc16bf4e24e18742f2a4c0.webp",
       "presale": false,
-      "presale_datetime": "2026-09-14T17:00:00+09:00",
+      "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-08T10:00:00+09:00",
-      "general_sale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2640471",
-      "updated_at": "2026-11-07",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09",
       "id": "ja-angerme-2026-aki-final-furinkazan-kiwami-20261202",
       "name": "アンジュルム 2026秋 FINAL 風林火山・極",
       "release_date": "2026-12-02",
@@ -8457,7 +8486,7 @@
         "アイドル",
         "J-POP"
       ],
-      "description": "9月から全国のホールを回った秋ツアー「風林火山・弐」を締めくくるアンジュルムのファイナル公演。2026年12月2日（水）にぴあアリーナMMで開場17:00／開演18:00、オープニングアクトには同じハロー！プロジェクトのロージークロニクルが出演する。全席指定9,800円（税込）で、着席鑑賞のファミリー席も用意。ファンクラブ先行は終了しており、一般発売は11月8日（日）10:00からチケットぴあとイープラスで始まる。",
+      "description": "9月から全国のホールを回った秋ツアー「風林火山・弐」を締めくくるアンジュルムのファイナル公演。2026年12月2日（水）にぴあアリーナMMで開場17:00／開演18:00、オープニングアクトには同じハロー！プロジェクトのロージークロニクルが出演すると告知されていた。全席指定9,800円（税込）で、着席鑑賞のファミリー席も用意。ファンクラブ先行に続き、一般発売は11月8日（日）10:00からチケットぴあとイープラスで予定されていた。",
       "source_url": "https://www.helloproject.com/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/"
     },
     {
@@ -8469,10 +8498,10 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-21T10:00:00+09:00",
-      "general_sale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2642117",
-      "updated_at": "2026-11-28",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-09",
       "id": "ja-highlight-fancon-japan-20261205",
       "name": "2026 HIGHLIGHT FANCON [アイドル18年目の僕らが、異世界ではまさかのデビュー組練習生?!] in JAPAN",
       "release_date": "2026-12-05",
@@ -8486,7 +8515,7 @@
         "K-POP",
         "ファンミーティング"
       ],
-      "description": "韓国のボーイズグループHIGHLIGHTが2026年12月5日（土）に東京・Kanadevia Hallで開くファンコンサート。開場16:00／開演17:00。10月に韓国で3日間行われた同名公演の日本版で、ライブに加えてファンコンならではの新しいコーナー構成が予告されている。全席指定15,400円（税込・ドリンク代別）、未就学児は入場不可。ファンクラブ2次先行は10月26日で締め切られ、一般発売は11月21日（土）10:00からチケットぴあで。",
+      "description": "韓国のボーイズグループHIGHLIGHTが2026年12月5日（土）に東京・Kanadevia Hallで開いたファンコンサート。開場16:00／開演17:00。10月に韓国で3日間行われた同名公演の日本版で、ライブに加えてファンコンならではの新しいコーナー構成が予告されていた。全席指定15,400円（税込・ドリンク代別）、未就学児は入場不可。ファンクラブ2次先行は10月26日で締め切られ、一般発売は11月21日（土）10:00からチケットぴあで。",
       "source_url": "https://bestcalendar.jp/press/160125"
     },
     {
