@@ -8,7 +8,7 @@
 - 신규 8개 / 갱신 2개 (삭제 없음·전량 보존) — 사노 모토하루·iKON 一般発売 12/5 시각 경과로 general_sale true·presale false 전환(iKON은 ぴあ에서 판매 중 확인)
 - 뉴스 인계 처리 0건 중 0건 등재 — leads.ja.jsonl 98건, 최신 리드 2026-09-09(신규 없음). 파일 미수정
 - 설명 복사 묶음 정리 0개 (남은 ja 0개) — 도시별 신규 항목은 각 공연 고유 정보(좌석 구성·투어 내 위치·후원·매진 여부)로 작성, validate 통과
-- 과거 백필 0개(사유: 예매 전 공연 우선). 신규로 EX THEATER ROPPONGI·UMEDA CLUB QUATTRO·duo MUSIC EXCHANGE·TOYOSU PIT·DIAMOND HALL 기존 공연장 보강(duo·DIAMOND HALL은 1건→2건으로 색인 전환)
+- 과거 백필 0개(사유: 예매 전 공연 우선). 신규로 EX THEATER ROPPONGI·UMEDA CLUB QUATTRO·duo MUSIC EXCHANGE·TOYOSU PIT·DIAMOND HALL 기존 공연장 보강(DIAMOND HALL은 1건→2건으로 색인 전환)
 - 티켓팅 진행중 presale +2 / general_sale +7(사노·iKON 전환 2 + 신규 5) / presale 해제 -2
 - description 보강 0개, 이미지 없는 예정 공연 보강 0건(이월)
 - 총 등록 364개 (356 → 364)
