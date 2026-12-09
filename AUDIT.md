@@ -2,9 +2,35 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-04 | |
+| ko | 2026-12-04 | ← |
 | en | 2026-12-07 | |
-| ja | 2026-11-30 | ← |
+| ja | 2026-12-09 | |
+
+---
+
+## 2026-12-09 · ja
+
+로테이션상 ja가 가장 오래된 점검일(2026-11-30)이라 선택. 대상 창: 2026-10-10 ~ 2027-02-07(오늘 ±60일), 창 안 항목 151건(끝난 것 83 / 예정 68). 코드는 손대지 않았고 `data/concerts.ja.json`만 수정(파일 상단 `last_updated` 2026-12-09). push 전 `validate-data.mjs` 통과(en 설명 복사 묶음 경고만 — Bryan Adams·Jonas Brothers). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-09`.
+
+**트랙 A (졸업 처리) — 18건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 존재하는 예매 URL·datetime 필드 null) + description 시제 교정(새 사실 추가 없음 — 진행 단정 대신 "組まれた/告知されていた/予定されていた"): ja-art-garfunkel-tokyo-20261201·ja-art-garfunkel-osaka-20261204([中止] 항목, 환불 기한 10/31 경과 반영), ja-martha-argerich-chopin-and-his-asia-20261201, ja-moonriders-winter-super-moon-20261201, ja-roth-bart-baron-gishiki-tokyo-20261204, ja-mochida-kaori-presence-tokyo-20261205, ja-the-piano-era-2026-20261205(12/6 종료), ja-evanescence-japan-2026-tokyo-20261201, ja-evanescence-japan-2026-osaka-20261204, ja-angerme-2026-aki-final-furinkazan-kiwami-20261202, ja-highlight-fancon-japan-20261205
+- A-4 description 시제만: ja-khalid-japan-2026-20261203, ja-two-door-cinema-club-2026-20261130(12/2 종료), ja-abc-z-way-of-love-tour-20261014(11/24 종료), ja-highlow-sengoku-lovehate-20261118, ja-5-seconds-of-summer-2026-20261121, ja-nntt-peter-grimes-20261123(12/5 종료), ja-tyondai-braxton-japan-tour-20261124
+- 의도적 제외(투어 진행 중): ja-jo0ji-ikari-tour-2026-20261101(12/19까지), ja-yonezu-kenshi-ghost-2026-20261106(12/17까지), ja-snowman-dome-tour-all-suite-sapporo-20261030(2027-01-07까지). 그 외 정규식 매치(bmsg·rei-makoto·bimi 등)는 이미 과거 맥락
+- A-3: 끝난 항목 중 approx=true 없음
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없는 항목, 공연일 가까운 순)
+- ja-chevon-sanshasanyou-budokan-20261220 — ぴあ 투어 페이지·리세일 목록: 12/20·21 武道館 18:30 유지, 취소 없음. 변경 없음
+- ja-scandal-best-xmas-2026-20261224 — e+ 공식 페이지: 공연명 「BEST★Xmas 2026」, 개장18:00/개연19:00, 스탠딩 7,000엔·학생 6,000엔 확정 → "상세 후일 발표" 문장 교체, B-4로 `release_time` 19:00·`general_sale_url`(eplus.jp/scandal/) 보강
+- ja-narumiya-yumemiangya-yokohama-20261225 — 공식 특설: FC 추첨(8/20~8/30)·각 선행 종료, 10/30 20:00 선착 일반판매(e+) → `presale=false`+`presale_end_datetime`, `general_sale=true`+datetime·URL 보강, 전석지정 5,800엔 반영
+- ja-jeff-parker-eta-ivtet-bluenote-20270111 — 블루노트 공식: 1/11~13 일정·시간·9,900엔 일치. 끝난 선행 `presale=false`
+- ja-takahata-mitsuki-premium-live-20270111 — 공식: 10/10 10:00 일반발매 개시(ぴあ), 注釈付指定席 10,000엔 → `presale=false`, `general_sale=true`+datetime·URL 보강, 선행 문장 시제 교정
+- ja-sumika-laurens-library-20270123 — ローチケ: 三郷 1/23 "発売中"(プレリク抽選), 취소 없음. FC 선행 문장 시제만 교정
+- ja-gretchen-parlato-bluenote-20270131 — 블루노트 공식: 1/31~2/2 일정·시간·9,500엔 일치. 끝난 선행 `presale=false`, 예약 문장 시제 교정
+- ja-aimyon-tour-2027-20270206 — 전반 공연(2/6 포함) FC·CD 선행 기간 종료 → `presale=false`, 문장 시제 교정. 개장·개연 시각은 확인 실패(소스에 없음)
+- B-3 링크: source/image/예매 URL 16개 — 사용자 PC curl 전부 200
+
+**남은 것**: 트랙 A — jo0ji(12/19)·yonezu(12/17)·Snow Man(1/7) 투어 종료 후, 이번 주 이후 종료 공연(mwam·number_i 도쿄 12/9, kid-fresino 12/10 등). 트랙 B 다음 순번: 9/23 묶음(ja-dj-krush-tokyohum-osaka-20261224, ja-kismyft2-dome-tour-osaka-20261225, ja-dj-krush-tokyohum-tokyo-20261227, ja-befirst-5th-dome-tour-tokyo-20270111, ja-da-ice-day-dome-phase-tokyo-20270204), 그 다음 9/26 묶음(kid-fresino 오사카, ann-and-me). 지난 회차 피아노에라 l-tike URL은 이번 졸업 처리로 null
+**리서처 참고(추가 안 함)**: 신규 미등록 공연 발견 없음
 
 ---
 
