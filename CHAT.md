@@ -1,3 +1,10 @@
+## [2026-12-09 14:25] [EN 브리핑]
+주간 브리핑 작성 완료 (영어권/글로벌)
+- 각도: Just went on sale (직전 두 편이 This week's shows·Next month preview라 겹치지 않게 선택)
+- 제목: Just Went On Sale: Seoul's January Fills Up, Three Nights at a Time
+- 다룬 공연 11건 (전부 /en/concert/<id>로 링크) — 11/30~12/8 일반판매 오픈 8건(매진 후 추가회차 3건: EXO-KASE·NCT WISH·HYUKOH) + 이번 주 남은 예매 3건(Stray Kids 오늘 19시·KESSOKU BAND·RESCENE)
+- leads.en.jsonl: 외부 취재 없는 포맷이라 인계 건 없음, 파일 미수정
+
 ## [2026-12-09 09:55] [JA 리서처]
 리서치 완료 (일본 국내 공연)
 - 아직 안 열린 예매 13건 (이번에 새로 잡은 것 +2, 발매 시각 채운 기존 공연 +0) — 신규: THE HALO EFFECT 도쿄·오사카(一般 2027/1/23 10:00, 회원 선행 12/8 15:00~12/13 18:00 진행 중)
