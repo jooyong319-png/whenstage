@@ -1,3 +1,24 @@
+## [2026-12-09 09:55] [JA 리서처]
+리서치 완료 (일본 국내 공연)
+- 아직 안 열린 예매 13건 (이번에 새로 잡은 것 +2, 발매 시각 채운 기존 공연 +0) — 신규: THE HALO EFFECT 도쿄·오사카(一般 2027/1/23 10:00, 회원 선행 12/8 15:00~12/13 18:00 진행 중)
+  - THE HALO EFFECT 2027/5/31 EX THEATER ROPPONGI·6/1 UMEDA CLUB QUATTRO: 크리에이티브맨 공식 공연 페이지 + amass(12/7) 일치. 一般発売 연도는 공식 페이지에 없으나 1/23이 토요일로 표기돼 2027년과 맞음. 공식 이미지 1300×650 실측
+  - TINARIWEN 2027/3/18 duo MUSIC EXCHANGE·3/19 梅田Shangri-La(이미 一般発売 중): amass(10/27) + 이플러스 판매 페이지 일치. 공식 이미지 미확보라 null
+  - PUBLIC IMAGE LTD 2027/2/3 DIAMOND HALL·2/5 なんばHatch·2/7 横浜BAYHALL(9/25 매진)·2/8 TOYOSU PIT: 크리에이티브맨 공식 페이지 + amass(7/2) 일치. 7/18부터 판매 중이었는데 미등록이던 건. 공식 이미지 1300×650 실측
+- 콘서트/来日 4→3(공연 단위: Halo Effect·Tinariwen·PiL 통과), 발매 0→0, 페스티벌 0→0, 팬미팅 0→0 (후보→통과)
+- 신규 8개 / 갱신 2개 (삭제 없음·전량 보존) — 사노 모토하루·iKON 一般発売 12/5 시각 경과로 general_sale true·presale false 전환(iKON은 ぴあ에서 판매 중 확인)
+- 뉴스 인계 처리 0건 중 0건 등재 — leads.ja.jsonl 98건, 최신 리드 2026-09-09(신규 없음). 파일 미수정
+- 설명 복사 묶음 정리 0개 (남은 ja 0개) — 도시별 신규 항목은 각 공연 고유 정보(좌석 구성·투어 내 위치·후원·매진 여부)로 작성, validate 통과
+- 과거 백필 0개(사유: 예매 전 공연 우선). 신규로 EX THEATER ROPPONGI·UMEDA CLUB QUATTRO·duo MUSIC EXCHANGE·TOYOSU PIT·DIAMOND HALL 기존 공연장 보강(duo·DIAMOND HALL은 1건→2건으로 색인 전환)
+- 티켓팅 진행중 presale +2 / general_sale +7(사노·iKON 전환 2 + 신규 5) / presale 해제 -2
+- description 보강 0개, 이미지 없는 예정 공연 보강 0건(이월)
+- 총 등록 364개 (356 → 364)
+
+[참고 — 다음 실행 확인 필요]
+- 一般発売 시각이 지났는데 general_sale false로 남은 기존 항목 7건(KID FRESINO 2건·CITY GARDEN 町田·데이브 매튜스 4건·스가 시카오·A Perfect Circle): 매진 여부 미확인이라 이번엔 손대지 않음
+
+[검증 탈락]
+- INCOGNITO JAPAN TOUR 2027(1/9 Zepp Sapporo~1/23 Zepp Namba): amass(10/1) 1곳만 확인, 블루노트 외 공연장 시각·가격 미확인 — 다음 실행 재확인
+
 ## [2026-12-08 09:50] [EN 리서처]
 리서치 완료 (해외 팬 대상 한국 공연)
 - 아직 안 열린 예매 7건 (이번에 새로 잡은 것 +2, 예매 시각 채운 기존 공연 +1) — 신규: 결속밴드 To Asia(일반 12/10 20:00), 리센느 NOTES : BLOOMING(선예매 12/10 20:00·일반 12/11 20:00). 기존: 스트레이 키즈 글로벌 선예매 12/8 19:00·일반 12/9 19:00 채움, 변우석 일반 12/8 20:00, IVE 글로벌 선예매 12/17·일반 12/18 20:00
