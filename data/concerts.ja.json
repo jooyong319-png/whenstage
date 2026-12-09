@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-09",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -8378,14 +8378,14 @@
       "timezone": "Asia/Tokyo",
       "publisher": null,
       "image_url": "https://diskgarage.com/ticket/picture/102272",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-10-31T12:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://eplus.jp/motoharusanoandcb/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-05T10:00:00+09:00",
       "general_sale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2627370",
-      "updated_at": "2026-11-07",
+      "updated_at": "2026-12-09",
       "id": "ja-motoharu-sano-in-and-out-tokyo-garden-theater-20270320",
       "name": "佐野元春 & THE COYOTE BAND “IN & OUT TOUR 2026”（東京ガーデンシアター公演）",
       "release_date": "2027-03-20",
@@ -8946,14 +8946,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-06T18:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://lp.p.pia.jp/event/music/516285/index.html",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-05T15:00:00+09:00",
       "general_sale_url": null,
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-12-09",
       "id": "ja-ikon-fourever-tour-encore-yokohama-20261226",
       "name": "iKON FOUREVER TOUR 横浜アンコール公演",
       "release_date": "2026-12-26",
@@ -9328,6 +9328,230 @@
       ],
       "publisher": "J-WAVE／BAYFM78",
       "description": "ギタリスト、スティーヴ・ハウの術後療養で延期された、イエスの名盤『こわれもの』全曲演奏ジャパンツアーの振替公演。ツアー最終公演は2027年6月4日（金）、東京・立川ステージガーデンで開場18:00／開演19:00。延期前は昭和女子大学人見記念講堂での3日間が予定されていた東京公演のうち、立川での1日がツアーを締めくくる。料金はGOLD25,000円（グッズ付き前方ブロック）、S席14,000円、A席13,000円。オフィシャル先行（抽選）は12月8日23:59まで、一般発売は2027年2月6日10:00。"
+    },
+    {
+      "id": "ja-the-halo-effect-japan-2027-tokyo-20270531",
+      "name": "THE HALO EFFECT 来日公演 2027 東京",
+      "release_date": "2027-05-31",
+      "release_time": "19:00",
+      "platforms": [
+        "EX THEATER ROPPONGI"
+      ],
+      "presale": true,
+      "presale_datetime": "2026-12-08T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T18:00:00+09:00",
+      "presale_url": "https://www.cmp-members.com/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": null,
+      "developer": "The Halo Effect",
+      "publisher": "クリエイティブマンプロダクション",
+      "genres": [
+        "メロディック・デスメタル",
+        "メタル",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/11/1300-14.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/the-halo-effect_2027/",
+      "description": "元イン・フレイムスのメンバーを中心に、ヴォーカルにダーク・トランキュイリティのミカエル・スタンネを迎えたスウェーデンのメロディック・デスメタル・バンド、ザ・ヘイロー・エフェクトの来日公演。東京は2027年5月31日（月）、六本木EX THEATER ROPPONGIで開場18:00／開演19:00。スタンディング9,500円と指定席11,500円の2種（税込・ドリンク代別）が用意され、指定席があるのは東京のみ。クリエイティブマン会員先行が12月8日から13日18:00まで行われ、一般発売は2027年1月23日（土）10:00。",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-the-halo-effect-japan-2027-osaka-20270601",
+      "name": "THE HALO EFFECT 来日公演 2027 大阪",
+      "release_date": "2027-06-01",
+      "release_time": "19:00",
+      "platforms": [
+        "UMEDA CLUB QUATTRO（大阪・梅田）"
+      ],
+      "presale": true,
+      "presale_datetime": "2026-12-08T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T18:00:00+09:00",
+      "presale_url": "https://www.cmp-members.com/",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": null,
+      "developer": "The Halo Effect",
+      "publisher": "クリエイティブマンプロダクション",
+      "genres": [
+        "メロディック・デスメタル",
+        "メタル",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/11/1300-14.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/the-halo-effect_2027/",
+      "description": "ザ・ヘイロー・エフェクト2027年来日の大阪公演で、東京の翌日にあたる6月1日（火）に梅田CLUB QUATTROで行われる。全2公演のうち最終日で、開場18:00／開演19:00。会場はオールスタンディングのみで、料金は9,500円（税込・ドリンク代別）。大阪公演はJ-WAVEに加えFM802が後援に入る。チケットは東京と同じくクリエイティブマンの3A会員・モバイル会員先行（12月13日18:00締切）を経て、2027年1月23日10:00に一般発売となる。",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-tinariwen-japan-2027-tokyo-20270318",
+      "name": "TINARIWEN 来日公演 2027 東京",
+      "release_date": "2027-03-18",
+      "release_time": "19:00",
+      "platforms": [
+        "duo MUSIC EXCHANGE（東京・渋谷）"
+      ],
+      "presale": false,
+      "presale_datetime": "2026-10-27T17:00:00+09:00",
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-14T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/tinariwen/",
+      "developer": "Tinariwen",
+      "publisher": null,
+      "genres": [
+        "デザート・ブルース",
+        "ワールドミュージック",
+        "来日公演"
+      ],
+      "image_url": null,
+      "source_url": "https://amass.jp/192657/",
+      "description": "サハラ砂漠のトゥアレグ族出身ミュージシャンによるデザート・ブルースの先駆者ティナリウェンが、4年ぶりに来日する。東京公演は2027年3月18日（木）、渋谷duo MUSIC EXCHANGEで開場18:00／開演19:00。オールスタンディングで前売8,700円（ドリンク代別）。オフィシャル先行は10月から11月にかけて2回実施され、11月14日10:00からイープラスなどで一般発売中。未就学児は入場不可。",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-tinariwen-japan-2027-osaka-20270319",
+      "name": "TINARIWEN 来日公演 2027 大阪",
+      "release_date": "2027-03-19",
+      "release_time": "19:00",
+      "platforms": [
+        "梅田Shangri-La（大阪）"
+      ],
+      "presale": false,
+      "presale_datetime": "2026-10-27T17:00:00+09:00",
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-14T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/tinariwen/",
+      "developer": "Tinariwen",
+      "publisher": null,
+      "genres": [
+        "デザート・ブルース",
+        "ワールドミュージック",
+        "来日公演"
+      ],
+      "image_url": null,
+      "source_url": "https://amass.jp/192657/",
+      "description": "ティナリウェン2027年来日ツアーの最終公演は、東京の翌日3月19日（金）に大阪・梅田Shangri-Laで行われる。開場18:00／開演19:00、スタンディング前売8,700円（ドリンク代別）。大阪のみオフィシャル先行2回のあとに抽選プレオーダー（11月9日〜10日）が設けられ、一般発売は11月14日10:00に始まった。問い合わせはSMASH WEST。4年ぶりの来日で、日本では東阪2公演のみとなる。",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-public-image-ltd-japan-2027-nagoya-20270203",
+      "name": "PUBLIC IMAGE LTD 来日公演 2027 名古屋",
+      "release_date": "2027-02-03",
+      "release_time": "19:00",
+      "platforms": [
+        "DIAMOND HALL（名古屋）"
+      ],
+      "general_sale": true,
+      "general_sale_url": "https://w.pia.jp/t/public-image-ltd-26/",
+      "publisher": null,
+      "presale": false,
+      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
+      "developer": "Public Image Ltd",
+      "genres": [
+        "ポストパンク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/pil271300.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/pil27/",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "description": "ジョン・ライドン率いるパブリック・イメージ・リミテッド（PiL）の2027年来日ツアーは、名古屋DIAMOND HALLで幕を開ける。2月3日（水）開場18:00／開演19:00、オールスタンディング14,000円（税込・ドリンク代別）。名古屋公演の問い合わせ先はサンデーフォークプロモーションで、全4公演のうち初日。一般発売は2026年7月18日に始まっており、チケットぴあ・イープラス・ローソンチケットで販売中。",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-public-image-ltd-japan-2027-osaka-20270205",
+      "name": "PUBLIC IMAGE LTD 来日公演 2027 大阪",
+      "release_date": "2027-02-05",
+      "release_time": "19:00",
+      "platforms": [
+        "なんばHatch（大阪）"
+      ],
+      "general_sale": true,
+      "general_sale_url": "https://w.pia.jp/t/public-image-ltd-26/",
+      "publisher": null,
+      "presale": false,
+      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
+      "developer": "Public Image Ltd",
+      "genres": [
+        "ポストパンク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/pil271300.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/pil27/",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "description": "パブリック・イメージ・リミテッド2027年来日ツアーの2公演目、大阪公演は2月5日（金）なんばHatch。開場18:00／開演19:00で、ツアー中で唯一、1階スタンディング14,000円に加えて2階指定席16,000円（いずれも税込・ドリンク代別）が用意される。問い合わせはキョードーインフォメーション。2026年7月18日10:00から一般発売中で、海外在住者向けにもイープラスの英語販売窓口がある。",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-public-image-ltd-japan-2027-yokohama-20270207",
+      "name": "PUBLIC IMAGE LTD 来日公演 2027 横浜",
+      "release_date": "2027-02-07",
+      "release_time": "18:00",
+      "platforms": [
+        "横浜BAYHALL"
+      ],
+      "general_sale": false,
+      "general_sale_url": null,
+      "publisher": "クリエイティブマンプロダクション",
+      "presale": false,
+      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
+      "developer": "Public Image Ltd",
+      "genres": [
+        "ポストパンク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/pil271300.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/pil27/",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "description": "パブリック・イメージ・リミテッド2027年来日ツアーの横浜公演は、2月7日（日）横浜BAYHALLで開場17:00／開演18:00と、ツアー唯一の日曜・早い開演時間。オールスタンディング14,000円（税込・ドリンク代別）。2026年7月の会員先行・イープラス先行・一般発売を経て、9月25日にSOLD OUTとなった。チケットはすでに完売しており、同じくクリエイティブマン扱いの東京公演が翌日に控える。",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "ja-public-image-ltd-japan-2027-tokyo-20270208",
+      "name": "PUBLIC IMAGE LTD 来日公演 2027 東京",
+      "release_date": "2027-02-08",
+      "release_time": "19:00",
+      "platforms": [
+        "TOYOSU PIT（東京・豊洲）"
+      ],
+      "general_sale": true,
+      "general_sale_url": "https://eplus.jp/publicimageltd./",
+      "publisher": "クリエイティブマンプロダクション",
+      "presale": false,
+      "general_sale_datetime": "2026-07-18T10:00:00+09:00",
+      "developer": "Public Image Ltd",
+      "genres": [
+        "ポストパンク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/06/pil271300.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/pil27/",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "description": "ジョン・ライドンのパブリック・イメージ・リミテッドによる2027年来日ツアーの最終公演が、2月8日（月）豊洲PIT（TOYOSU PIT）で行われる。開場18:00／開演19:00、オールスタンディング14,000円（税込・ドリンク代別）。前日の横浜公演は完売したが、東京公演は販売中。チケットはイープラス・チケットぴあ・ローソンチケット（Lコード70245）で扱い、問い合わせ先はクリエイティブマン。",
+      "updated_at": "2026-12-09"
     }
   ]
 }
