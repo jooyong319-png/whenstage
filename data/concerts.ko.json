@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-10",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -9180,11 +9180,11 @@
       "presale_datetime": "2026-12-07T20:00:00+09:00",
       "presale_end_datetime": "2026-12-07T23:59:00+09:00",
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-08T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-12-10",
       "related_locale_ids": {
         "en": "en-byeon-woo-seok-secret-library-encore-seoul-20261230"
       }
@@ -9364,11 +9364,14 @@
       "presale_datetime": "2026-12-07T19:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/26016788",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-09T19:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016788",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-10",
+      "related_locale_ids": {
+        "en": "en-stray-kids-run-it-seoul-special-20270101"
+      }
     },
     {
       "id": "ko-kessokuband-to-asia-goyang-20270508",
@@ -9399,7 +9402,10 @@
       "general_sale_datetime": "2026-12-10T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-10",
+      "related_locale_ids": {
+        "en": "en-kessoku-band-to-asia-goyang-20270508"
+      }
     },
     {
       "id": "ko-rescene-notes-blooming-seoul-20270219",
@@ -9429,7 +9435,10 @@
       "general_sale_datetime": "2026-12-11T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-10",
+      "related_locale_ids": {
+        "en": "en-rescene-notes-blooming-seoul-20270219"
+      }
     },
     {
       "id": "ko-mumyeongjeonseol-seoul-encore-20270220",
@@ -9460,6 +9469,249 @@
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26017346",
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": "ko-yoasobi-super-planet-goyang-20270417",
+      "name": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 「초행성」 in Goyang",
+      "release_date": "2027-04-17",
+      "release_time": "19:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고양종합운동장(주경기장)"
+      ],
+      "developer": "요아소비(YOASOBI)",
+      "publisher": null,
+      "description": "일본 듀오 요아소비가 아시아·오세아니아 11개 도시 투어 「초행성(SUPER PLANET)」의 한국 공연을 4월 17일(토) 오후 7시 30분 고양종합운동장 주경기장에서 연다. 2024년 12월 인천 아레나 공연 이후 처음 서는 국내 스타디움 무대다. 멜론티켓 단독 판매로 11월 30일 오후 6시 멤버십 선예매, 같은 날 오후 8시 일반예매가 열려 현재 판매 중이며, 전석 지정석에 SR석 18만7000원·R석 15만4000원·S석 14만3000원, 만 8세 이상 관람가다.",
+      "genres": [
+        "J-POP",
+        "내한공연"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16289995",
+      "presale": false,
+      "presale_datetime": "2026-11-30T18:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-10",
+      "related_locale_ids": {
+        "en": "en-yoasobi-super-planet-goyang-20270417"
+      }
+    },
+    {
+      "id": "ko-sontaejin-bon-voyage-seoul-20270109",
+      "name": "2027 손태진 전국투어 콘서트 'Bon Voyage' - 서울",
+      "release_date": "2027-01-09",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "올림픽공원(올림픽홀)"
+      ],
+      "developer": "손태진",
+      "publisher": null,
+      "description": "손태진의 2027년 전국투어 'Bon Voyage'가 서울 올림픽공원 올림픽홀에서 출항한다. 1월 9일(토) 오후 6시와 10일(일) 오후 4시 두 차례 공연이며 러닝타임은 150분이다. 팬카페 선예매가 11월 19일 오후 7시 NOL 티켓에서 먼저 열렸고, 일반예매는 11월 23일 오후 7시 NOL 티켓과 티켓링크에서 시작됐다. VIP석 16만5000원·R석 14만3000원·S석 12만1000원, 8세 이상 관람가로 서울 이후 부산·성남·고양으로 투어가 이어진다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016461_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202611111420007",
+      "presale": false,
+      "presale_datetime": "2026-11-19T19:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-23T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016461",
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-sontaejin-bon-voyage-busan-20270123",
+      "name": "2027 손태진 전국투어 콘서트 'Bon Voyage' - 부산",
+      "release_date": "2027-01-23",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "부산 소향씨어터(우리은행홀)"
+      ],
+      "developer": "손태진",
+      "publisher": null,
+      "description": "서울 개막 2주 뒤 이어지는 손태진 'Bon Voyage' 투어의 두 번째 도시로, 해운대구 센텀시티의 소향씨어터 우리은행홀에서 1월 23일(토) 오후 5시, 24일(일) 오후 3시에 열린다. 좌석은 R석 16만5000원과 S석 14만3000원 두 등급이며 1인 회차당 8매까지 예매할 수 있다. NOL 티켓에서 판매 중이고 티켓은 12월 29~31일 일괄 배송된다. 공연 시간 150분, 8세 이상 관람가다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016685_p.gif",
+      "source_url": "https://nol.yanolja.com/ticket/products/26016685",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016685",
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-sontaejin-bon-voyage-seongnam-20270220",
+      "name": "2027 손태진 전국투어 콘서트 'Bon Voyage' - 성남",
+      "release_date": "2027-02-20",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "성남아트센터(오페라하우스)"
+      ],
+      "developer": "손태진",
+      "publisher": null,
+      "description": "손태진 투어 'Bon Voyage'의 경기 남부 공연은 분당 성남아트센터 오페라하우스에서 2월 20일(토) 오후 5시와 21일(일) 오후 3시에 열린다. 서울·부산과 달리 A석(11만원)이 추가돼 R석 16만5000원·S석 14만3000원까지 세 등급으로 나뉜다. NOL 티켓에서 예매 대기 상태이며, 이 공연 다음 주말인 2월 27~28일 고양 공연이 이어진다. 150분 공연, 8세 이상 관람가.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017409_p.gif",
+      "source_url": "https://nol.yanolja.com/ticket/products/26017409",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017409",
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-jangminho-hosijeol-hocance-seoul-20261225",
+      "name": "2026-27 장민호 전국투어 콘서트 '호시절 : 호(好)캉스' - 서울",
+      "release_date": "2026-12-25",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "세종대학교(대양홀)"
+      ],
+      "developer": "장민호",
+      "publisher": null,
+      "description": "장민호가 6년 연속 단독 콘서트이자 2026-27 전국투어 '호시절 : 호(好)캉스'를 크리스마스에 서울에서 시작한다. 세종대학교 대양홀에서 12월 25일(금) 오후 6시, 26일(토) 오후 5시, 27일(일) 오후 4시 사흘간 세 차례 열린다. 예스24 티켓 단독으로 11월 26일 오후 8시에 예매가 열렸다. 공연을 앞두고 11월 24일 새 EP 'Essay ep.4'를 발표했으며, 서울 이후 대구·부산으로 투어가 이어진다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16284771",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-26T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-jangminho-hosijeol-hocance-daegu-20270109",
+      "name": "2026-27 장민호 전국투어 콘서트 '호시절 : 호(好)캉스' - 대구",
+      "release_date": "2027-01-09",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "경북대학교(대강당)"
+      ],
+      "developer": "장민호",
+      "publisher": null,
+      "description": "장민호 '호시절 : 호(好)캉스' 투어의 두 번째 도시 대구 공연으로, 경북대학교 대강당에서 1월 9일(토) 오후 5시와 10일(일) 오후 4시 두 차례 열린다. 좌석은 화이트석 15만4000원·민트석 14만3000원으로 나뉘며, 1인 회차당 4매, B·C·D구역 1~2열은 2매까지만 살 수 있다. 예스24 티켓에서 판매 중이다. 1월 말에는 부산 공연이 이어진다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16292371",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-kimwooseok-nice-to-woo-you-seoul-20270116",
+      "name": "2027 KIM WOOSEOK FANMEETING : Nice to WOO You",
+      "release_date": "2027-01-16",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "XSCALA"
+      ],
+      "developer": "김우석",
+      "publisher": null,
+      "description": "SBS '닥터X : 하얀 마피아의 시대'에서 신입 인턴 박태경을 연기한 배우 김우석이 새해 첫 단독 팬미팅 'Nice to WOO You'를 연다. 1월 16일(토) 오후 5시 서울 중구 XSCALA에서 열리며, 토크와 노래 무대에 이어 공연 후 전원 하이터치가 진행되고 사전 추첨으로 뽑힌 팬에게는 친필 사인 폴라로이드를 준다. 예매는 12월 10일(목) 오후 8시 예스24 티켓 단독으로 열린다.",
+      "genres": [
+        "팬미팅",
+        "배우"
+      ],
+      "image_url": null,
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=788624",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-10T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": "ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320",
+      "name": "NIKKE ORCHESTRAL CONCERT 「Echoes of Eternity」",
+      "release_date": "2027-03-20",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고양아람누리(아람극장)"
+      ],
+      "developer": "승리의 여신: 니케(NIKKE)",
+      "publisher": "LIVET",
+      "description": "모바일 게임 '승리의 여신: 니케'의 세 번째 오케스트라 콘서트가 고양아람누리 아람극장에서 3월 20일(토) 오후 7시, 21일(일) 오후 2시·6시 세 차례 열린다. 타카키 히로시가 세 번째로 음악감독·지휘를 맡고 '스페셜 오케스트라 밴드: 니케'가 버전 테마곡과 스토리 이벤트 OST를 연주하며, 써니·강윤정이 게스트 보컬로 나선다. 예매는 12월 15일(화) 오후 8시 멜론티켓에서 열리고 S석 14만3000원·A석 13만2000원, 구매자 전원에게 굿즈 세트를 준다. 주관 원더로크, 8세 이상 관람가.",
+      "genres": [
+        "게임음악",
+        "오케스트라"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261207192701dc0e9a53-267c-4eb2-ae93-8beab8bffd92.png",
+      "source_url": "https://www.gamemeca.com/view.php?gid=1785180",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-15T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-10"
     }
   ]
 }
