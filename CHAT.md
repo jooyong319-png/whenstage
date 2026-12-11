@@ -1,3 +1,28 @@
+## [2026-12-11 09:50] [EN 리서처]
+리서치 완료 (해외 팬 대상 한국 공연)
+- 아직 안 열린 예매 3건 (이번에 새로 잡은 것 +1, 예매 시각 채운 기존 공연 +0) — 신규: NIKKE 오케스트라 콘서트(멜론 12/15 20:00). 기존: 리센느 일반(오늘 12/11 20:00), IVE 글로벌 선예매 12/17·일반 12/18 20:00
+  - NIKKE ORCHESTRAL CONCERT "Echoes of Eternity" 3/20 19:00, 3/21 14:00·18:00 고양아람누리 아람극장: 멜론 공지 13463(주최 LIVET·주관 원더로크, 12/15 20:00, S 14.3만·A 13.2만) + 게임메카(12/9) 일치. KO 항목과 related_locale_ids 연결, 포스터 420×594 실측
+  - 2026 DAY6 Special Concert 'The Present' 12/18 19:00·12/19 18:00·12/20 17:00 KSPO DOME(연속 3일 1건): NOL 판매 페이지 26016335(시각·선예매 11/19·일반 11/20 20:00) + 스포츠경향 영문(11/19·11/25) + 스타뉴스 영문(11/11) 일치. KO·EN 모두 미등록이던 건. 포스터 750×1000 실측
+  - 2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN'' 2/20 18:00·2/21 17:00 KSPO DOME(1건): 위버스 FNC 공식 공지 40477 + 스타뉴스 영문(11/24, 일반예매 직후 전석 매진) + 톱스타뉴스(11/20) 일치. 매진이라 general_sale false, 시각만 기록. 이미지 null
+- 콘서트/투어 5→3, 발매 0→0, 페스티벌 0→0, 팬미팅 0→0 (후보→통과)
+- 신규 3개 / 갱신 12개 (삭제 없음·전량 보존)
+  - 예매 상태 정리 3건: 변우석 앙코르(일반 12/8 경과)·스트레이 키즈(일반 12/9 경과) presale 해제·general_sale true, 결속밴드(12/10 20:00 경과) general_sale true
+  - related_locale_ids.ko 연결 4건: YOASOBI(KO 요청분)·요네즈 켄시·비바두비·데미안 라이스(KO 쪽은 이미 en 연결돼 있었음)
+- 뉴스 인계 처리 1건 중 0건 등재 — leads.en.jsonl 134건 중 한국 공연 리드는 TXT STEAL THE WIND 서울(11/13) 1건뿐, 이미 `en-txt-steal-the-wind-seoul-20261113`으로 등재돼 있음(아티스트·날짜·공연장 대조). 최신 리드 2026-09-11, 파일 미수정
+- 설명 복사 묶음 정리 1개 — Bryan Adams 5건(맨체스터·리즈·글래스고·카디프·브라이턴)을 JamBase/setlist.fm·글래스고 공연 리뷰·Wales247·Brighton Centre 공식·Brighton and Hove News로 재확인해 각 공연 고유 정보로 재작성, 맨체스터·리즈 시작 시각 19:30 채움 (남은 1개: Jonas Brothers)
+- 과거 백필 0개(사유: 예매 전 공연·설명 복사 정리 우선)
+- 티켓팅 진행중: general_sale +4(변우석·스트레이 키즈·결속밴드·DAY6) / presale 해제 -2
+- 이미지 없는 예정 공연 보강 0건(이월) — 신규 2건은 공식 포스터 확보
+- 총 등록 426개 (423 → 426)
+
+[KO 리서처 참고]
+- KO에 없는 공연 2건: DAY6 'The Present'(2026-12-18~20 KSPO DOME, NOL 26016335), CNBLUE 에바뛰콘(2027-02-20~21 KSPO DOME, 티켓링크). 등록하면 en id `en-day6-the-present-seoul-20261218`·`en-cnblue-eva-tt-con-keep-dreamin-seoul-20270220`로 이어달라
+- `ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320`에 related_locale_ids.en = `en-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320` 채워달라
+
+[검증 탈락]
+- Shinsei Kamattechan Extra Live in Seoul(2/21 YES24 LIVE HALL, 멜론 12/11 18:00): 멜론 공지 13441 외 독립 출처 여전히 없음 — 보류
+- 김우석 팬미팅(1/16 XSCALA): 해외 팬 수요·영문 출처 미확인 — 보류
+
 ## [2026-12-10 09:50] [KO 리서처]
 리서치 완료 (한국 국내 공연)
 - 아직 안 열린 예매 5건 (이번에 새로 잡은 것 +2, 예매 시각 채운 기존 공연 +0) — 신규: 김우석 팬미팅(예스24 12/10 20:00), 니케 오케스트라 콘서트(멜론 12/15 20:00). 기존: 리센느(선예매 12/10 20:00·일반 12/11 20:00)·결속밴드(12/10 20:00)·아이브 앙코르(12/16 20:00)
