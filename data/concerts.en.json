@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-11",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -351,7 +351,7 @@
       "id": "en-bryan-adams-roll-with-the-punches-manchester-20250509",
       "name": "Bryan Adams: Roll With The Punches - Manchester",
       "release_date": "2025-05-09",
-      "release_time": null,
+      "release_time": "19:30",
       "release_date_approx": false,
       "timezone": "Europe/London",
       "category": "concert_tour",
@@ -360,20 +360,21 @@
       ],
       "developer": "Bryan Adams",
       "publisher": null,
-      "description": "Bryan Adams played AO Arena in Manchester on 2025-05-09, part of the twelve-date UK and Ireland leg of his Roll With The Punches tour that ran from Newcastle on May 8 to Dublin on May 23, 2025. Sets drew on three decades of material alongside songs from the album that gave the tour its name, which arrived later that year.",
+      "description": "Manchester's AO Arena hosted the second night of Bryan Adams' May 2025 Roll With The Punches run, one day after the Newcastle opener. The 7:30pm show began with the new title track before Run to You and Somebody, and ran through (Everything I Do) I Do It for You and Summer of '69 before ending on All for Love. The record of the same name had not yet been released.",
       "genres": [
         "Rock",
         "Classic Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg/250px-BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg",
-      "source_url": "https://www.bryanadams.com/tours/uk-ireland-2025-roll-with-the-punches-tour"
+      "source_url": "https://www.jambase.com/show/bryan-adams-ao-arena-20250509",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "en-bryan-adams-roll-with-the-punches-leeds-20250510",
       "name": "Bryan Adams: Roll With The Punches - Leeds",
       "release_date": "2025-05-10",
-      "release_time": null,
+      "release_time": "19:30",
       "release_date_approx": false,
       "timezone": "Europe/London",
       "category": "concert_tour",
@@ -382,14 +383,15 @@
       ],
       "developer": "Bryan Adams",
       "publisher": null,
-      "description": "Bryan Adams played First Direct Arena in Leeds on 2025-05-10, part of the twelve-date UK and Ireland leg of his Roll With The Punches tour that ran from Newcastle on May 8 to Dublin on May 23, 2025. Sets drew on three decades of material alongside songs from the album that gave the tour its name, which arrived later that year.",
+      "description": "Leeds was the third stop of the May 2025 UK and Ireland leg, a Saturday night at First Direct Arena with a 7:30pm start, sandwiched between Manchester the evening before and a trip north to Aberdeen's P&J Live on Sunday. It was the only Yorkshire date of that spring run.",
       "genres": [
         "Rock",
         "Classic Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg/250px-BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg",
-      "source_url": "https://www.bryanadams.com/tours/uk-ireland-2025-roll-with-the-punches-tour"
+      "source_url": "https://www.jambase.com/show/bryan-adams-first-direct-arena-20250510",
+      "updated_at": "2026-12-11"
     },
     {
       "release_time": "19:30",
@@ -425,14 +427,15 @@
       ],
       "developer": "Bryan Adams",
       "publisher": null,
-      "description": "Bryan Adams played OVO Hydro in Glasgow on 2025-05-13, part of the twelve-date UK and Ireland leg of his Roll With The Punches tour that ran from Newcastle on May 8 to Dublin on May 23, 2025. Sets drew on three decades of material alongside songs from the album that gave the tour its name, which arrived later that year.",
+      "description": "The Scottish Event Campus opened its doors at 6:30pm for this Tuesday show at OVO Hydro, the tour's second Scottish date after Aberdeen. Several fans who were there noted that Adams' band came out wearing kilts for Glasgow. He came back for an acoustic Straight From the Heart and finished the night with All for Love.",
       "genres": [
         "Rock",
         "Classic Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg/250px-BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg",
-      "source_url": "https://www.bryanadams.com/tours/uk-ireland-2025-roll-with-the-punches-tour"
+      "source_url": "https://www.glasgowmusic.co.uk/viewReview.php?blogId=569",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "en-deafheaven-boston-20250513",
@@ -1730,14 +1733,15 @@
       ],
       "developer": "Bryan Adams",
       "publisher": null,
-      "description": "Bryan Adams played Utilita Arena Cardiff in Cardiff on 2025-12-09, one of three extra UK arena dates added after his sixteenth studio album Roll With The Punches entered the Official UK Albums Chart at number three. The short run also took in Hull and Cardiff, and the sets opened acoustically on a small B-stage before moving through his back catalogue.",
+      "description": "Utilita Arena Cardiff was the middle night of a three-date December 2025 add-on, slotted between Hull Connexin Live on the 8th and Brighton on the 10th. The shows were announced in September once the new album had charted strongly, with a presale on September 10 and general sale on September 12 at 9am. Adams then flew to Gdansk to continue in mainland Europe.",
       "genres": [
         "Rock",
         "Classic Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg/250px-BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg",
-      "source_url": "https://www.totalntertainment.com/music/bryan-adams-announces-dec-2025-uk-arena-shows/"
+      "source_url": "https://www.wales247.co.uk/bryan-adams-to-rock-cardiffs-utilita-arena-this-december",
+      "updated_at": "2026-12-11"
     },
     {
       "id": "en-bryan-adams-roll-with-the-punches-brighton-20251210",
@@ -1752,14 +1756,15 @@
       ],
       "developer": "Bryan Adams",
       "publisher": null,
-      "description": "Bryan Adams played Brighton Centre in Brighton on 2025-12-10, one of three extra UK arena dates added after his sixteenth studio album Roll With The Punches entered the Official UK Albums Chart at number three. The short run also took in Hull and Cardiff, and the sets opened acoustically on a small B-stage before moving through his back catalogue.",
+      "description": "The Brighton Centre gig on Wednesday, December 10, 2025 was the final UK date of the year, promoted by TEG Live Europe. Doors were at 6:30pm and the venue listed Adams on stage from 8pm until about 10:15pm. Every fan was handed an LED wristband, and he played with Keith Scott, Pat Steward and Gary Breit, ending alone on acoustic guitar with Christmas.",
       "genres": [
         "Rock",
         "Classic Rock",
         "Tour"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg/250px-BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg",
-      "source_url": "https://www.totalntertainment.com/music/bryan-adams-announces-dec-2025-uk-arena-shows/"
+      "source_url": "https://www.brightonandhovenews.org/2025/12/13/bryan-adams-brighton-concert-has-elements-of-a-huge-stadium-event/",
+      "updated_at": "2026-12-11"
     },
     {
       "release_time": "20:00",
@@ -10992,7 +10997,7 @@
       "general_sale_datetime": "2026-10-22T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://world.nol.com/en/ticket/products/26015024",
-      "updated_at": "2026-11-10",
+      "updated_at": "2026-12-11",
       "id": "en-kenshi-yonezu-ghost-world-tour-incheon-20270114",
       "name": "KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST in Korea",
       "release_date": "2027-01-14",
@@ -11009,7 +11014,10 @@
         "Concert"
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26015024_p.gif",
-      "source_url": "https://sports.khan.co.kr/en/article/202610170100007"
+      "source_url": "https://sports.khan.co.kr/en/article/202610170100007",
+      "related_locale_ids": {
+        "ko": "ko-kenshi-yonezu-ghost-world-tour-incheon-20270114"
+      }
     },
     {
       "release_date_approx": false,
@@ -11022,7 +11030,7 @@
       "general_sale_datetime": "2026-10-16T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://world.nol.com/en/ticket/products/26014497",
-      "updated_at": "2026-11-10",
+      "updated_at": "2026-12-11",
       "id": "en-beabadoobee-powerlines-tour-seoul-20270323",
       "name": "beabadoobee: The Powerlines Tour in Seoul",
       "release_date": "2027-03-23",
@@ -11039,7 +11047,10 @@
         "Concert"
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014497_p.gif",
-      "source_url": "https://sports.khan.co.kr/en/article/202610072035007"
+      "source_url": "https://sports.khan.co.kr/en/article/202610072035007",
+      "related_locale_ids": {
+        "ko": "ko-beabadoobee-powerlines-tour-seoul-20270323"
+      }
     },
     {
       "release_date_approx": false,
@@ -11052,7 +11063,7 @@
       "general_sale_datetime": "2026-10-23T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://world.nol.com/en/ticket/products/26015096",
-      "updated_at": "2026-11-10",
+      "updated_at": "2026-12-11",
       "id": "en-damien-rice-o-25th-anniversary-tour-seoul-20270227",
       "name": "Damien Rice 'O' 25th Anniversary Tour in Seoul",
       "release_date": "2027-02-27",
@@ -11069,7 +11080,10 @@
         "Concert"
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26015096_p.gif",
-      "source_url": "https://sports.khan.co.kr/en/article/202610162142007"
+      "source_url": "https://sports.khan.co.kr/en/article/202610162142007",
+      "related_locale_ids": {
+        "ko": "ko-damien-rice-o-25th-anniversary-seoul-20270227"
+      }
     },
     {
       "id": "en-super-junior-83z-1983-fancon-busan-20270123",
@@ -11246,14 +11260,14 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261120130818387a0c1a-2932-4bcc-8735-e436dbf77e05.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-07T20:00:00+09:00",
       "presale_end_datetime": "2026-12-07T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-08T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-11",
       "related_locale_ids": {
         "ko": "ko-byeonwooseok-secret-library-encore-seoul-20261230"
       }
@@ -11378,13 +11392,13 @@
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
       "source_url": "https://sports.khan.co.kr/en/article/202611250900007",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-08T19:00:00+09:00",
       "presale_url": "https://nol.yanolja.com/ticket/products/26016788",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-09T19:00:00+09:00",
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016788",
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-11",
       "related_locale_ids": {
         "ko": "ko-straykids-run-it-seoul-special-20270101"
       }
@@ -11417,7 +11431,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-11",
       "id": "en-kessoku-band-to-asia-goyang-20270508",
       "name": "KESSOKU BAND ASIA TOUR 2027 \"To Asia.\" in Seoul",
       "release_date": "2027-05-08",
@@ -11439,7 +11453,7 @@
       "presale": false,
       "presale_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-10T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
@@ -11484,7 +11498,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-11",
       "id": "en-yoasobi-super-planet-goyang-20270417",
       "name": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 \"Super Planet\" in Goyang",
       "release_date": "2027-04-17",
@@ -11508,7 +11522,96 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-30T20:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-yoasobi-super-planet-goyang-20270417"
+      }
+    },
+    {
+      "id": "en-day6-the-present-seoul-20261218",
+      "name": "2026 DAY6 Special Concert 'The Present' - Seoul",
+      "release_date": "2026-12-18",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "DAY6",
+      "publisher": "JYP Entertainment",
+      "description": "DAY6 close out 2026 with their year-end special concert The Present at KSPO Dome, playing December 18 at 7pm, December 19 at 6pm and December 20 at 5pm KST with the arena opened up to 360-degree seating. Every seat costs 154,000 won. NOL sold the shows, with My Day 6th-term fan club presale on November 19 and general sale on November 20 at 8pm KST, plus a separate global booking page. Tickets can only be used by the original buyer.",
+      "genres": [
+        "K-Rock",
+        "Band",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016335_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202611192222007",
+      "presale": false,
+      "presale_datetime": "2026-11-19T20:00:00+09:00",
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016335",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "en-cnblue-eva-tt-con-keep-dreamin-seoul-20270220",
+      "name": "2027 CNBLUE LIVE 'EVA-TT CON - KEEP DREAMIN', KEEP RUNNIN'' - Seoul",
+      "release_date": "2027-02-20",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "CNBLUE",
+      "publisher": "FNC Entertainment",
+      "description": "CNBLUE play KSPO Dome for the first time since their debut, on February 20, 2027 at 6pm and February 21 at 5pm KST. The show is named after the band's signature chant and follows their 20-city 3LOGY world tour. Seats ranged from 121,000 to 165,000 won, ages 8 and up. After a membership presale on Ticketlink from November 20, both nights sold out as soon as general sale opened on November 23 at 8pm KST, when overseas fans could also book through Trip.com.",
+      "genres": [
+        "K-Rock",
+        "Band",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://weverse.io/cnblue/notice/40477",
+      "presale": false,
+      "presale_datetime": "2026-11-20T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": "2026-11-23T20:00:00+09:00",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "en-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320",
+      "name": "NIKKE ORCHESTRAL CONCERT \"Echoes of Eternity\" - Goyang",
+      "release_date": "2027-03-20",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Goyang Aram Nuri, Goyang(Aram Theater)"
+      ],
+      "developer": "Goddess of Victory: NIKKE",
+      "publisher": "LIVET",
+      "description": "The third orchestral concert for the mobile game Goddess of Victory: NIKKE comes to Aram Theater at Goyang Aram Nuri, northwest of Seoul, with three performances: March 20, 2027 at 7pm and March 21 at 2pm and 6pm KST. Tickets go on sale on Melon Ticket on December 15, 2026 at 8pm KST, first come first served, at 143,000 won for S seats and 132,000 won for A seats. Every buyer receives a goods set with an in-game reward code. Ages 8 and up.",
+      "genres": [
+        "Game Music",
+        "Orchestra",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261207192701dc0e9a53-267c-4eb2-ae93-8beab8bffd92.png",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
+      "presale": false,
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-15T20:00:00+09:00",
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320"
+      },
+      "updated_at": "2026-12-11"
     }
   ]
 }
