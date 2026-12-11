@@ -2,9 +2,34 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-04 | ← |
-| en | 2026-12-07 | |
+| ko | 2026-12-11 | |
+| en | 2026-12-07 | ← |
 | ja | 2026-12-09 | |
+
+---
+
+## 2026-12-11 · ko
+
+로테이션상 ko가 가장 오래된 점검일(2026-12-04)이라 선택. 대상 창: 2026-10-12 ~ 2027-02-09(오늘 ±60일), 창 안 항목 139건(끝난 것 79 / 예정 60). 코드는 손대지 않았고 `data/concerts.ko.json`만 수정(파일 상단 `last_updated` 2026-12-11). push 전 `validate-data.mjs` 통과(en Jonas Brothers 설명 복사 묶음 경고만). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-11`.
+
+**트랙 A (졸업 처리) — 10건**
+- A-1/A-2 끝난 공연(12/5~12/8)의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 예매 URL·datetime 필드 null) + description 시제 교정(새 사실 추가 없음 — 진행 단정 대신 "일정을 잡았다/안내됐다/소개됐다"): ko-kanaboon-critical-hit-parade-seoul-20261205, ko-khalid-always-summer-somewhere-goyang-20261205, ko-yuuri-live-2026-seoul-20261205(12/6 종료), ko-mumyeongjeonseol-incheon-20261205, ko-kimjanghoon-dasinalda-seoul-20261205(12/6 종료 — 고양 12/13 항목은 별도·미변경), ko-rain-the-smoke-seoul-20261205(12/6 종료), ko-and2ble-winter-inside-fancon-seoul-20261205, ko-zazenboys-matsuri-session-seoul-20261206, ko-namjin-60th-chilgok-20261206, ko-slowdive-live-2026-seoul-20261208
+- A-3: 끝난 항목 중 approx=true 없음
+- 확인 후 손대지 않음: triples·lisa·riize(music_release)·bol4의 "예정" 매치는 과거 맥락 — 지난 회차 판단과 동일
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순)
+- ko-parkjinyoung-wet-seoul-20261224 — NOL 26014222 '2026 박진영 콘서트 〈WET〉' 2026.12.24~26 일치, 취소 공지 없음. 변경 없음
+- ko-hanroro-question-mark-incheon-20270102 — 멜론 오픈공지 13130: 1/2(토) 6PM·1/3(일) 5PM 일치. 티켓 오픈 문장 시제 교정
+- ko-fujiikaze-prema-world-tour-seoul-20270109 — 멜론 상품 213396 2027.01.09 일치, 취소·연기 공지 없음. 변경 없음
+- ko-maroon5-live-in-korea-goyang-20270127 — NOL 26011315 '마룬5 내한공연' 2027.01.27 (수) 오후 8시 일치. B-4로 `general_sale_url`(NOL 상품) 보강, 일반 판매 문장 시제 교정
+- ko-leeseungyoon-zero-goyang-20261211 — NOL 26015138 '2026 이승윤 콘서트 ［0］' 12/11~13 일치(오늘 첫 회). B-4로 `general_sale_url`·`image_url`(NOL 포스터) 보강
+- ko-byunjinsub-time-machine-seoul-encore-20261219 — NOL 26015752 2026.12.19 일치. 티켓 오픈 문장 시제 교정
+- ko-leeseungchul-the-voice-incheon-20261212 — NOL 26011556 2026.12.12 일치, 취소 공지 없음. 변경 없음
+- ko-kwonjinah-this-winter-daegu-20261212 — NOL 26013115 2026.12.12~13 일치. 변경 없음
+- B-3 링크: source/image/예매 URL 19개 — 사용자 PC curl 전부 200. 예매처 페이지의 '취소' 매치는 모두 환불규정 문구(공연 취소 아님)
+
+**남은 것**: 트랙 A 대기 없음(12/9 이후 끝난·끝날 항목은 다음 회차 — 예: leeseungyoon 12/13, leeseungchul·davichi·dynamicduo 부산 12/12 등). 트랙 B 다음 순번(11/9 묶음 남은 것): ko-dynamicduo-once-in-a-while-busan-20261212(다음 회차엔 종료 — 졸업 처리로), ko-dynamicduo-once-in-a-while-daejeon-20261219, ko-kwonjinah-this-winter-busan-20261225, ko-parkseojin-my-name-is-seojin-god-seoul-20261225, ko-mumyeongjeonseol-busan-encore-20261231, ko-touched-highlight-v-seoul-20270123, 그 다음 ko-kenshi-yonezu-ghost-world-tour-incheon-20270114(11/12)
+**리서처 참고(추가 안 함)**: 신규 미등록 공연 발견 없음. ko-and2ble `release_date`(12/05 vs 실제 첫날 12/04) 건은 이번 졸업 처리 후에도 미해결 — 운영자 판단 필요
 
 ---
 
