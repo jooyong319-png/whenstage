@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -6129,9 +6129,9 @@
         "J-POP",
         "ロック"
       ],
-      "image_url": null,
+      "image_url": "https://miyamotohiroji.com/iamhero/og/img_og202611.jpg",
       "source_url": "https://miyamotohiroji.com/iamhero",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-12",
       "presale": false,
       "general_sale": false
     },
@@ -6204,9 +6204,9 @@
         "J-POP",
         "ロック"
       ],
-      "image_url": null,
+      "image_url": "https://miyamotohiroji.com/iamhero/og/img_og202611.jpg",
       "source_url": "https://miyamotohiroji.com/iamhero",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-12",
       "presale": false,
       "general_sale": false
     },
@@ -8028,7 +8028,7 @@
         "ロック",
         "来日公演"
       ],
-      "image_url": null,
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/10/SIX60-261300.jpg",
       "source_url": "https://www.creativeman.co.jp/event/six60-26/",
       "presale": false,
       "presale_datetime": "2026-10-16T15:00:00+09:00",
@@ -8036,7 +8036,7 @@
       "presale_url": "https://www.cmp-members.com/tickets/six60/",
       "general_sale": true,
       "general_sale_datetime": "2026-10-24T10:00:00+09:00",
-      "updated_at": "2026-10-24"
+      "updated_at": "2026-12-12"
     },
     {
       "id": "ja-the-lemon-twigs-japan-tour-2027-tokyo-20270122",
@@ -9121,14 +9121,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-24T17:00:00+09:00",
       "presale_end_datetime": "2026-12-06T23:59:00+09:00",
       "presale_url": "https://eplus.jp/converge/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-12T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/converge/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-12",
       "id": "ja-converge-japan-tour-2027-osaka-20270113",
       "name": "CONVERGE JAPAN TOUR 2027 大阪公演",
       "release_date": "2027-01-13",
@@ -9151,14 +9151,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-24T17:00:00+09:00",
       "presale_end_datetime": "2026-12-06T23:59:00+09:00",
       "presale_url": "https://eplus.jp/converge/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-12T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/converge/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-12",
       "id": "ja-converge-japan-tour-2027-nagoya-20270114",
       "name": "CONVERGE JAPAN TOUR 2027 名古屋公演",
       "release_date": "2027-01-14",
@@ -9181,14 +9181,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-24T17:00:00+09:00",
       "presale_end_datetime": "2026-12-06T23:59:00+09:00",
       "presale_url": "https://eplus.jp/converge/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-12T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/converge/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-12",
       "id": "ja-converge-japan-tour-2027-tokyo-20270115",
       "name": "CONVERGE JAPAN TOUR 2027 東京公演",
       "release_date": "2027-01-15",
@@ -9581,6 +9581,204 @@
       "category": "concert_tour",
       "description": "ジョン・ライドンのパブリック・イメージ・リミテッドによる2027年来日ツアーの最終公演が、2月8日（月）豊洲PIT（TOYOSU PIT）で行われる。開場18:00／開演19:00、オールスタンディング14,000円（税込・ドリンク代別）。前日の横浜公演は完売したが、東京公演は販売中。チケットはイープラス・チケットぴあ・ローソンチケット（Lコード70245）で扱い、問い合わせ先はクリエイティブマン。",
       "updated_at": "2026-12-09"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "developer": "Paul Simon",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "フォーク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/se2k7TEqxx42fMd3w3LZVNkA7nXrwHHhpXaafBCG.jpg",
+      "source_url": "https://www.udo.jp/news/PaulSimon27_announce",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "id": "ja-paul-simon-quiet-celebration-japan-2027-tokyo-20270420",
+      "name": "Paul Simon A Quiet Celebration Japan 2027 東京公演",
+      "release_date": "2027-04-20",
+      "release_time": "19:00",
+      "platforms": [
+        "東京国際フォーラム（ホールA）"
+      ],
+      "presale": true,
+      "presale_datetime": "2026-12-12T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "description": "ソロとしては1991年以来36年ぶりとなるポール・サイモンの来日ツアーが、4月20日（火）・21日（水）の東京国際フォーラム ホールA 2日間で幕を開ける。両日とも開場18:00／開演19:00。S席22,000円・A席21,000円（税込）。ウドー・プレミアムメンバーズ先行（S席・先着、1公演2枚まで）が12月12日12:00から18日18:00まで、ウドー・メンバーズ先行が12月14日12:00から受け付けられ、一般発売は2027年1月23日10:00。主催はJ-WAVE／TOKYO FM、企画・招聘・制作はウドー音楽事務所。未就学児は入場不可。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "developer": "Paul Simon",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "フォーク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/se2k7TEqxx42fMd3w3LZVNkA7nXrwHHhpXaafBCG.jpg",
+      "source_url": "https://www.udo.jp/news/PaulSimon27_announce",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "id": "ja-paul-simon-quiet-celebration-japan-2027-hiroshima-20270423",
+      "name": "Paul Simon A Quiet Celebration Japan 2027 広島公演",
+      "release_date": "2027-04-23",
+      "release_time": "18:30",
+      "platforms": [
+        "広島上野学園ホール"
+      ],
+      "presale": false,
+      "description": "ポール・サイモン36年ぶりのソロ来日ツアーで唯一の中国地方公演が、4月23日（金）に広島上野学園ホールで行われる。開場17:45／開演18:30と、東京・大阪より30分早いスタート。料金はS席22,000円・A席21,000円（税込）。ほかの都市と異なり、ウドー・プレミアムメンバーズおよびウドー・メンバーズの先行受付は実施されず、2027年1月23日10:00の一般発売から販売が始まる。問い合わせ先は夢番地。未就学児の入場は不可。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "developer": "Paul Simon",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "フォーク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/se2k7TEqxx42fMd3w3LZVNkA7nXrwHHhpXaafBCG.jpg",
+      "source_url": "https://www.udo.jp/news/PaulSimon27_announce",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "id": "ja-paul-simon-quiet-celebration-japan-2027-osaka-20270426",
+      "name": "Paul Simon A Quiet Celebration Japan 2027 大阪公演",
+      "release_date": "2027-04-26",
+      "release_time": "19:00",
+      "platforms": [
+        "フェスティバルホール（大阪）"
+      ],
+      "presale": true,
+      "presale_datetime": "2026-12-12T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "description": "ポール・サイモンの来日ツアー〈A Quiet Celebration Japan 2027〉関西公演は、4月26日（月）に中之島のフェスティバルホールで一夜限り。開場18:00／開演19:00。主催はFM COCOLO／FM802で、問い合わせはウドー音楽事務所大阪。2023年作『七つの詩篇』の全曲演奏に続き、ソロとサイモン＆ガーファンクル時代の楽曲を新アレンジで聴かせる構成。S席先着のウドー・プレミアムメンバーズ先行は12月12日正午開始、一般発売は2027年1月23日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "developer": "Paul Simon",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "フォーク",
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/se2k7TEqxx42fMd3w3LZVNkA7nXrwHHhpXaafBCG.jpg",
+      "source_url": "https://www.udo.jp/news/PaulSimon27_announce",
+      "general_sale": false,
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "id": "ja-paul-simon-quiet-celebration-japan-2027-fukuoka-20270428",
+      "name": "Paul Simon A Quiet Celebration Japan 2027 福岡公演",
+      "release_date": "2027-04-28",
+      "release_time": "18:30",
+      "platforms": [
+        "福岡サンパレス ホテル＆ホール"
+      ],
+      "presale": true,
+      "presale_datetime": "2026-12-12T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_url": "https://www.udo.jp/shows/PaulSimon27",
+      "description": "36年ぶりとなるポール・サイモンのソロ来日ツアーの最終公演が、4月28日（水）に福岡サンパレス ホテル＆ホールで開かれる。開場17:45／開演18:30。主催はFM FUKUOKA／LOVE FM、問い合わせはBASE CAMP。ウドーの会員先行（12月12日・14日開始）に加え、福岡だけは主催者電話先行（S席・先着、1人4枚まで）が12月21日12:00から2027年1月22日まで実施される。一般発売は1月23日10:00、S席22,000円・A席21,000円（税込）。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "id": "ja-katseye-wildworld-tour-yokohama-arena-20270127",
+      "name": "KATSEYE: THE WILDWORLD TOUR in JAPAN",
+      "release_date": "2027-01-27",
+      "release_time": "19:30",
+      "platforms": [
+        "横浜アリーナ"
+      ],
+      "developer": "KATSEYE",
+      "publisher": "Live Nation H.I.P.",
+      "genres": [
+        "ポップ",
+        "ガールズグループ",
+        "来日公演"
+      ],
+      "image_url": null,
+      "source_url": "https://weverse.io/katseye/notice/40505?hl=ja",
+      "presale": false,
+      "presale_datetime": "2026-10-29T18:00:00+09:00",
+      "general_sale": false,
+      "general_sale_url": "https://l-tike.com/order/?gLcode=76100",
+      "description": "グローバル・ガールグループKATSEYEのワールドツアー〈THE WILDWORLD TOUR〉アジア・オセアニア編の初日で、唯一の日本公演。1月27日（水）横浜アリーナで、開場17:30／開演19:30（当初の19:00から変更）。グループ初のアリーナ規模での来日となる。料金はGOLD席52,800円からA席12,800円まで5種（税込）。ファンクラブEYEKONSの抽選先行（10月29日18:00開始）からオフィシャル1次抽選先行（11月29日締切）まで段階的に販売され、先行で規定枚数に達した場合は一般発売を行わないと告知されている。6歳未満入場不可。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "id": "ja-jet-japan-tour-get-born-2027-osaka-20270311",
+      "name": "JET JAPAN TOUR \"GET BORN\" 2027 大阪公演",
+      "release_date": "2027-03-11",
+      "release_time": "19:00",
+      "platforms": [
+        "心斎橋BIGCAT（大阪）"
+      ],
+      "developer": "JET",
+      "publisher": null,
+      "genres": [
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://eplus.jp/s/image/0000002655/0000002655_2.jpg",
+      "source_url": "https://eplus.jp/jet_japan/",
+      "presale": false,
+      "presale_datetime": "2026-11-05T19:00:00+09:00",
+      "presale_end_datetime": "2026-11-15T23:59:00+09:00",
+      "general_sale": false,
+      "presale_url": "https://eplus.jp/jet_japan/",
+      "description": "オーストラリア・メルボルン出身のロックバンドJETが9年ぶりに行う来日ツアーの初日。3月11日（木）心斎橋BIGCATで、開場18:00／開演19:00。2003年のデビュー作『GET BORN』をフィーチャーし、「Are You Gonna Be My Girl」などアルバムから10曲以上を演奏する予定。大阪はオールスタンディングのみで12,000円（税込・ドリンク代別）、オープニングアクトあり（予定）。イープラスのプレオーダー抽選は11月5日〜15日に実施された。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-12",
+      "id": "ja-jet-japan-tour-get-born-2027-tokyo-20270312",
+      "name": "JET JAPAN TOUR \"GET BORN\" 2027 東京公演",
+      "release_date": "2027-03-12",
+      "release_time": "19:00",
+      "platforms": [
+        "EX THEATER ROPPONGI"
+      ],
+      "developer": "JET",
+      "publisher": null,
+      "genres": [
+        "ロック",
+        "来日公演"
+      ],
+      "image_url": "https://eplus.jp/s/image/0000002655/0000002655_2.jpg",
+      "source_url": "https://eplus.jp/jet_japan/",
+      "presale": false,
+      "presale_datetime": "2026-11-05T19:00:00+09:00",
+      "presale_end_datetime": "2026-11-15T23:59:00+09:00",
+      "general_sale": false,
+      "presale_url": "https://eplus.jp/jet_japan/",
+      "description": "2007年に日本武道館で単独公演を行ったJETの、2018年以来となる東京公演。全2公演の来日ツアー最終日として3月12日（金）にEX THEATER ROPPONGIで開催され、開場18:00／開演19:00。東京のみ指定席（13,000円）が用意され、スタンディングは12,000円（いずれも税込・ドリンク代別）。小学生未満は保護者1名につき1名まで膝上鑑賞無料。デビュー・アルバム『GET BORN』の楽曲を中心に披露する。"
     }
   ]
 }
