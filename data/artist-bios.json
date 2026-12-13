@@ -1549,6 +1549,48 @@
         "agency": "오드엔터테인먼트",
         "members": "2인조",
         "debut": "2011.12.16"
+      },
+      "결속밴드": {
+        "text": "결속밴드(KESSOKU BAND)는 하마지 아키의 4컷 만화를 원작으로 2022년 10월 방영된 TV 애니메이션 '봇치 더 록!'의 작중 밴드다. 주인공 고토 히토리 역의 아오야마 요시노를 비롯해 스즈시로 사유미, 미즈노 사쿠, 하세가와 이쿠미 등 성우 4인이 보컬을 맡고, 2022년 12월 발매한 풀앨범 '결속밴드'가 일본 빌보드 다운로드 앨범 차트 1위를 여러 차례 차지하며 애니메이션 밖에서도 큰 인기를 얻었다. 이후 극장 총집편 주제가와 단독 공연으로 실제 밴드처럼 활동을 이어가고 있다.",
+        "agency": "애니플렉스(Aniplex)",
+        "members": "4인조(성우 보컬)",
+        "debut": "2022"
+      },
+      "리센느": {
+        "text": "리센느(RESCENE)는 더뮤즈엔터테인먼트가 선보인 첫 걸그룹으로 원이, 리브, 미나미, 메이, 제나 5명으로 구성됐다. 2024년 2월 선공개곡 'YoYo'에 이어 3월 26일 싱글 'Re:Scene'으로 정식 데뷔했으며, '향기로 다시 장면을 떠올린다'는 콘셉트를 팀 정체성으로 내세운다. 2024년 발표곡 'LOVE ATTACK'이 뒤늦게 역주행해 멜론 톱100 1위에 오르며 이름을 널리 알렸다.",
+        "agency": "더뮤즈엔터테인먼트",
+        "members": "5인조",
+        "debut": "2024.03.26"
+      },
+      "요아소비": {
+        "text": "요아소비(YOASOBI)는 작곡가 Ayase와 보컬 ikura(이쿠타 리라)로 이뤄진 일본 2인조 유닛이다. '소설을 음악으로 만든다'는 콘셉트로 2019년 '밤을 달리다(夜に駆ける)'를 발표해 큰 반향을 일으켰고, 이후 애니메이션 주제가 등을 통해 국내외로 활동 무대를 넓혀왔다.",
+        "agency": "소니뮤직엔터테인먼트",
+        "members": "2인조",
+        "debut": "2019.11.16"
+      },
+      "손태진": {
+        "text": "손태진은 서울대학교 성악과 출신의 베이스 바리톤 가수로, JTBC '팬텀싱어' 첫 시즌에서 우승해 크로스오버 4중창 포르테 디 콰트로의 멤버로 이름을 알렸다. 2023년 MBN '불타는 트롯맨'에서 처음 트로트에 도전해 최종 우승을 차지하며 '제1대 트롯맨'에 올랐다. 이후 정규 1집 '샤인'을 내고 전국 투어를 이어가며 성악과 트로트를 넘나드는 솔로 활동을 펼치고 있다.",
+        "agency": "미스틱스토리",
+        "members": "솔로",
+        "debut": null
+      },
+      "장민호": {
+        "text": "장민호는 1997년 아이돌 그룹 유비스(U-BeS)로 데뷔한 뒤 발라드 가수를 거쳐 2011년 트로트 가수로 새 출발한 이력의 가수다. 2013년 '남자는 말합니다'로 전환점을 맞았고, 2020년 TV조선 '내일은 미스터트롯'에서 최종 6위로 TOP7에 오르며 긴 무명 끝에 전성기를 맞았다. 이후 노래와 공연은 물론 예능과 진행까지 활동 영역을 넓히며 남성 트로트계를 대표하는 가수로 자리 잡았다.",
+        "agency": "호엔터테인먼트",
+        "members": "솔로",
+        "debut": "1997"
+      },
+      "김우석": {
+        "text": "김우석은 2015년 보이그룹 업텐션(UP10TION)으로 데뷔했고, 2019년 Mnet '프로듀스 X 101'에서 최종 2위를 차지해 프로젝트 그룹 X1으로 활동했다. 2020년 미니앨범 '1ST DESIRE [GREED]'로 솔로 가수로 나선 뒤 연기 활동을 병행했으며, 군 전역 후 복귀작인 SBS '닥터X : 하얀 마피아의 시대'에서 신입 인턴 박태경 역으로 배우로서 주목받았다.",
+        "agency": null,
+        "members": "솔로",
+        "debut": "2015.09.10"
+      },
+      "승리의 여신: 니케": {
+        "text": "'승리의 여신: 니케'는 시프트업이 개발하고 레벨 인피니트가 서비스하는 모바일 건슈팅 RPG로, 2022년 11월 4일 출시됐다. 인류를 위협하는 '랩쳐'에 맞서 싸우는 인형 병기 '니케'들의 이야기를 그린 포스트 아포칼립스 세계관이 특징이다. 사와노 히로유키가 작곡한 테마곡 'TuNGSTeN'을 비롯한 게임 OST가 호평을 받으며 오케스트라 콘서트로도 이어지고 있다.",
+        "agency": null,
+        "members": null,
+        "debut": null
       }
     },
     "en": {
@@ -3735,6 +3777,36 @@
         "agency": "JYP Entertainment",
         "members": "8 members",
         "debut": "2018-03-25"
+      },
+      "KESSOKU BAND": {
+        "text": "KESSOKU BAND is the fictional group at the center of Bocchi the Rock!, the TV anime adapted from Aki Hamaji's four-panel manga that aired in October 2022. Its songs are sung by the voice cast, led by Yoshino Aoyama as guitarist Hitori Goto alongside Sayumi Suzushiro, Saku Mizuno and Ikumi Hasegawa. The band's self-titled album, released in December 2022, topped Billboard Japan's download album chart several times, and the group has since kept going with film theme songs and live shows of its own.",
+        "agency": "Aniplex",
+        "members": "4 members (voice cast)",
+        "debut": "2022"
+      },
+      "RESCENE": {
+        "text": "RESCENE is a five-member South Korean girl group, made up of Woni, Liv, Minami, May and Zena, and the first girl group from The Muze Entertainment. They released the pre-debut single 'YoYo' in February 2024 and officially debuted on March 26, 2024 with the single 'Re:Scene', built around the idea of scent bringing back a scene from memory. Their 2024 track 'LOVE ATTACK' later climbed back up the charts and reached No. 1 on Melon's Top 100.",
+        "agency": "The Muze Entertainment",
+        "members": "5 members",
+        "debut": "March 26, 2024"
+      },
+      "YOASOBI": {
+        "text": "YOASOBI is a Japanese duo of composer Ayase and vocalist ikura (Lilas Ikuta), formed around the idea of turning short stories into songs. Their 2019 debut single 'Yoru ni Kakeru' became a breakout streaming hit, and anime theme songs such as 'Idol' carried them to audiences well beyond Japan.",
+        "agency": "Sony Music Entertainment Japan",
+        "members": "2 members",
+        "debut": "November 16, 2019"
+      },
+      "CNBLUE": {
+        "text": "CNBLUE is a South Korean band under FNC Entertainment, currently made up of Jung Yong-hwa, Lee Jung-shin and Kang Min-hyuk. They debuted in Korea in January 2010 with 'I'm a Loner', drawing both rock listeners and idol fans, and the members write and compose much of their own material.",
+        "agency": "FNC Entertainment",
+        "members": "3 members",
+        "debut": "January 14, 2010"
+      },
+      "Goddess of Victory: NIKKE": {
+        "text": "Goddess of Victory: NIKKE is a mobile shooter RPG developed by Korean studio SHIFT UP and published by Level Infinite, launched on November 4, 2022. Set in a post-apocalyptic world, it follows the android soldiers called Nikkes as they fight the invading Raptures. Its soundtrack, including the Hiroyuki Sawano-composed theme 'TuNGSTeN', has a following of its own and has grown into a series of orchestral concerts.",
+        "agency": null,
+        "members": null,
+        "debut": null
       }
     },
     "ja": {
@@ -5243,6 +5315,42 @@
         "agency": null,
         "members": "5人組",
         "debut": "1968年結成"
+      },
+      "The Halo Effect": {
+        "text": "ザ・ヘイロー・エフェクトは、イン・フレイムスの元メンバー5人が2019年にスウェーデン・ヨーテボリで結成したメロディック・デスメタル・バンド。ヴォーカルはダーク・トランキュイリティのミカエル・スタンネが務め、イェスパー・ストロムブラッド、ニクラス・エンゲリンらが参加している。90年代の「ヨーテボリ・サウンド」を正面から受け継ぐ作風で、2022年にNuclear Blastからデビュー・アルバム『Days of the Lost』を発表した。",
+        "agency": "Nuclear Blast",
+        "members": "5人組",
+        "debut": "2019"
+      },
+      "Tinariwen": {
+        "text": "ティナリウェンは、サハラ砂漠に暮らす遊牧民トゥアレグ出身のミュージシャンたちによる音楽集団。1970年代末に結成され、エレキギターを軸にした反復的なグルーヴと伝統的な旋律を組み合わせた「デザート・ブルース」の先駆者として知られる。2012年にはアルバム『Tassili』でグラミー賞最優秀ワールド・ミュージック・アルバム賞を受賞している。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Public Image Ltd": {
+        "text": "パブリック・イメージ・リミテッド（PiL）は、セックス・ピストルズ解散後のジョン・ライドンが1978年にロンドンで結成したバンド。ダブやノイズを取り入れた実験的なサウンドでポストパンクの方向性を切り開き、デビュー曲「Public Image」や『Metal Box』などで知られる。メンバーの入れ替わりと活動休止を経ながら、ライドンを中心に現在も作品発表とツアーを続けている。",
+        "agency": null,
+        "members": null,
+        "debut": "1978"
+      },
+      "Paul Simon": {
+        "text": "ポール・サイモンはアメリカのシンガーソングライター。1960年代にアート・ガーファンクルとのデュオ、サイモン&ガーファンクルで「サウンド・オブ・サイレンス」「明日に架ける橋」などのヒットを生み、ソロ転向後も南アフリカの音楽家と制作した『グレイスランド』（1986年）などで高い評価を得た。2018年に大規模ツアーからの引退を表明したが、近年は小規模な会場を中心としたツアーで再びステージに立っている。",
+        "agency": null,
+        "members": "ソロ",
+        "debut": null
+      },
+      "KATSEYE": {
+        "text": "KATSEYEは、HYBEとゲフィン・レコードの共同プロジェクトであるオーディション番組『The Debut: Dream Academy』から誕生したグローバル・ガールグループ。メンバーは複数の国の出身で構成され、2024年にEP『SIS (Soft Is Strong)』でデビューした。",
+        "agency": "HYBE × Geffen Records",
+        "members": "6人組",
+        "debut": "2024"
+      },
+      "JET": {
+        "text": "JETは2001年にオーストラリア・メルボルンで結成されたロックバンド。ニック・セスター、クリス・セスターの兄弟とキャメロン・マンシーを中心に、60〜70年代のクラシック・ロックを下敷きにしたストレートなサウンドを鳴らす。2003年のデビュー・アルバム『GET BORN』と「Are You Gonna Be My Girl」の世界的ヒットで知られ、同作はARIAアワード6部門を受賞した。",
+        "agency": null,
+        "members": null,
+        "debut": "2001"
       }
     }
   }
