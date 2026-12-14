@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -7941,18 +7941,18 @@
       ],
       "developer": "Yo La Tengo",
       "publisher": null,
-      "description": "Yo La Tengo return to the Bowery Ballroom for eight consecutive nights of their long-running Hanukkah benefit residency, opening December 4 and closing December 11, 2026. Each evening pairs a surprise comedian and a surprise musical guest with a Yo La Tengo set that repeats no song across the run, usually ending in an all-covers encore. Proceeds go to charity, and tickets went on sale July 24.",
+      "description": "Yo La Tengo returned to the Bowery Ballroom for eight consecutive nights of their long-running Hanukkah benefit residency, which opened December 4 and closed December 11, 2026. Each evening was billed to pair a surprise comedian and a surprise musical guest with a Yo La Tengo set that repeats no song across the run, usually ending in an all-covers encore. Proceeds were earmarked for charity, and tickets went on sale July 24.",
       "genres": [
         "Indie Rock",
         "Residency"
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Yo_La_Tengo_-_Sala_Apolo_2010.jpg/960px-Yo_La_Tengo_-_Sala_Apolo_2010.jpg",
       "source_url": "https://matadorrecords.com/blogs/news/yo-la-tengo-hanukkah-2026",
-      "general_sale": true,
-      "general_sale_datetime": "2026-07-24T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/event/000064F0DFF524D2",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "presale": false,
-      "updated_at": "2026-09-22"
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-khalid-always-summer-somewhere-seoul-20261205",
@@ -8024,7 +8024,7 @@
       ],
       "developer": "Slowdive",
       "publisher": "Live Nation Korea",
-      "description": "British shoegaze band Slowdive return to Seoul for a headline show at KBS Arena at 8 p.m. on December 8, 2026, promoted by Live Nation Korea. The group formed in Reading in 1989 around Neil Halstead and Rachel Goswell and has toured steadily since its 2014 reunion. Tickets went on general sale on August 28, 2026 through Ticketlink and NOL, priced at 132,000 won for standing and reserved R seats and 143,000 won for reserved P.",
+      "description": "British shoegaze band Slowdive returned to Seoul for a headline show scheduled at KBS Arena at 8 p.m. on December 8, 2026, promoted by Live Nation Korea. The group formed in Reading in 1989 around Neil Halstead and Rachel Goswell and has toured steadily since its 2014 reunion. Tickets went on general sale on August 28, 2026 through Ticketlink and NOL, priced at 132,000 won for standing and reserved R seats and 143,000 won for reserved P.",
       "genres": [
         "Rock",
         "Shoegaze",
@@ -8032,10 +8032,10 @@
       ],
       "image_url": null,
       "source_url": "https://sports.khan.co.kr/en/article/202608212058007/",
-      "updated_at": "2026-09-25",
+      "updated_at": "2026-12-14",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-28T12:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "related_locale_ids": {
         "ko": "ko-slowdive-live-2026-seoul-20261208"
       }
@@ -8053,7 +8053,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness open their Best Of The Darkness arena tour at the OVO Hydro in Glasgow on December 8, 2026, the first night of their largest headline run in twenty years. The set is built around a career-spanning selection drawn from all eight studio albums, from 2003's Permission To Land through 2025's Dreams On Toast. Feeder and A support on every date, Feeder having replaced Brothers Osborne, who withdrew from the tour in October.",
+      "description": "The Darkness were scheduled to open their Best Of The Darkness arena tour at the OVO Hydro in Glasgow on December 8, 2026, the first night of their largest headline run in twenty years. The set was built around a career-spanning selection drawn from all eight studio albums, from 2003's Permission To Land through 2025's Dreams On Toast. Feeder and A were billed as support on every date, Feeder having replaced Brothers Osborne, who withdrew from the tour in October.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8061,8 +8061,9 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "updated_at": "2026-11-27"
+      "general_sale": false,
+      "updated_at": "2026-12-14",
+      "presale": false
     },
     {
       "release_time": null,
@@ -8078,7 +8079,7 @@
         "Ball Arena, Denver, CO"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Jonas Brothers bring The Burning Up Tour All Over Again to Ball Arena in Denver on December 9, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisits the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa joins as support.",
+      "description": "The Jonas Brothers were scheduled to bring The Burning Up Tour All Over Again to Ball Arena in Denver on December 9, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisited the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa were billed as support.",
       "genres": [
         "Pop",
         "Pop Rock",
@@ -8086,9 +8087,9 @@
       ],
       "source_url": "https://www.xfinitymobilearena.com/news/detail/jonas-brothers-bring-the-burning-up-tour-all-over-again-to-45-cities-across-north-america-this-fall",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-21T10:00:00-06:00",
-      "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1052712"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null
     },
     {
       "id": "en-the-darkness-leeds-20261209",
@@ -8103,7 +8104,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness bring their Best Of The Darkness tour to the First Direct Arena in Leeds on December 9, 2026. Promoted by AEG Presents, the show pairs the band's greatest hits with deeper fan favourites picked from eight albums recorded over more than two decades. Feeder are special guests, replacing Brothers Osborne after the American duo withdrew in October, with British rock band A opening the evening.",
+      "description": "The Darkness were scheduled to bring their Best Of The Darkness tour to the First Direct Arena in Leeds on December 9, 2026. Promoted by AEG Presents, the show was billed to pair the band's greatest hits with deeper fan favourites picked from eight albums recorded over more than two decades. Feeder were billed as special guests, replacing Brothers Osborne after the American duo withdrew in October, with British rock band A opening the evening.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8111,9 +8112,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/the-darkness-leeds-09-12-2026/event/1F006372D3AB8347",
-      "updated_at": "2026-11-27"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-14",
+      "presale": false
     },
     {
       "id": "en-goose-goosemas-atlantic-city-20261211",
@@ -8174,7 +8176,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness play the AO Arena in Manchester on December 11, 2026 as part of the Best Of The Darkness arena tour. The band promise a hits-led set spanning their whole catalogue, staged at the largest indoor venues they have headlined since the mid-2000s. Feeder, who replaced Brothers Osborne on the bill in October, and A appear as support, with tickets sold through AXS, Ticketmaster and See Tickets.",
+      "description": "The Darkness were scheduled to play the AO Arena in Manchester on December 11, 2026 as part of the Best Of The Darkness arena tour. The band promised a hits-led set spanning their whole catalogue, staged at the largest indoor venues they had headlined since the mid-2000s. Feeder, who replaced Brothers Osborne on the bill in October, and A were billed as support, with tickets sold through AXS, Ticketmaster and See Tickets.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8182,9 +8184,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/the-darkness-bands-of-brothers-arena-manchester-11-12-2026/event/1F0064C889672E02",
-      "updated_at": "2026-11-27"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-14",
+      "presale": false
     },
     {
       "id": "en-davichi-in-our-scenes-seoul-20261212",
@@ -8199,19 +8202,19 @@
       ],
       "developer": "DAVICHI",
       "publisher": null,
-      "description": "DAVICHI return to KSPO Dome in Seoul's Olympic Park for the first time in 17 years with two year-end shows on December 12 and 13, 2026. The duo are staging it in the round, opening all 360 degrees of the arena to seating. Night 1 starts at 6pm KST and runs about 120 minutes. The fan club presale opens October 6 at 6pm KST and the general sale October 8 at 7pm KST.",
+      "description": "DAVICHI returned to KSPO Dome in Seoul's Olympic Park for the first time in 17 years with two year-end shows scheduled on December 12 and 13, 2026. The duo planned the shows in the round, opening all 360 degrees of the arena to seating. Night 1 was set to start at 6pm KST and run about 120 minutes. The fan club presale opened October 6 at 6pm KST and the general sale October 8 at 7pm KST.",
       "genres": [
         "K-Pop",
         "Concert"
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014056_p.gif",
       "source_url": "https://www.kpopmap.com/k-pop-duo-davichi-announce-2026-concert-at-kspo-dome/",
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-14",
       "presale": false,
-      "presale_datetime": "2026-10-06T18:00:00+09:00",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-08T19:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014056",
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-davichi-in-our-scenes-seoul-20261212"
       }
@@ -8229,7 +8232,7 @@
       ],
       "developer": "DOMi & JD BECK",
       "publisher": null,
-      "description": "Grammy-nominated jazz duo DOMi & JD BECK give their first headline Seoul concert at Gonggam Hall on December 12, 2026 at 7 p.m., on the Asian leg of the WHO ASKED? Tour. Korean listeners know the pair partly through their work on BTS member RM's solo material. Keyboardist DOMi and drummer JD Beck built their reputation on the album NOT TiGHT and on a live show that leans heavily on improvisation.",
+      "description": "Grammy-nominated jazz duo DOMi & JD BECK were scheduled to give their first headline Seoul concert at Gonggam Hall on December 12, 2026 at 7 p.m., on the Asian leg of the WHO ASKED? Tour. Korean listeners know the pair partly through their work on BTS member RM's solo material. Keyboardist DOMi and drummer JD Beck built their reputation on the album NOT TiGHT and on a live show that leans heavily on improvisation.",
       "genres": [
         "Jazz",
         "Fusion",
@@ -8237,11 +8240,12 @@
       ],
       "image_url": null,
       "source_url": "https://www.domiandjdbeck.com/tour/",
-      "updated_at": "2026-09-29",
-      "general_sale": true,
+      "updated_at": "2026-12-14",
+      "general_sale": false,
       "related_locale_ids": {
         "ko": "ko-domi-jdbeck-who-asked-seoul-20261212"
-      }
+      },
+      "presale": false
     },
     {
       "id": "en-the-darkness-birmingham-20261212",
@@ -8256,7 +8260,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness headline Utilita Arena Birmingham on December 12, 2026 on their Best Of The Darkness tour. The run follows Crock Of Hits, the band's first self-curated greatest hits collection, and gathers material from Permission To Land onwards. AEG Presents promotes the tour, and Feeder and A are billed as support across all seven arena shows after Brothers Osborne withdrew in October.",
+      "description": "The Darkness were scheduled to headline Utilita Arena Birmingham on December 12, 2026 on their Best Of The Darkness tour. The run follows Crock Of Hits, the band's first self-curated greatest hits collection, and gathers material from Permission To Land onwards. AEG Presents promotes the tour, and Feeder and A were billed as support across all seven arena shows after Brothers Osborne withdrew in October.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8264,9 +8268,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/the-darkness-birmingham-12-12-2026/event/23006372DA441A82",
-      "updated_at": "2026-11-27"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-14",
+      "presale": false
     },
     {
       "id": "en-the-darkness-cardiff-20261213",
@@ -8281,7 +8286,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness perform at Utilita Arena Cardiff on December 13, 2026, the Welsh stop on their Best Of The Darkness arena tour. Justin Hawkins and the band draw the setlist from eight studio albums, including 2025's Dreams On Toast, which reached number two on the UK Official Albums Chart. Feeder join as special guests alongside A, with tickets on general sale now.",
+      "description": "The Darkness were scheduled to perform at Utilita Arena Cardiff on December 13, 2026, the Welsh stop on their Best Of The Darkness arena tour. Justin Hawkins and the band were set to draw the setlist from eight studio albums, including 2025's Dreams On Toast, which reached number two on the UK Official Albums Chart. Feeder were billed as special guests alongside A.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8289,9 +8294,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/event/3600636ECB369692",
-      "updated_at": "2026-12-07"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-14",
+      "presale": false
     },
     {
       "id": "en-the-darkness-brighton-20261215",
@@ -8419,7 +8425,7 @@
       ],
       "image_url": null,
       "source_url": "https://www.allkpop.com/article/2026/09/wave-to-earth-to-close-the-pieces-tour-with-two-seoul-concerts-in-december",
-      "updated_at": "2026-09-25",
+      "updated_at": "2026-12-14",
       "presale": false,
       "general_sale": false,
       "related_locale_ids": {
@@ -8758,7 +8764,7 @@
       ],
       "developer": "Eagles",
       "publisher": null,
-      "description": "The Eagles extend their Las Vegas residency into 2027 with four additional Sphere performances on January 15, 16, 22 and 23. The run began in September 2024 and now stands at seventy-two shows, the longest of any act at the venue. Tickets start at 175 dollars including taxes and fees. The band opened 2026 by becoming the first act certified quadruple Diamond by the RIAA.",
+      "description": "The Eagles extend their Las Vegas residency into 2027 with four additional Sphere performances on January 15, 16, 22 and 23. The run began in September 2024, and two further dates on January 8 and 9 were added in October 2026, bringing the total to seventy-four shows, the longest of any act at the venue. Tickets start at 175 dollars including taxes and fees. The band opened 2026 by becoming the first act certified quadruple Diamond by the RIAA.",
       "genres": [
         "Rock",
         "Residency",
@@ -8766,14 +8772,15 @@
       ],
       "image_url": null,
       "source_url": "https://www.fox5vegas.com/2026/08/04/eagles-extend-residency-las-vegas-sphere-with-new-dates/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-08-12T10:00:00-07:00",
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": true,
       "general_sale_datetime": "2026-08-14T10:00:00-07:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null
+      "general_sale_url": null,
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-john-mulaney-takes-manhattan-msg-20270115",
@@ -8800,13 +8807,14 @@
       "release_time": null,
       "release_date_approx": false,
       "publisher": null,
-      "image_url": null
+      "image_url": null,
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-aespa-synk-complaexity-london-20270116",
       "name": "aespa LIVE TOUR - SYNK : Complaexity - London",
       "release_date": "2027-01-16",
-      "release_time": null,
+      "release_time": "20:00",
       "release_date_approx": false,
       "timezone": "Europe/London",
       "category": "concert_tour",
@@ -8825,7 +8833,8 @@
       "source_url": "https://www.theo2.co.uk/events/detail/aespa-2027",
       "presale": false,
       "general_sale": true,
-      "general_sale_url": "https://www.axs.com/events/1425626/aespa-tickets"
+      "general_sale_url": "https://www.axs.com/events/1425626/aespa-tickets",
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-system-of-a-down-faith-no-more-sydney-20270122",
@@ -8857,13 +8866,14 @@
       "general_sale": true,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": null
+      "general_sale_url": null,
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-david-byrnes-night-london-20270123",
       "name": "David Byrne's Night 2027 - London",
       "release_date": "2027-01-23",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Europe/London",
       "category": "concert_tour",
@@ -8882,7 +8892,8 @@
       "source_url": "https://www.nme.com/news/music/david-byrnes-night-tribute-featuring-members-of-english-teacher-the-pogues-and-more-announce-2027-uk-tour-3967974",
       "presale": false,
       "general_sale": true,
-      "general_sale_url": "https://www.universe.com/events/byrnes-night-tickets-KQSX1Y"
+      "general_sale_url": "https://www.universe.com/events/byrnes-night-tickets-KQSX1Y",
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-maroon-5-asia-2027-seoul-20270127",
@@ -8936,13 +8947,14 @@
         "Album"
       ],
       "image_url": null,
-      "source_url": "https://www.simpleminds.com/2026/09/03/new-album-sacrosanct/"
+      "source_url": "https://www.simpleminds.com/2026/09/03/new-album-sacrosanct/",
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-dinosaur-jr-there-near-brooklyn-20270211",
       "name": "Dinosaur Jr.: There Near Tour - Brooklyn",
       "release_date": "2027-02-11",
-      "release_time": null,
+      "release_time": "20:00",
       "release_date_approx": false,
       "timezone": "America/New_York",
       "category": "concert_tour",
@@ -8960,7 +8972,8 @@
       "image_url": null,
       "source_url": "https://consequence.net/2026/08/dinosaur-jr-2027-north-american-tour-there-near-stream/",
       "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.com/dinosaur-jr-tickets/artist/966351"
+      "general_sale_url": "https://www.ticketmaster.com/dinosaur-jr-tickets/artist/966351",
+      "updated_at": "2026-12-14"
     },
     {
       "id": "en-ride-here-and-now-london-20270213",
