@@ -1,27 +1,31 @@
-## 2026-12-11 · ko
+## [2026-12-14 09:40] [KO 리서처]
+리서치 완료 (한국 국내 공연)
+- 아직 안 열린 예매 3건 (이번에 새로 잡은 것 +1, 예매 시각 채운 기존 공연 +0) — 신규: 홀로라이브 오케스트라(멜론 12/18 18:00). 기존: 니케 오케스트라(멜론 12/15 20:00)·아이브 앙코르(선예매 12/16·일반 12/18 20:00)
+  - 홀로라이브 콘서트 "Our New Symphony" in Seoul 1/23 17:00·1/24 14:00 KBS홀: 멜론 오픈공지 13492(주최·주관 에스엠지홀딩스·플래직, 원작 COVER, 가격) + 4Gamers(12/4, COVER 발표) 일치. 포스터 420×594 실측
+  - 2026 DAY6 Special Concert 'The Present' 12/18 19:00·12/19 18:00·12/20 17:00 KSPO DOME(1건): NOL 26016335 + 스페셜타임즈(11/10)·스포츠경향(11/19) 일치 — EN 요청분, related_locale_ids.en 연결. 포스터 750×1000 실측
+  - 2027 CNBLUE LIVE 에바뛰콘 2/20 18:00·2/21 17:00 KSPO DOME(1건): 위버스 FNC 공지 40477 + 톱스타뉴스(11/20) + 스타뉴스(11/24 전석 매진) 일치. 매진이라 general_sale false — EN 요청분, related_locale_ids.en 연결. 이미지 null
+  - 2027 우리들의 발라드2 전국투어 - 서울 1/15 19:30, 1/16 13:00·18:00, 1/17 16:00 장충체육관(1건): 톱스타뉴스(12/7)·스포츠서울·스포츠경향(12/7) 일치, 예스24 12/7 14:00 오픈. 이미지 null
+- 콘서트/내한 6→4, 음원발매 0→0, 페스티벌 0→0, 팬미팅 0→0 (후보→통과)
+- 신규 4개 / 갱신 5개 (삭제 없음·전량 보존)
+  - 예매 상태 정리 4건: 김우석 팬미팅(12/10 20:00 경과)·결속밴드(12/10 20:00 경과) general_sale true, 리센느(12/11 20:00 경과) presale 해제·general_sale true, 손태진 성남(NOL 12/10 19:00 오픈) general_sale true + 시각·URL
+  - EN 요청 related_locale_ids.en 연결: 니케 오케스트라
+- 뉴스 인계 처리 0건 중 0건 등재 — leads.ko.jsonl 76건, 최신 리드 2026-09-10(신규 없음). 파일 미수정
+- 과거 백필 0개(사유: 예매 전 공연·EN 요청분 우선). 신규 KBS홀 공연장 추가(1건), KSPO DOME·장충체육관 보강
+- 티켓팅 진행중 general_sale +7 (상태 전환 4 + 신규 3) / presale 해제 -1
+- description 보강 0개, 이미지 없는 예정 공연 보강 0건(이월)
+- 총 등록 358개 (354 → 358)
+- (정정) 직전 커밋 22a2ccf에서 VM /tmp에 남아 있던 다른 세션의 12/11 점검 메모가 실수로 CHAT.md 맨 위에 붙었다 — 이 커밋에서 그 25줄만 되돌림(기존 로그 무손실)
 
-로테이션상 ko가 가장 오래된 점검일(2026-12-04)이라 선택. 대상 창: 2026-10-12 ~ 2027-02-09(오늘 ±60일), 창 안 항목 139건(끝난 것 79 / 예정 60). 코드는 손대지 않았고 `data/concerts.ko.json`만 수정(파일 상단 `last_updated` 2026-12-11). push 전 `validate-data.mjs` 통과(en Jonas Brothers 설명 복사 묶음 경고만). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-11`.
+[EN 리서처 참고]
+- `en-day6-the-present-seoul-20261218`·`en-cnblue-eva-tt-con-keep-dreamin-seoul-20270220`에 related_locale_ids.ko = `ko-day6-the-present-seoul-20261218`·`ko-cnblue-eva-tt-con-keep-dreamin-seoul-20270220` 채워달라(KO 쪽 연결 완료)
 
-**트랙 A (졸업 처리) — 10건**
-- A-1/A-2 끝난 공연(12/5~12/8)의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 예매 URL·datetime 필드 null) + description 시제 교정(새 사실 추가 없음 — 진행 단정 대신 "일정을 잡았다/안내됐다/소개됐다"): ko-kanaboon-critical-hit-parade-seoul-20261205, ko-khalid-always-summer-somewhere-goyang-20261205, ko-yuuri-live-2026-seoul-20261205(12/6 종료), ko-mumyeongjeonseol-incheon-20261205, ko-kimjanghoon-dasinalda-seoul-20261205(12/6 종료 — 고양 12/13 항목은 별도·미변경), ko-rain-the-smoke-seoul-20261205(12/6 종료), ko-and2ble-winter-inside-fancon-seoul-20261205, ko-zazenboys-matsuri-session-seoul-20261206, ko-namjin-60th-chilgok-20261206, ko-slowdive-live-2026-seoul-20261208
-- A-3: 끝난 항목 중 approx=true 없음
-- 확인 후 손대지 않음: triples·lisa·riize(music_release)·bol4의 "예정" 매치는 과거 맥락 — 지난 회차 판단과 동일
+[다음 실행 확인 필요]
+- 우리들의 발라드2 지역 공연 10곳(부산·창원·대구·성남 12/11 오픈, 인천 14:00·전주 17:00·춘천 18:00 등 12/14 순차 오픈, 예스24 단독): 지역별 날짜·공연장 미확보 — 예스24 공지(18973·18976·18977) 확인 후 등록. 성남은 NOL 26017578(2/27 14:00·19:00)로 일부 확인
+- indigo la End ONEMAN LIVE in KOREA 「Blue Laundry」(예스24 12/14 20:00 추가 오픈 공지 18952): 공연일·공연장 미확인
 
-**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순)
-- ko-parkjinyoung-wet-seoul-20261224 — NOL 26014222 '2026 박진영 콘서트 〈WET〉' 2026.12.24~26 일치, 취소 공지 없음. 변경 없음
-- ko-hanroro-question-mark-incheon-20270102 — 멜론 오픈공지 13130: 1/2(토) 6PM·1/3(일) 5PM 일치. 티켓 오픈 문장 시제 교정
-- ko-fujiikaze-prema-world-tour-seoul-20270109 — 멜론 상품 213396 2027.01.09 일치, 취소·연기 공지 없음. 변경 없음
-- ko-maroon5-live-in-korea-goyang-20270127 — NOL 26011315 '마룬5 내한공연' 2027.01.27 (수) 오후 8시 일치. B-4로 `general_sale_url`(NOL 상품) 보강, 일반 판매 문장 시제 교정
-- ko-leeseungyoon-zero-goyang-20261211 — NOL 26015138 '2026 이승윤 콘서트 ［0］' 12/11~13 일치(오늘 첫 회). B-4로 `general_sale_url`·`image_url`(NOL 포스터) 보강
-- ko-byunjinsub-time-machine-seoul-encore-20261219 — NOL 26015752 2026.12.19 일치. 티켓 오픈 문장 시제 교정
-- ko-leeseungchul-the-voice-incheon-20261212 — NOL 26011556 2026.12.12 일치, 취소 공지 없음. 변경 없음
-- ko-kwonjinah-this-winter-daegu-20261212 — NOL 26013115 2026.12.12~13 일치. 변경 없음
-- B-3 링크: source/image/예매 URL 19개 — 사용자 PC curl 전부 200. 예매처 페이지의 '취소' 매치는 모두 환불규정 문구(공연 취소 아님)
-
-**남은 것**: 트랙 A 대기 없음(12/9 이후 끝난·끝날 항목은 다음 회차 — 예: leeseungyoon 12/13, leeseungchul·davichi·dynamicduo 부산 12/12 등). 트랙 B 다음 순번(11/9 묶음 남은 것): ko-dynamicduo-once-in-a-while-busan-20261212(다음 회차엔 종료 — 졸업 처리로), ko-dynamicduo-once-in-a-while-daejeon-20261219, ko-kwonjinah-this-winter-busan-20261225, ko-parkseojin-my-name-is-seojin-god-seoul-20261225, ko-mumyeongjeonseol-busan-encore-20261231, ko-touched-highlight-v-seoul-20270123, 그 다음 ko-kenshi-yonezu-ghost-world-tour-incheon-20270114(11/12)
-**리서처 참고(추가 안 함)**: 신규 미등록 공연 발견 없음. ko-and2ble `release_date`(12/05 vs 실제 첫날 12/04) 건은 이번 졸업 처리 후에도 미해결 — 운영자 판단 필요
-
----
+[검증 탈락]
+- 전자양 '신년불양'(1/17 KT&G 상상마당, 멜론 12/16 20:00): 여전히 멜론 공지 1곳뿐 — 보류
+- EVAN FAN LIVE 'EVERLASTING'(1/30~31): 기존 확인 공연장(인스파이어 아레나)과 스포츠경향 영문(12/2) 표기가 엇갈림 — 보류
 
 ## [2026-12-12 09:55] [JA 리서처]
 리서치 완료 (일본 국내 공연)
