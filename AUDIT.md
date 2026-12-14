@@ -3,8 +3,32 @@
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
 | ko | 2026-12-11 | |
-| en | 2026-12-07 | ← |
-| ja | 2026-12-09 | |
+| en | 2026-12-14 | |
+| ja | 2026-12-09 | ← |
+
+---
+
+## 2026-12-14 · en
+
+로테이션상 en이 가장 오래된 점검일(2026-12-07)이라 선택. 대상 창: 2026-10-15 ~ 2027-02-12(오늘 ±60일), 창 안 항목 181건. 코드는 손대지 않았고 `data/concerts.en.json`만 수정(파일 상단 `last_updated` 2026-12-14). push 전 `validate-data.mjs` 통과(기존 Jonas Brothers 설명 복사 묶음 경고만). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목은 `updated_at=2026-12-14`(예외: Jonas Brothers 덴버 — 설명 복사 묶음이라 미갱신).
+
+**트랙 A (졸업 처리) — 10건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 존재하는 예매 URL·datetime 필드 null) + description 과거형(새 사실 추가 없음 — "were scheduled to / were billed as"): en-yo-la-tengo-hanukkah-new-york-20261204(12/11 레지던시 종료 — 지난 회차 이월분), en-slowdive-live-2026-seoul-20261208, en-the-darkness-glasgow-20261208, en-jonas-brothers-burning-up-all-over-again-denver-20261209(`updated_at` 미갱신), en-the-darkness-leeds-20261209, en-the-darkness-manchester-20261211, en-davichi-in-our-scenes-seoul-20261212(12/13 종료), en-domi-jd-beck-who-asked-seoul-20261212, en-the-darkness-birmingham-20261212, en-the-darkness-cardiff-20261213("tickets on general sale now" 구절은 시효가 지나 삭제)
+- A-3: 끝난 항목 중 approx=true 없음. en-nexz의 "will" 매치는 "will-call"(오탐)
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순. Jonas Brothers 벨몬트파크·프루덴셜은 설명 복사 묶음으로 `updated_at`을 못 찍어 건너뜀 — 지난 회차 확인으로 갈음)
+- en-eagles-sphere-residency-las-vegas-20270115 — UCR·JamBase·News3LV: 1/15·16·22·23 Sphere 유지. **10/20에 1/8·9 추가 발표(총 74회)** → 설명의 "seventy-two shows"를 74회·1/8·9 추가로 정정. 끝난 선예매 `presale=false`
+- en-john-mulaney-takes-manhattan-msg-20270115 — Live Nation·Playbill: 1/15 MSG 피날레 유지. 변경 없음
+- en-aespa-synk-complaexity-london-20270116 — Weverse 공지·Live Nation UK: 1/16 The O2 유지. B-4로 `release_time` 20:00(Weverse 공지 "8PM local") 보강
+- en-system-of-a-down-faith-no-more-sydney-20270122 — Ticketek 투어 페이지·Accor Stadium: 1/22 유지, 취소 공지 없음. 변경 없음
+- en-david-byrnes-night-london-20270123 — ents24·Discotech: 1/23 Troxy 유지. B-4로 `release_time` 18:00(ents24) 보강
+- en-simple-minds-sacrosanct-20270129 — HMV·mxdwn·SDE: 1/29 BMG 발매 유지. 변경 없음
+- en-dinosaur-jr-there-near-brooklyn-20270211 — mxdwn·JamBase: 2/11 Brooklyn Steel 20:00 유지. B-4로 `release_time` 20:00 보강
+- en-wave-to-earth-the-pieces-tour-seoul-20261218 — NOL 상품 26012666: 2026.12.18~20 유지. 변경 없음
+- B-3 링크: 12개 중 fox5vegas·pollstar·wikimedia 이미지·billboard·nme·universe·simpleminds·consequence·ticketmaster.com 200. allkpop 403, axs 403, theo2 406 — 지난 회차와 같은 봇 차단 패턴이고 같은 공연을 다루는 다른 페이지(검색결과)로 생존 확인해 그대로 둠. (헤더를 바꾼 재확인 curl은 자동 안전 검사로 막혀 실행 안 함)
+
+**남은 것**: 트랙 B 다음 순번 — 9/29 이후 묶음(en-fujii-kaze-prema-world-tour-seoul-20270109, en-trans-siberian-orchestra-pittsburgh/philadelphia, en-amorphis-insomnium-new-york, en-lord-huron 3건, en-epik-high-2027 등). 트랙 A — 이번 주 종료 공연(The Darkness 브라이턴 12/15·런던 12/16, syd 12/16 등)
+**운영자/리서처 참고(추가 안 함)**: ① Eagles Sphere 2027 1/8·9 공연이 별도 항목 없이 1/15 항목 설명에만 언급됨 — 필요 시 리서처가 판단 ② Jonas Brothers 설명 복사 묶음 때문에 Auditor가 덴버·벨몬트파크·프루덴셜 `updated_at`을 계속 못 찍음(반복) ③ 그 외 신규 미등록 공연 발견 없음
 
 ---
 
