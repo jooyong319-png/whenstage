@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -9413,11 +9413,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-10T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-14",
       "related_locale_ids": {
         "en": "en-kessoku-band-to-asia-goyang-20270508"
       }
@@ -9446,11 +9446,11 @@
       "presale_datetime": "2026-12-10T20:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-11T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-14",
       "related_locale_ids": {
         "en": "en-rescene-notes-blooming-seoul-20270219"
       }
@@ -9602,11 +9602,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
-      "general_sale_datetime": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-10T19:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26017409",
-      "updated_at": "2026-12-10"
+      "updated_at": "2026-12-14"
     },
     {
       "id": "ko-jangminho-hosijeol-hocance-seoul-20261225",
@@ -9692,11 +9692,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-10T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-10"
+      "updated_at": "2026-12-14"
     },
     {
       "id": "ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320",
@@ -9726,7 +9726,140 @@
       "general_sale_datetime": "2026-12-15T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-10"
+      "updated_at": "2026-12-14",
+      "related_locale_ids": {
+        "en": "en-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320"
+      }
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "general_sale_end_datetime": null,
+      "updated_at": "2026-12-14",
+      "id": "ko-hololive-our-new-symphony-seoul-20270123",
+      "name": "홀로라이브 콘서트 \"Our New Symphony\" in Seoul",
+      "release_date": "2027-01-23",
+      "release_time": "17:00",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS홀"
+      ],
+      "developer": "홀로라이브(hololive)",
+      "publisher": "에스엠지홀딩스·플래직",
+      "description": "VTuber 그룹 홀로라이브의 오리지널 곡을 오케스트라 편곡으로 들려주는 공연 \"Our New Symphony\"가 2027년 1월 23일(토) 오후 5시와 24일(일) 오후 2시 서울 여의도 KBS홀에서 두 차례 열린다. 홀로라이브 운영사 커버(COVER)가 원작·협력을 맡고 에스엠지홀딩스와 플래직이 주최·주관하며, 단체곡과 소속 멤버들의 개인 곡을 새로 편곡해 라이브 관현악으로 연주한다. 좌석은 VIP 14만8000원, 피트석 12만9000원, R 10만8000원, S 9만원이다. 티켓은 12월 18일(금) 오후 6시 멜론티켓 단독으로 열린다.",
+      "genres": [
+        "오케스트라",
+        "게임·애니",
+        "콘서트"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261211170217ca6134f2-0195-46c5-8c7e-9925b3f10081.png",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T18:00:00+09:00",
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "general_sale_end_datetime": null,
+      "updated_at": "2026-12-14",
+      "id": "ko-day6-the-present-seoul-20261218",
+      "name": "2026 DAY6 Special Concert 'The Present'",
+      "release_date": "2026-12-18",
+      "release_time": "19:00",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO DOME(올림픽체조경기장)"
+      ],
+      "developer": "데이식스(DAY6)",
+      "publisher": "JYP엔터테인먼트",
+      "description": "밴드 데이식스가 12월 18일(금) 오후 7시, 19일(토) 오후 6시, 20일(일) 오후 5시 서울 송파구 KSPO DOME에서 연말 스페셜 콘서트 'The Present'를 세 차례 연다. 매년 12월 이어 온 크리스마스 공연 브랜드로, 2025년에 이어 올해도 KSPO DOME 360도 전석을 개방한다. 티켓은 스탠딩·지정석 모두 15만4000원, 만 7세 이상 관람가다. 팬클럽 선예매는 11월 19일 오후 8시, 일반예매는 11월 20일 오후 8시 NOL 티켓에서 열렸다.",
+      "genres": [
+        "밴드",
+        "K-POP",
+        "콘서트"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016335_p.gif",
+      "source_url": "https://nol.yanolja.com/ticket/products/26016335",
+      "presale": false,
+      "presale_datetime": "2026-11-19T20:00:00+09:00",
+      "presale_url": "https://nol.yanolja.com/ticket/products/26016335",
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016335",
+      "related_locale_ids": {
+        "en": "en-day6-the-present-seoul-20261218"
+      }
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "general_sale_end_datetime": null,
+      "updated_at": "2026-12-14",
+      "id": "ko-cnblue-eva-tt-con-keep-dreamin-seoul-20270220",
+      "name": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''",
+      "release_date": "2027-02-20",
+      "release_time": "18:00",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO DOME(올림픽체조경기장)"
+      ],
+      "developer": "씨엔블루(CNBLUE)",
+      "publisher": "FNC엔터테인먼트",
+      "description": "씨엔블루가 2027년 2월 20일(토) 오후 6시와 21일(일) 오후 5시 서울 송파구 KSPO DOME에서 단독 콘서트 '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''을 연다. 데뷔 후 처음 서는 KSPO DOME 무대로, 정용화의 공연 구호 '에브리바디 뛰어'를 제목에 내걸었다. 좌석은 R석 16만5000원, S석 14만3000원, A석 12만1000원이며 8세 이상 관람가, 회차별 1인 4매 제한이다. 팬클럽 선예매(11월 20일)와 일반예매(11월 23일 오후 8시) 직후 전 회차가 매진됐다.",
+      "genres": [
+        "밴드",
+        "록",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://weverse.io/cnblue/notice/40477",
+      "presale": false,
+      "presale_datetime": "2026-11-20T20:00:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-11-23T20:00:00+09:00",
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "en": "en-cnblue-eva-tt-con-keep-dreamin-seoul-20270220"
+      }
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "presale_end_datetime": null,
+      "general_sale_end_datetime": null,
+      "updated_at": "2026-12-14",
+      "id": "ko-our-ballad2-tour-seoul-20270115",
+      "name": "2027 우리들의 발라드2 전국투어 콘서트 - 서울",
+      "release_date": "2027-01-15",
+      "release_time": "19:30",
+      "category": "concert_tour",
+      "platforms": [
+        "장충체육관"
+      ],
+      "developer": "우리들의 발라드2 TOP6",
+      "publisher": null,
+      "description": "SBS 발라드 오디션 '우리들의 발라드2' 결승 진출자 TOP6(박예승·허채민·임바다·김수아·박진서·김소연)가 2027년 전국투어의 첫 무대로 서울 장충체육관에서 네 차례 공연한다. 1월 15일(금) 오후 7시 30분, 16일(토) 오후 1시·6시, 17일(일) 오후 4시다. 좌석은 R석 14만3000원, S석 13만2000원, A석 11만원으로 약 120분 공연, 8세 이상 관람가이며 회차당 1인 4매까지 예매할 수 있다. 티켓은 12월 7일 오후 2시 예스24 티켓 단독으로 열렸고, 투어는 서울 이후 부산·창원·대구·성남·인천 등 10개 도시로 이어진다.",
+      "genres": [
+        "발라드",
+        "오디션",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16295457",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-07T14:00:00+09:00",
+      "general_sale_url": null
     }
   ]
 }
