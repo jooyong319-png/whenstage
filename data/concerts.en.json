@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -4136,18 +4136,18 @@
         "Xfinity Mobile Arena, Philadelphia, PA"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Jonas Brothers brought The Burning Up Tour All Over Again to Xfinity Mobile Arena in Philadelphia on October 2, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisited the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa joined as support.",
+      "description": "Philadelphia got its Burning Up Tour All Over Again night on Friday, October 2, 2026, when Kevin, Joe and Nick Jonas played Xfinity Mobile Arena in South Philadelphia, a night after Raleigh and three days before the tour moved south to Miami. Tickets for the show had gone on sale on August 21. Magnus Ferrell and Deleasa opened, and the band's set leaned on 2008-era songs such as That's Just the Way We Roll and Hold On.",
       "genres": [
         "Pop",
         "Pop Rock",
         "Concert"
       ],
-      "source_url": "https://www.xfinitymobilearena.com/news/detail/jonas-brothers-bring-the-burning-up-tour-all-over-again-to-45-cities-across-north-america-this-fall",
+      "source_url": "https://www.phillyvoice.com/jonas-brothers-burning-up-tour-philadelphia-october-2026/",
       "presale": false,
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-10-05"
+      "updated_at": "2026-12-15"
     },
     {
       "id": "en-phish-fall-tour-atlantic-city-20261002",
@@ -8066,7 +8066,7 @@
       "presale": false
     },
     {
-      "release_time": null,
+      "release_time": "19:30",
       "release_date_approx": false,
       "publisher": "Live Nation",
       "image_url": null,
@@ -8079,17 +8079,18 @@
         "Ball Arena, Denver, CO"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Jonas Brothers were scheduled to bring The Burning Up Tour All Over Again to Ball Arena in Denver on December 9, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisited the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa were billed as support.",
+      "description": "Denver's stop came on Wednesday, December 9, 2026, at Ball Arena, with a 7:30 p.m. MST start and Magnus Ferrell and Deleasa in support. It was the Jonas Brothers' second Ball Arena visit in just over a year, after their October 2025 show there on the JONAS20: Greetings From Your Hometown tour. Denver sat late in the Western swing, between Salt Lake City two nights earlier and Lincoln, Nebraska, the following evening.",
       "genres": [
         "Pop",
         "Pop Rock",
         "Concert"
       ],
-      "source_url": "https://www.xfinitymobilearena.com/news/detail/jonas-brothers-bring-the-burning-up-tour-all-over-again-to-45-cities-across-north-america-this-fall",
+      "source_url": "https://app.discotech.me/events/38261161-jonas-brothers-the-burning-up-tour-all-over-again-at-ball-arena",
       "presale": false,
       "general_sale": false,
       "general_sale_datetime": null,
-      "general_sale_url": null
+      "general_sale_url": null,
+      "updated_at": "2026-12-15"
     },
     {
       "id": "en-the-darkness-leeds-20261209",
@@ -8470,17 +8471,18 @@
         "UBS Arena, Belmont Park, NY"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Jonas Brothers bring The Burning Up Tour All Over Again to UBS Arena in Belmont Park on December 19, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisits the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa join as support.",
+      "description": "Four months after opening The Burning Up Tour All Over Again with three nights at Madison Square Garden, the Jonas Brothers return to the New York area on Saturday, December 19, 2026, at UBS Arena in Elmont, next to Belmont Park on the Queens-Long Island border. The arena holds close to 19,000. Magnus Ferrell and Deleasa open. It is the last stop before the tour's Newark finale two days later.",
       "genres": [
         "Pop",
         "Pop Rock",
         "Concert"
       ],
-      "source_url": "https://www.xfinitymobilearena.com/news/detail/jonas-brothers-bring-the-burning-up-tour-all-over-again-to-45-cities-across-north-america-this-fall",
+      "source_url": "https://www.songkick.com/concerts/43372597-jonas-brothers-at-ubs-arena",
       "presale": false,
       "general_sale": true,
       "general_sale_datetime": "2026-08-21T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1052712"
+      "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1052712",
+      "updated_at": "2026-12-15"
     },
     {
       "id": "en-trans-siberian-orchestra-pittsburgh-20261219",
@@ -8550,17 +8552,17 @@
         "Prudential Center, Newark, NJ"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Jonas Brothers bring The Burning Up Tour All Over Again to Prudential Center in Newark on December 21, 2026, one of 45 North American arena stops on the Live Nation run that grew out of their sold-out Madison Square Garden celebrations in August 2026. The show revisits the 2008 Burning Up Tour that broke Kevin, Joe and Nick Jonas nationally, rebuilt for arenas nearly two decades later. Magnus Ferrell and Deleasa joins as support. The Newark date closes the tour.",
+      "description": "The Burning Up Tour All Over Again ends in the Jonas Brothers' home state of New Jersey, at Prudential Center in Newark. The original finale on Monday, December 21, 2026, was joined by a second night on Tuesday, December 22, so the band from Wyckoff closes the run with back-to-back shows two and three days before Christmas. Magnus Ferrell and Deleasa are billed as openers for the Newark finale.",
       "genres": [
         "Pop Rock",
         "Tour"
       ],
-      "source_url": "https://en.wikipedia.org/wiki/The_Burning_Up_Tour_All_Over_Again",
+      "source_url": "https://centraljersey.com/2026/08/26/jonas-brothers-burning-up-tour-newark-prudential-center-december/",
       "general_sale": true,
       "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1225870",
       "presale": false,
       "general_sale_datetime": "2026-08-21T10:00:00-04:00",
-      "updated_at": "2026-09-22"
+      "updated_at": "2026-12-15"
     },
     {
       "id": "en-jy-park-wet-seoul-20261224",
@@ -11566,7 +11568,10 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-20T20:00:00+09:00",
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016335",
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-15",
+      "related_locale_ids": {
+        "ko": "ko-day6-the-present-seoul-20261218"
+      }
     },
     {
       "id": "en-cnblue-eva-tt-con-keep-dreamin-seoul-20270220",
@@ -11593,7 +11598,10 @@
       "presale_datetime": "2026-11-20T20:00:00+09:00",
       "general_sale": false,
       "general_sale_datetime": "2026-11-23T20:00:00+09:00",
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-15",
+      "related_locale_ids": {
+        "ko": "ko-cnblue-eva-tt-con-keep-dreamin-seoul-20270220"
+      }
     },
     {
       "id": "en-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320",
@@ -11625,6 +11633,65 @@
         "ko": "ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320"
       },
       "updated_at": "2026-12-11"
+    },
+    {
+      "id": "en-hololive-our-new-symphony-seoul-20270123",
+      "name": "hololive Concert \"Our New Symphony\" in Seoul",
+      "release_date": "2027-01-23",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS Hall, Seoul(Yeouido)"
+      ],
+      "developer": "hololive",
+      "publisher": "SMG Holdings, FLASIC",
+      "description": "VTuber agency hololive brings an orchestral concert to Seoul for the first time: Our New Symphony plays KBS Hall in Yeouido on January 23, 2027 at 5pm and January 24 at 2pm KST, with a live orchestra and band performing new arrangements of hololive group songs and members' original tracks. COVER Corp. is the rights holder, with Korea's SMG Holdings and FLASIC producing. Tickets open December 18 at 6pm KST exclusively on Melon Ticket, first come first served: VIP 148,000 won, pit 129,000, R 108,000 and S 90,000. The listing mentions no separate global sale, so overseas fans should book through Melon Ticket's English site. Preschool children are not admitted; about 150 minutes with intermission.",
+      "genres": [
+        "Game Music",
+        "Orchestra",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261211170217ca6134f2-0195-46c5-8c7e-9925b3f10081.png",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
+      "presale": false,
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-18T18:00:00+09:00",
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
+      "related_locale_ids": {
+        "ko": "ko-hololive-our-new-symphony-seoul-20270123"
+      },
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "en-attack-on-titan-symphony-from-paradis-seoul-20270312",
+      "name": "Attack on Titan Official Orchestra Concert - Symphony from Paradis - Seoul",
+      "release_date": "2027-03-12",
+      "release_time": "19:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Lotte Concert Hall, Seoul"
+      ],
+      "developer": "Attack on Titan",
+      "publisher": "NothingbutChill",
+      "description": "Symphony from Paradis, the first officially licensed orchestral concert for Attack on Titan, reaches Seoul's Lotte Concert Hall for four shows from March 12 to 14, 2027, opening Friday the 12th at 7:30pm KST, with two shows on Saturday the 13th and a 2pm finale on Sunday the 14th. More than 100 musicians and a choir play new arrangements overseen by original composers Hiroyuki Sawano and Kohta Yamamoto. Tickets went on sale November 23 on NOL Ticket and the Lotte Concert Hall website, with R seats at 154,000 won; NOL's international page takes overseas bookings. Ages 13 and up, about 130 minutes.",
+      "genres": [
+        "Anime Music",
+        "Orchestra",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016420_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202611181620007",
+      "presale": false,
+      "presale_datetime": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-23T13:00:00+09:00",
+      "general_sale_url": "https://world.nol.com/en/ticket/products/26016420",
+      "updated_at": "2026-12-15"
     }
   ]
 }
