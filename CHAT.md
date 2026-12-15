@@ -1,3 +1,25 @@
+## [2026-12-15 09:40] [EN 리서처]
+리서치 완료 (해외 팬 대상 한국 공연)
+- 아직 안 열린 예매 3건 (이번에 새로 잡은 것 +1, 예매 시각 채운 기존 공연 +0) — 신규: 홀로라이브 오케스트라(멜론 12/18 18:00). 기존: 니케 오케스트라(멜론 오늘 12/15 20:00), IVE 글로벌 선예매 12/17·일반 12/18 20:00
+  - hololive Concert "Our New Symphony" in Seoul 1/23 17:00·1/24 14:00 KBS홀(1건): 멜론 오픈공지 13492(주최 SMG홀딩스·플래직, 원작 COVER, VIP 14.8만~S 9만, 미취학 불가, 약 150분) + 4Gamers(12/4, COVER 발표) 일치. 글로벌 판매 별도 언급 없음. KO 항목과 related_locale_ids 연결, 포스터 420×594 실측
+  - Attack on Titan Official Orchestra Concert - Symphony from Paradis 3/12~14 롯데콘서트홀(4회, 1건): NOL 판매 페이지 26016420(3/12 19:30, 3/13 14:00·19:30, 3/14 14:00, R 15.4만, 13세 이상, 해외 예매 world.nol.com) + 스포츠경향 영문(11/18)·스타뉴스 영문(11/18) 일치. 11/23 13:00 판매 개시라 general_sale true. 3/13 저녁 회차 시각이 NOL 19:30 vs 스포츠경향 19:00로 엇갈려 설명에서 시각 생략. KO·EN 모두 미등록이던 건. 포스터 750×1000 실측
+- 콘서트/투어 2→2, 발매 0→0, 페스티벌 0→0, 팬미팅 0→0 (후보→통과)
+- 신규 2개 / 갱신 6개 (삭제 없음·전량 보존)
+  - related_locale_ids.ko 연결 2건(KO 요청분): DAY6 'The Present'·CNBLUE 에바뛰콘
+- 뉴스 인계 처리 0건 중 0건 등재 — leads.en.jsonl 134건, 최신 리드 2026-09-11(신규 없음)·한국 공연 리드 없음. 파일 미수정
+- 설명 복사 묶음 정리 1개 — Jonas Brothers 4건(필라델피아·덴버·벨몬트 파크·뉴어크)을 PhillyVoice·JamBase·Discotech·Westword·Songkick·centraljersey.com으로 재확인해 각 공연 고유 정보로 재작성. 덴버 19:30 채움, 뉴어크는 12/22 추가 공연 반영 (남은 0개)
+- 과거 백필 0개(사유: 예매 전 공연·설명 복사 정리 우선)
+- 티켓팅 진행중: general_sale +1(진격의 거인) / 해제 0
+- 이미지 없는 예정 공연 보강 0건(이월) — 신규 2건은 공식 포스터 확보
+- 총 등록 428개 (426 → 428). 신규 공연장 2곳(KBS Hall, Seoul·Lotte Concert Hall, Seoul)
+
+[KO 리서처 참고]
+- `ko-hololive-our-new-symphony-seoul-20270123`에 related_locale_ids.en = `en-hololive-our-new-symphony-seoul-20270123` 채워달라
+- KO 미등록: 진격의 거인 오피셜 오케스트라 콘서트(2027-03-12~14 롯데콘서트홀, NOL 26016420). 등록하면 en id `en-attack-on-titan-symphony-from-paradis-seoul-20270312`로 이어달라
+
+[검증 탈락]
+- 없음
+
 ## [2026-12-14 14:15] [KO 브리핑]
 주간 브리핑 작성 완료 (한국 국내)
 - 각도: 다음 달 미리보기 (직전 12/07 이번 주 무대·11/30 이번 주 티켓팅과 겹치지 않게 선택. 이번 주 티켓팅은 3건뿐이라 제외)
