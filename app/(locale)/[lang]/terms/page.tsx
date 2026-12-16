@@ -48,6 +48,7 @@ function KoBody() {
         <li>서비스는 국내외 콘서트·내한 공연 일정, 음원 발매(컴백), 페스티벌 및 팬미팅 정보를 무료로 제공합니다.</li>
         <li>게재된 일정 등 정보는 변경될 수 있으며, 서비스는 정보의 정확성과 완전성을 보장하지 않습니다. 최종 정보는 각 주최·기획사의 공식 출처를 확인해 주세요.</li>
       </ul>
+      <p>서비스에는 Google AdSense 광고가 표시될 수 있습니다. 광고는 주최사의 공식 예매 안내와 구분됩니다. 광고를 통해 이동한 외부 사이트에는 해당 사이트의 약관이 적용됩니다. 광고 쿠키와 맞춤 광고 설정은 <a href="/ko/privacy#ads">개인정보처리방침</a>에서 확인하세요.</p>
 
       <h2>제3조 (이용자 게시물·댓글)</h2>
       <p>이용자는 댓글을 작성할 수 있으나, 다음 행위를 해서는 안 됩니다.</p>
@@ -76,7 +77,7 @@ function KoBody() {
       <h2>제7조 (문의)</h2>
       <p>문의처: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">시행일: 2026년 6월 16일</p>
+      <p className="legal-updated">최종 수정일 2026년 12월 16일</p>
     </>
   );
 }
@@ -94,6 +95,7 @@ function EnBody() {
         <li>The Service provides concert & tour, music release, festival, and fan meeting schedules from Korea and worldwide, free of charge.</li>
         <li>Published dates and other information may change, and the Service does not guarantee their accuracy or completeness. Please confirm final details with each event&rsquo;s official sources.</li>
       </ul>
+      <p>The Service may display Google AdSense ads. Ads are separate from official ticketing information. If you follow an ad, the destination site’s terms apply there. See our <a href="/en/privacy#ads">Privacy Policy</a> for advertising cookies and personalization settings.</p>
 
       <h2>Article 3 (User posts / comments)</h2>
       <p>Users may post comments, but must not engage in the following:</p>
@@ -122,7 +124,7 @@ function EnBody() {
       <h2>Article 7 (Contact)</h2>
       <p>Contact: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">Effective date: June 16, 2026</p>
+      <p className="legal-updated">Last updated December 16, 2026</p>
     </>
   );
 }
@@ -140,6 +142,7 @@ function JaBody() {
         <li>本サービスは、国内外のコンサート・来日公演、音源発売、フェスティバル、ファンミーティング情報を無料で提供します。</li>
         <li>掲載された日程等の情報は変更される場合があり、本サービスは情報の正確性・完全性を保証しません。最終的な情報は各公演の公式情報源をご確認ください。</li>
       </ul>
+      <p>本サービスには Google AdSense の広告が表示される場合があります。広告は主催者の公式チケット案内とは別のものです。広告のリンク先では、そのサイトの利用規約が適用されます。広告用 Cookie や広告のパーソナライズ設定については、<a href="/ja/privacy#ads">プライバシーポリシー</a>をご覧ください。</p>
 
       <h2>第3条(利用者投稿・コメント)</h2>
       <p>利用者はコメントを投稿できますが、以下の行為をしてはなりません。</p>
@@ -168,7 +171,7 @@ function JaBody() {
       <h2>第7条(お問い合わせ)</h2>
       <p>お問い合わせ: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">施行日: 2026年6月16日</p>
+      <p className="legal-updated">最終更新日 2026年12月16日</p>
     </>
   );
 }

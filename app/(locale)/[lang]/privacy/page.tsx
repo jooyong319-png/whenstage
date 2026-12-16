@@ -49,11 +49,13 @@ function KoBody() {
         <li><strong>브라우저 로컬 스토리지</strong>: 위시리스트, 테마 설정, 최근 사용 닉네임, 중복 조회·좋아요 방지 값. 이 데이터는 이용자의 브라우저에만 저장되며 서버로 전송되지 않습니다.</li>
       </ul>
 
-      <h2>2. 쿠키 및 맞춤 광고</h2>
+      <h2 id="ads">2. 광고와 방문 통계에 쓰이는 쿠키</h2>
+      <p>광고 게재에 <strong>Google AdSense</strong>를, 방문 통계 분석에 Google Analytics를 사용합니다. 페이지를 열면 브라우저가 방문한 페이지 주소, IP 주소, 기기·브라우저 정보와 쿠키 식별자를 Google에 전송할 수 있습니다.</p>
+      <p>Google과 제3자 광고 사업자는 쿠키 및 유사 기술을 이용해 광고를 제공하고, 성과를 측정하며, 부정 클릭을 방지합니다. 이용자의 설정과 동의 여부에 따라 Google과 광고 파트너는 이 사이트와 다른 사이트의 방문 기록을 바탕으로 맞춤 광고를 표시할 수 있습니다.</p>
       <ul>
-        <li>서비스는 광고 게재를 위해 <strong>카카오 AdFit</strong>을 사용할 수 있습니다.</li>
-        <li>제3자 광고 사업자는 쿠키 및 광고 식별자를 사용해 이전 방문 기록에 기반한 맞춤 광고를 제공할 수 있습니다.</li>
-        <li><a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>에서 제3자 쿠키를 거부할 수 있습니다.</li>
+        <li><a href="https://adssettings.google.com/">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 맞춤 광고를 꺼도 일반 광고는 표시될 수 있습니다.</li>
+        <li><a href="https://optout.aboutads.info/">AdChoices</a>에서 참여 광고 사업자의 맞춤 광고를 거부할 수 있습니다. 브라우저 설정에서 쿠키를 차단하거나 삭제할 수도 있습니다.</li>
+        <li>데이터 처리 방식은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google의 파트너 사이트 데이터 이용 안내</a>를 참고하세요.</li>
       </ul>
 
       <h2>3. 이용 목적</h2>
@@ -62,14 +64,14 @@ function KoBody() {
         <li>광고 게재 및 서비스 개선</li>
       </ul>
 
-      <h2>4. 제3자 처리 위탁</h2>
+      <h2>4. 외부 서비스와 국외 처리</h2>
       <p>서비스는 운영을 위해 다음 외부 사업자를 이용하고 있습니다.</p>
       <ul>
         <li>Supabase — 댓글·조회수 데이터 저장</li>
         <li>Vercel — 웹사이트 호스팅</li>
-        <li>카카오 AdFit — 광고 게재(사용 시)</li>
+        <li>Google LLC — 광고 게재·성과 측정 및 방문 통계 분석(제2항)</li>
       </ul>
-      <p>이용자 정보는 위 목적 범위 내에서만 처리되며, 법령에 따른 경우를 제외하고 제3자에게 판매·제공하지 않습니다. 데이터는 전송 구간에서 HTTPS로 암호화됩니다.</p>
+      <p>Google은 제2항의 정보를 미국 등 해외 서버에서 처리할 수 있습니다. 정보별 보관 기간과 처리 장소는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에서 확인할 수 있습니다. 서비스는 이용자 정보를 판매하지 않습니다. 데이터는 전송 구간에서 HTTPS로 암호화됩니다.</p>
 
       <h2>5. 보유 및 파기</h2>
       <p>댓글은 운영 방침에 따라 삭제 시까지 보관됩니다.</p>
@@ -86,7 +88,7 @@ function KoBody() {
       <h2>7. 문의</h2>
       <p>개인정보 및 데이터 삭제 관련 문의: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">시행일: 2026년 6월 16일</p>
+      <p className="legal-updated">최종 수정일 2026년 12월 16일</p>
     </>
   );
 }
@@ -100,16 +102,18 @@ function EnBody() {
       <h2>1. Information we collect</h2>
       <p>The Service can be used without signing up or logging in, and we don&rsquo;t collect personal identifiers like name, email, or phone number. The following may be collected and stored:</p>
       <ul>
-        <li><strong>When posting a game/news comment</strong>: nickname and comment content.</li>
+        <li><strong>When posting a comment on an event or news article</strong>: nickname and comment content.</li>
         <li><strong>View counts</strong>: page visit records (for aggregate purposes only; not personally identifying).</li>
         <li><strong>Browser local storage</strong>: wishlist, theme setting, last-used nickname, and duplicate-view/like prevention values. These stay in your browser and are never sent to our servers.</li>
       </ul>
 
-      <h2>2. Cookies and personalized ads</h2>
+      <h2 id="ads">2. Advertising and analytics cookies</h2>
+      <p>We use <strong>Google AdSense</strong> to display ads and Google Analytics to measure site usage. When you open a page, your browser may send Google the page URL, your IP address, device and browser information, and cookie identifiers.</p>
+      <p>Google and third-party advertising providers use cookies and similar technologies to deliver ads, measure their performance and prevent invalid clicks. Depending on your settings and consent choices, Google and its partners may personalize ads based on your previous visits to this and other websites.</p>
       <ul>
-        <li>The Service may use <strong>Kakao AdFit</strong> to display ads.</li>
-        <li>Third-party ad providers may use cookies and ad identifiers to serve personalized ads based on your prior visits.</li>
-        <li>You can opt out of third-party cookies at <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+        <li>You can turn off personalized ads in <a href="https://adssettings.google.com/">Google Ads Settings</a>. You may still see non-personalized ads.</li>
+        <li>Use <a href="https://optout.aboutads.info/">AdChoices</a> to opt out of personalized ads from participating providers. You can also block or delete cookies in your browser settings.</li>
+        <li>Learn <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data from partner sites</a>.</li>
       </ul>
 
       <h2>3. Purpose of use</h2>
@@ -118,14 +122,14 @@ function EnBody() {
         <li>Ad delivery and service improvement</li>
       </ul>
 
-      <h2>4. Third-party processing</h2>
+      <h2>4. External services and international processing</h2>
       <p>The Service relies on the following external providers to operate:</p>
       <ul>
         <li>Supabase — stores comments and view-count data</li>
         <li>Vercel — website hosting</li>
-        <li>Kakao AdFit — ad delivery (if used)</li>
+        <li>Google LLC — advertising, measurement and site analytics (Section 2)</li>
       </ul>
-      <p>Your information is processed only within the purposes above and is not sold or shared with third parties except as required by law. Data is encrypted in transit via HTTPS.</p>
+      <p>Google may process the data in Section 2 on servers outside your country, including in the United States. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> for retention and processing locations. We do not sell your information. Data is encrypted in transit via HTTPS.</p>
 
       <h2>5. Retention and disposal</h2>
       <p>Comments are retained until deleted per our operating policy.</p>
@@ -142,7 +146,7 @@ function EnBody() {
       <h2>7. Contact</h2>
       <p>For privacy or data-deletion inquiries: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">Effective date: June 16, 2026</p>
+      <p className="legal-updated">Last updated December 16, 2026</p>
     </>
   );
 }
@@ -161,11 +165,13 @@ function JaBody() {
         <li><strong>ブラウザのローカルストレージ</strong>: ウィッシュリスト、テーマ設定、直近入力したニックネーム、重複閲覧・いいね防止用の値。これらは利用者のブラウザにのみ保存され、サーバーへは送信されません。</li>
       </ul>
 
-      <h2>2. クッキーおよびパーソナライズ広告</h2>
+      <h2 id="ads">2. 広告配信とアクセス解析に使用する Cookie</h2>
+      <p>広告配信に<strong>Google AdSense</strong>を、アクセス解析に Google Analytics を使用しています。ページを開くと、閲覧ページの URL、IP アドレス、端末やブラウザの情報、Cookie 識別子がブラウザから Google に送信される場合があります。</p>
+      <p>Google および第三者の広告配信事業者は、Cookie などを利用して広告の配信、効果測定、不正クリックの防止を行います。設定や同意の状況に応じて、Google とそのパートナーは、当サイトや他のサイトへの過去のアクセスに基づいてパーソナライズ広告を表示する場合があります。</p>
       <ul>
-        <li>本サービスは広告配信のため<strong>カカオAdFit</strong>を使用する場合があります。</li>
-        <li>第三者広告事業者は、クッキーや広告識別子を用いて過去の訪問履歴に基づくパーソナライズ広告を配信する場合があります。</li>
-        <li><a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>で第三者クッキーを拒否できます。</li>
+        <li><a href="https://adssettings.google.com/">Google 広告設定</a>で広告のパーソナライズを無効にできます。無効にしても広告は表示される場合があります。</li>
+        <li><a href="https://optout.aboutads.info/">AdChoices</a> では参加事業者のパーソナライズ広告を拒否できます。ブラウザの設定で Cookie をブロックまたは削除することもできます。</li>
+        <li>詳しくは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">パートナーサイトでの Google によるデータの利用について</a>をご覧ください。</li>
       </ul>
 
       <h2>3. 利用目的</h2>
@@ -174,14 +180,14 @@ function JaBody() {
         <li>広告配信およびサービス改善</li>
       </ul>
 
-      <h2>4. 処理委託および第三者提供</h2>
+      <h2>4. 外部サービスと国外での処理</h2>
       <p>本サービスは運営のため以下の外部サービスを利用しています。</p>
       <ul>
         <li>Supabase — コメント・閲覧数データの保存</li>
         <li>Vercel — ウェブサイトホスティング</li>
-        <li>カカオAdFit — 広告配信(利用時)</li>
+        <li>Google LLC — 広告配信、効果測定、アクセス解析（第2項）</li>
       </ul>
-      <p>利用者の情報は上記目的の範囲内でのみ処理され、法令に基づく場合を除き第三者に販売・提供しません。データは送信区間でHTTPSにより暗号化されます。</p>
+      <p>Google は第2項の情報を米国など国外のサーバーで処理する場合があります。保管期間や処理場所については、<a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>をご覧ください。当サービスは利用者の情報を販売しません。データは送信区間でHTTPSにより暗号化されます。</p>
 
       <h2>5. 保有および破棄</h2>
       <p>コメントは運営ポリシーに従い、削除されるまで保管されます。</p>
@@ -198,7 +204,7 @@ function JaBody() {
       <h2>7. お問い合わせ先</h2>
       <p>個人情報およびデータ削除に関するお問い合わせ: <a href="mailto:devju546@gmail.com">devju546@gmail.com</a></p>
 
-      <p className="legal-updated">施行日: 2026年6月16日</p>
+      <p className="legal-updated">最終更新日 2026年12月16日</p>
     </>
   );
 }
