@@ -5374,7 +5374,7 @@
       ],
       "developer": ".ENDRECHERI.（堂本剛）",
       "publisher": null,
-      "description": "堂本剛のプロジェクト.ENDRECHERI.が初めてビルボードライブに出演する3都市ツアーの最終公演。会場はビルボードライブ東京で、11月30日（月）のみの1日公演となる。この日も2部制で、1stステージが開場16:30・開演17:30、2ndステージが開場19:30・開演20:30。東京は横浜・大阪の各2日間と違って1日限りのため、ツアーで最もステージ数が少ない都市でもある。",
+      "description": "堂本剛のプロジェクト.ENDRECHERI.が初めてビルボードライブに出演するとして組まれた3都市ツアーの最終公演。会場はビルボードライブ東京で、11月30日（月）のみの1日公演だった。この日も2部制で、1stステージが開場16:30・開演17:30、2ndステージが開場19:30・開演20:30と案内されていた。東京は横浜・大阪の各2日間と違って1日限りのため、ツアーで最もステージ数が少ない都市でもあった。",
       "genres": [
         "ファンク",
         "J-POP"
@@ -5383,9 +5383,9 @@
       "source_url": "https://www.billboard-japan.com/d_news/detail/165300",
       "presale": false,
       "general_sale": false,
-      "presale_datetime": "2026-09-28T12:00:00+09:00",
-      "general_sale_datetime": "2026-10-01T12:00:00+09:00",
-      "updated_at": "2026-10-31"
+      "presale_datetime": null,
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-two-door-cinema-club-2026-20261130",
@@ -5509,7 +5509,7 @@
       ],
       "developer": "Number_i",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "Number_iが2026年10月から2027年1月にかけて行うワールド・ツアーの日本公演「Number_i LIVE TOUR No.III」の京セラドーム大阪公演。グループにとって初のドーム・ツアーとなる本公演は全国5都市・5大ドームで全10公演が組まれており、大阪は札幌に続く2都市目にあたる。開場16:30／開演18:30。ファンクラブ先行受付は2026年8月10日から16日にかけて実施された。",
+      "description": "Number_iが2026年10月から2027年1月にかけて行うワールド・ツアーとして発表したの日本公演「Number_i LIVE TOUR No.III」の京セラドーム大阪公演。グループにとって初のドーム・ツアーとなった本ツアーは全国5都市・5大ドームで全10公演が組まれており、大阪は札幌に続く2都市目にあたる日程だった。開場16:30／開演18:30と案内されていた。ファンクラブ先行受付は2026年8月10日から16日にかけて実施された。",
       "genres": [
         "J-POP",
         "ドーム公演",
@@ -5518,9 +5518,10 @@
       "image_url": "https://prod-v2-assets.wmg.jp/uploads/Admat_1080x1350_On_Sale_ver1_a2b92ff228.png",
       "source_url": "https://wmg.jp/number-i/news/92727",
       "presale": false,
-      "presale_datetime": "2026-08-10T16:00:00+09:00",
-      "presale_end_datetime": "2026-08-16T23:59:00+09:00",
-      "updated_at": "2026-11-23"
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-16",
+      "general_sale": false
     },
     {
       "id": "ja-khalid-japan-2026-20261203",
@@ -5706,7 +5707,7 @@
       ],
       "developer": "MAN WITH A MISSION",
       "publisher": null,
-      "description": "MAN WITH A MISSIONがシングル『Firestarter』（2026年10月28日発売）を掲げて行うワンマン・ツアーのうち、東京・有明のSGC HALL ARIAKEで12月9日（水）・10日（木）に開かれる2公演。両日とも開場18:00・開演19:00。8月14日のファンクラブ先行に続き、オフィシャルHP先行、プレオーダーを経て10月17日10時にイープラスで一般発売が始まったが、現在は両日とも予定枚数終了となっている。",
+      "description": "MAN WITH A MISSIONがシングル『Firestarter』（2026年10月28日発売）を掲げて組んだワンマン・ツアーのうち、東京・有明のSGC HALL ARIAKEで12月9日（水）・10日（木）に予定されていた2公演。両日とも開場18:00・開演19:00と案内されていた。8月14日のファンクラブ先行に続き、オフィシャルHP先行、プレオーダーを経て10月17日10時にイープラスで一般発売が始まり、その後両日とも予定枚数終了となっていた。",
       "genres": [
         "ロック",
         "ワンマン公演"
@@ -5714,11 +5715,11 @@
       "image_url": null,
       "source_url": "https://prtimes.jp/main/html/rd/p/000004965.000013546.html",
       "presale": false,
-      "presale_datetime": "2026-08-14T21:30:00+09:00",
-      "presale_url": "https://eplus.jp/mwam2026",
+      "presale_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_url": "https://eplus.jp/mwam2026/",
-      "updated_at": "2026-10-28"
+      "general_sale_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-number-i-no3-tokyo-20261209",
@@ -5733,7 +5734,7 @@
       ],
       "developer": "Number_i",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "Number_iにとって初めての東京ドーム単独公演で、ドーム・ツアー「LIVE TOUR No.III」の東京2デイズにあたる。日程は12月9日（水）と10日（木）の平日2日間で、両日とも開場16:30／開演18:30。12月2日の京セラドーム大阪公演の1週間後に行われる。主催・企画・制作はLIVE NATION H.I.P.で、ファンクラブ先行は2026年8月10日16時から16日23時59分まで受け付けられた。",
+      "description": "Number_iにとって初めての東京ドーム単独公演で、ドーム・ツアー「LIVE TOUR No.III」の東京2デイズとして組まれた。日程は12月9日（水）と10日（木）の平日2日間で、両日とも開場16:30／開演18:30と案内され、12月2日の京セラドーム大阪公演の1週間後にあたる日程だった。主催・企画・制作はLIVE NATION H.I.P.で、ファンクラブ先行は2026年8月10日16時から16日23時59分まで受け付けられた。",
       "genres": [
         "J-POP",
         "ドーム公演",
@@ -5742,9 +5743,10 @@
       "image_url": "https://prod-v2-assets.wmg.jp/uploads/Admat_1080x1350_On_Sale_ver1_a2b92ff228.png",
       "source_url": "https://wmg.jp/number-i/news/92727",
       "presale": false,
-      "presale_datetime": "2026-08-10T16:00:00+09:00",
-      "presale_end_datetime": "2026-08-16T23:59:00+09:00",
-      "updated_at": "2026-10-31"
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-16",
+      "general_sale": false
     },
     {
       "id": "ja-fkj-tyber-tour-tokyo-20261210",
@@ -5759,7 +5761,7 @@
       ],
       "developer": "FKJ",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "フランス出身のマルチ奏者／シンガー／プロデューサー、FKJによるおよそ2年ぶりの来日公演。2026年12月10日に東京国際フォーラム ホールAで開催され、開場18:00／開演19:00。9月11日発売の最新アルバム『Tyber』を携えたヨーロッパ・北米を巡るワールド・ツアーの一環で、日本では一夜限りの単独公演となる。料金はSS席15,800円／S席11,800円（税込）。主催・招聘・企画・制作はLIVE NATION H.I.P.で、先行販売の段階でSS席・S席とも完売し、10月2日に全チケットのソールドアウトが発表されたため、一般発売は行われない。",
+      "description": "フランス出身のマルチ奏者／シンガー／プロデューサー、FKJによるおよそ2年ぶりの来日公演として組まれた。2026年12月10日に東京国際フォーラム ホールA、開場18:00／開演19:00の日程で告知されていた。9月11日発売の最新アルバム『Tyber』を携えたヨーロッパ・北米を巡るワールド・ツアーの一環で、日本では一夜限りの単独公演とされた。料金はSS席15,800円／S席11,800円（税込）。主催・招聘・企画・制作はLIVE NATION H.I.P.で、先行販売の段階でSS席・S席とも完売し、10月2日に全チケットのソールドアウトが発表されたため、一般発売は行われなかった。",
       "genres": [
         "エレクトロニック",
         "ジャズ",
@@ -5768,10 +5770,10 @@
       "image_url": null,
       "source_url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035",
       "presale": false,
-      "presale_datetime": "2026-08-26T12:00:00+09:00",
-      "presale_url": "https://www.livenationhip.co.jp/all-events/fkj-tickets-ae1212035",
+      "presale_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-16"
     },
     {
       "release_time": null,
@@ -5792,12 +5794,12 @@
       "name": "KID FRESINO『still water tour』（LINE CUBE SHIBUYA）",
       "release_date": "2026-12-10",
       "category": "concert_tour",
-      "description": "KID FRESINOが新曲「runnin shot」の配信にあわせて発表したホールツアー『still water tour』の東京公演。2026年12月10日（木）に渋谷のLINE CUBE SHIBUYAで行われる。ツアーは11月6日の愛知・岡谷鋼機名古屋公会堂、12月14日の大阪・フェスティバルホールと合わせた東名阪3公演。バンドセットは三浦淳悟（Ba.）、佐藤優介（Key.）、斎藤拓郎（Gt.）、石若駿（Dr.）、小林うてな（Steelpan）、西田修大（Gt.）、CH.0（DJ）という編成。一般発売は2026年10月10日（土）10:00からe+・ぴあ・ローソンで行われる。",
-      "updated_at": "2026-09-26",
+      "description": "KID FRESINOが新曲「runnin shot」の配信にあわせて発表したホールツアー『still water tour』の東京公演。2026年12月10日（木）に渋谷のLINE CUBE SHIBUYAで予定されていた。ツアーは11月6日の愛知・岡谷鋼機名古屋公会堂、12月14日の大阪・フェスティバルホールと合わせた東名阪3公演の日程だった。バンドセットは三浦淳悟（Ba.）、佐藤優介（Key.）、斎藤拓郎（Gt.）、石若駿（Dr.）、小林うてな（Steelpan）、西田修大（Gt.）、CH.0（DJ）という編成で告知され、一般発売は2026年10月10日（土）10:00からe+・ぴあ・ローソンで受け付けられた。",
+      "updated_at": "2026-12-16",
       "presale": false,
-      "presale_end_datetime": "2026-09-23T23:59:00+09:00",
+      "presale_end_datetime": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-10-10T10:00:00+09:00"
+      "general_sale_datetime": null
     },
     {
       "id": "ja-harada-tomoyo-lultimo-anno-26-20261211",
@@ -5812,7 +5814,7 @@
       ],
       "developer": "原田知世",
       "publisher": null,
-      "description": "11月4日に発売されるカヴァー・アルバム『恋愛小説5～my white days』のリリースを記念して、原田知世が12月11日（金）・12日（土）の2日間、恵比寿The Garden Hallで開催する特別公演。ホリデー・ソング編となる新作の収録曲を中心に、歴代の恋愛小説シリーズの人気曲も交えた冬らしいステージが予定されている。8月31日にサントリーホールでキャリア初のオーケストラ編成公演を行ったばかりの原田が、年末に届ける2夜となる。主催者先行予約は9月13日23:59まで受け付けられた。",
+      "description": "11月4日発売のカヴァー・アルバム『恋愛小説5～my white days』のリリースを記念して、原田知世が12月11日（金）・12日（土）の2日間、恵比寿The Garden Hallで予定していた特別公演。ホリデー・ソング編となる新作の収録曲を中心に、歴代の恋愛小説シリーズの人気曲も交えた冬らしいステージになると告知されていた。8月31日にサントリーホールでキャリア初のオーケストラ編成公演を行ったばかりの原田が、年末に組んだ2夜だった。主催者先行予約は9月13日23:59まで受け付けられた。",
       "genres": [
         "J-POP",
         "カヴァー"
@@ -5820,8 +5822,9 @@
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/harada-tomoyo/129260",
       "presale": false,
-      "presale_end_datetime": "2026-09-13T23:59:00+09:00",
-      "updated_at": "2026-10-14"
+      "presale_end_datetime": null,
+      "updated_at": "2026-12-16",
+      "general_sale": false
     },
     {
       "id": "ja-mei-ehara-domino-tokyo-20261211",
@@ -5836,15 +5839,17 @@
       ],
       "developer": "mei ehara",
       "publisher": null,
-      "description": "シンガーソングライターのmei eharaが2026年を締めくくるワンマンライブ。東京公演は12月11日に恵比寿LIQUIDROOMで行われ、同会場でのワンマンは自身初となる。開場18:30・開演19:30、チケットはスタンディング（一般）5,500円、スタンディング（学割）4,500円。11月29日の大阪・Shangri-La公演と合わせた2都市開催で、年内最後のバンドセットによる公演となる。",
+      "description": "シンガーソングライターのmei eharaが2026年を締めくくる公演として組んだワンマンライブ。東京公演は12月11日に恵比寿LIQUIDROOMで予定され、同会場でのワンマンは自身初とされた。開場18:30・開演19:30、チケットはスタンディング（一般）5,500円、スタンディング（学割）4,500円と案内されていた。11月29日の大阪・Shangri-La公演と合わせた2都市開催で、年内最後のバンドセットによる公演とされていた。",
       "genres": [
         "シンガーソングライター",
         "インディーポップ"
       ],
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/mei-ehara/129211",
-      "general_sale_url": "https://eplus.jp/meiehara/",
-      "updated_at": "2026-11-30"
+      "general_sale_url": null,
+      "updated_at": "2026-12-16",
+      "presale": false,
+      "general_sale": false
     },
     {
       "release_time": null,
@@ -5865,12 +5870,12 @@
       "name": "KID FRESINO『still water tour』（フェスティバルホール）",
       "release_date": "2026-12-14",
       "category": "concert_tour",
-      "description": "KID FRESINOのホールツアー『still water tour』の大阪公演で、東名阪3公演の最終日にあたる。2026年12月14日（月）に大阪・フェスティバルホールで開催される。11月6日の愛知・岡谷鋼機名古屋公会堂、12月10日の東京・LINE CUBE SHIBUYAに続く日程。バンドセットは三浦淳悟（Ba.）、佐藤優介（Key.）、斎藤拓郎（Gt.）、石若駿（Dr.）、小林うてな（Steelpan）、西田修大（Gt.）、CH.0（DJ）という編成。一般発売は2026年10月10日（土）10:00からe+・ぴあ・ローソンで行われる。",
-      "updated_at": "2026-09-26",
+      "description": "KID FRESINOのホールツアー『still water tour』の大阪公演で、東名阪3公演の最終日にあたる日程だった。2026年12月14日（月）に大阪・フェスティバルホールで予定されていた。11月6日の愛知・岡谷鋼機名古屋公会堂、12月10日の東京・LINE CUBE SHIBUYAに続くもの。バンドセットは三浦淳悟（Ba.）、佐藤優介（Key.）、斎藤拓郎（Gt.）、石若駿（Dr.）、小林うてな（Steelpan）、西田修大（Gt.）、CH.0（DJ）という編成で告知され、一般発売は2026年10月10日（土）10:00からe+・ぴあ・ローソンで受け付けられた。",
+      "updated_at": "2026-12-16",
       "presale": false,
-      "presale_end_datetime": "2026-09-23T23:59:00+09:00",
+      "presale_end_datetime": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-10-10T10:00:00+09:00"
+      "general_sale_datetime": null
     },
     {
       "id": "ja-kuwata-keisuke-natsumatsuri-2026-add-20261216",
@@ -6109,7 +6114,7 @@
       "release_date": "2026-12-25",
       "category": "concert_tour",
       "description": "デビュー15周年イヤーを締めくくるドームツアー『Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・』の開幕公演。2026年12月25日（金）18:00開演、26日（土）15:00開演の2日間、京セラドーム大阪で行われる。日程は9月20日のアリーナツアー『fan IS・・・・・・』ファイナル公演のMCで発表された。ツアーはこのあと2027年2月の東京ドーム3days公演へ続く。",
-      "updated_at": "2026-09-23"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-miyamoto-hiroji-i-am-hero-fukuoka-20261225",
@@ -6327,7 +6332,7 @@
       "updated_at": "2026-11-14"
     },
     {
-      "release_time": null,
+      "release_time": "17:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "platforms": [
@@ -6345,8 +6350,8 @@
       "name": "BE:FIRST 5th Anniversary DOME TOUR 2027（東京ドーム）",
       "release_date": "2027-01-11",
       "category": "concert_tour",
-      "description": "BE:FIRSTがデビュー5周年を記念して開催するドームツアーの東京公演。2027年1月11日（月・祝）と12日（火）の2日間、東京ドームで行われ、ツアー全体の幕開けとなる。同ツアーは東京のあと福岡・みずほPayPayドーム福岡、埼玉・ベルーナドームと続く3都市6公演の構成で、グループにとって初の複数ドームを巡る規模となる。チケット先行受付などの詳細は公式サイトで追って発表される。",
-      "updated_at": "2026-09-23"
+      "description": "BE:FIRSTがデビュー5周年を記念して開催するドームツアーの東京公演。2027年1月11日（月・祝）と12日（火）の2日間、東京ドームで行われ、ツアー全体の幕開けとなる。両日とも開場15:00／開演17:00。追加公演の発表を経て、同ツアーは東京のあと大阪・福岡・埼玉・愛知と続く5都市10公演の構成となった。料金は一般指定席・着席指定席が16,500円、注釈付き指定席が15,500円（いずれも税込）。5月22日からのファンクラブ先行に始まった東京公演の抽選先行は、11月30日締切の会員2次先行まで終了している。",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-dave-matthews-japan-2027-nagoya-20270111",
@@ -6650,7 +6655,7 @@
       ],
       "developer": "Ayumu Imazu",
       "publisher": "SOGO TOKYO",
-      "description": "シンガーソングライターのAyumu Imazuが自身初の日本武道館単独公演を行う。2026年6月21日、Zepp DiverCity（TOKYO）で開催された全国ツアー「Ayumu Imazu The CLASSIC TOUR 2026」の東京公演のステージ上でサプライズ発表されたもので、長年掲げてきた目標が実現する節目の舞台となる。2026年5月には約4年ぶりの2ndアルバム『CLASSIC』を発表し、同作を携えた9都市ツアーは全公演ソールドアウトを記録した。開場17:00、開演18:00。チケットは指定席9,800円（税込）のほか、優良座席とオリジナルTシャツが付くアップグレード枠17,000円（税込）が用意される。",
+      "description": "シンガーソングライターのAyumu Imazuが自身初の日本武道館単独公演を行う。2026年6月21日、Zepp DiverCity（TOKYO）で開催された全国ツアー「Ayumu Imazu The CLASSIC TOUR 2026」の東京公演のステージ上でサプライズ発表されたもので、長年掲げてきた目標が実現する節目の舞台となる。2026年5月には約4年ぶりの2ndアルバム『CLASSIC』を発表し、同作を携えた9都市ツアーは全公演ソールドアウトを記録した。開場17:00、開演18:00。チケットは指定席9,800円（税込）のほか、優良座席とオリジナルTシャツが付くアップグレード枠17,000円（税込）が用意された。チケットは完売しており、一般販売の予定はないが、機材席の開放などに伴う追加販売の可能性が案内されている。",
       "genres": [
         "J-POP",
         "ダンス",
@@ -6661,11 +6666,11 @@
       "presale": false,
       "presale_datetime": "2026-06-21T20:00:00+09:00",
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
-      "presale_url": "https://ayumuimazu-official.com/news/20270131/",
+      "presale_url": null,
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-10-03"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-gretchen-parlato-bluenote-20270131",
@@ -6715,8 +6720,12 @@
       "name": "Da-iCE DAY DOME PHASE 2027（東京ドーム）",
       "release_date": "2027-02-04",
       "category": "concert_tour",
-      "description": "Da-iCEにとって初の単独ドーム公演となる『Da-iCE DAY DOME PHASE 2027』の東京公演。2027年2月4日（木）に東京ドームで行われ、開場16:00／開演18:00が予定されている。全国アリーナツアー『Da-iCE ARENA TOUR 2026 -TERMiNaL-』の完走にあわせて発表されたもので、ツアーは東京ドーム1公演と京セラドーム大阪2公演の計3公演で構成される。",
-      "updated_at": "2026-09-23"
+      "description": "Da-iCEにとって初の単独ドーム公演となる『Da-iCE DAY DOME PHASE 2027』の東京公演。2027年2月4日（木）に東京ドームで行われ、開場16:00／開演18:00が予定されている。全国アリーナツアー『Da-iCE ARENA TOUR 2026 -TERMiNaL-』の完走にあわせて発表されたもので、ツアーは東京ドーム1公演と京セラドーム大阪2公演の計3公演で構成される。東京公演は当初の全席種が完売し、11月18日21:00から各プレイガイドで注釈付き指定席の先着受付が始まった。",
+      "updated_at": "2026-12-16",
+      "presale": true,
+      "presale_datetime": "2026-11-18T21:00:00+09:00",
+      "presale_url": "https://eplus.jp/daice27/",
+      "presale_end_datetime": "2027-01-07T23:59:00+09:00"
     },
     {
       "id": "ja-aimyon-tour-2027-20270206",
@@ -6776,7 +6785,7 @@
       "id": "ja-yoshii-kazuya-tour-2027-20270209",
       "name": "吉井和哉 TOUR 2027 イ・キ・モ・ノ・エ・ネ・ジ・ー",
       "release_date": "2027-02-09",
-      "release_time": null,
+      "release_time": "19:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -6785,7 +6794,7 @@
       ],
       "developer": "吉井和哉",
       "publisher": null,
-      "description": "吉井和哉が、約12年ぶりとなる8枚目のオリジナル・フルアルバム（2026年12月9日発売）を引っ提げ、2027年2月9日の大阪・フェスティバルホールを皮切りに全国6都市7公演のホールツアー「吉井和哉 TOUR 2027 イ・キ・モ・ノ・エ・ネ・ジ・ー」を開催する。仙台、名古屋、東京・国際フォーラムホールAなどを回り、3月18日の東京・SGC HALL ARIAKE公演で全日程を締めくくる。7月22日よりファンクラブ先行受付を開始している。",
+      "description": "吉井和哉が、約12年ぶりとなる8枚目のオリジナル・フルアルバム（2026年12月9日発売）を引っ提げ、2027年2月9日の大阪・フェスティバルホールを皮切りにホールツアー「吉井和哉 TOUR 2027 イ・キ・モ・ノ・エ・ネ・ジ・ー」を開催する。仙台、名古屋、東京・国際フォーラムホールAなどを回り、3月18日の東京・SGC HALL ARIAKE公演で全日程を締めくくる。一般販売は11月28日10時に始まり、当初発表の全国6都市7公演はすべて完売。これを受けて3月3日のKT Zepp Yokohama公演が追加され、その一般販売は2027年2月5日18時から予定されている。初日の大阪公演は開場18:00／開演19:00、指定席11,000円（税込）。",
       "genres": [
         "J-POP",
         "ロック",
@@ -6793,9 +6802,11 @@
       ],
       "image_url": null,
       "source_url": "https://www.yoshiikazuya.com/feature/tour2027",
-      "presale": true,
+      "presale": false,
       "presale_datetime": null,
-      "presale_url": "https://www.yoshiikazuya.com/feature/tour2027"
+      "presale_url": null,
+      "general_sale": false,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-miyamoto-hiroji-i-am-hero-tokyo-20270210",
@@ -6906,7 +6917,7 @@
       "updated_at": "2026-12-16"
     },
     {
-      "release_time": null,
+      "release_time": "17:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "platforms": [
@@ -6924,8 +6935,8 @@
       "name": "BE:FIRST 5th Anniversary DOME TOUR 2027（みずほPayPayドーム福岡）",
       "release_date": "2027-02-13",
       "category": "concert_tour",
-      "description": "デビュー5周年記念ドームツアー『BE:FIRST 5th Anniversary DOME TOUR 2027』の福岡公演。2027年2月13日（土）・14日（日）の2日間、みずほPayPayドーム福岡で開催される。2027年1月の東京ドーム2days公演に続く第2都市で、ツアーはこのあと3月の埼玉・ベルーナドームへと向かう。チケットの先行受付や開演時刻といった詳細は後日発表される予定となっている。",
-      "updated_at": "2026-09-23"
+      "description": "デビュー5周年記念ドームツアー『BE:FIRST 5th Anniversary DOME TOUR 2027』の福岡公演。2027年2月13日（土）・14日（日）の2日間、みずほPayPayドーム福岡で開催される。開演は両日とも17:00（開場15:00）。1月の東京・大阪に続く3都市目で、ツアーはこのあと3月の埼玉・ベルーナドーム、4月の愛知・バンテリンドーム ナゴヤへと向かう。福岡公演は大阪公演とともに、12月12日から15日までローソンチケットで抽選先行が行われ、当落は12月18日15時以降に発表される。",
+      "updated_at": "2026-12-16"
     },
     {
       "release_time": "17:00",
@@ -6946,8 +6957,12 @@
       "name": "Da-iCE DAY DOME PHASE 2027（京セラドーム大阪）",
       "release_date": "2027-02-13",
       "category": "concert_tour",
-      "description": "Da-iCE初の単独ドーム公演『Da-iCE DAY DOME PHASE 2027』の大阪公演。2027年2月13日（土）開場15:00／開演17:00、翌14日（日）開場13:00／開演15:00の2日間、京セラドーム大阪で開催される。2月4日の東京ドーム公演に続く日程で、3公演すべてを対象にした通し券の設定も発表されている。",
-      "updated_at": "2026-09-23"
+      "description": "Da-iCE初の単独ドーム公演『Da-iCE DAY DOME PHASE 2027』の大阪公演。2027年2月13日（土）開場15:00／開演17:00、翌14日（日）開場13:00／開演15:00の2日間、京セラドーム大阪で開催される。2月4日の東京ドーム公演に続く日程で、3公演すべてを対象にした通し券も設定された。大阪2公演は各プレイガイドの先着受付でチケットが販売されており、料金は一般指定席15,000円、U-18指定席13,000円、着席指定席17,000円（いずれも税込）。",
+      "updated_at": "2026-12-16",
+      "presale": true,
+      "presale_url": "https://eplus.jp/daice27/",
+      "presale_datetime": "2026-10-31T12:00:00+09:00",
+      "presale_end_datetime": "2027-01-04T23:59:00+09:00"
     },
     {
       "id": "ja-young-k-youngest-japan-20270213",
@@ -6979,24 +6994,29 @@
     },
     {
       "id": "ja-wasuta-last-live-20270214",
-      "name": "わーすた ラストライブ（SGC HALL ARIAKE）",
+      "name": "わーすた LAST LIVE～私たちが The World Standard！♡～（SGC HALL ARIAKE）",
       "release_date": "2027-02-14",
       "category": "concert_tour",
       "platforms": [
         "SGC HALL ARIAKE（東京・有明）"
       ],
       "developer": "わーすた",
-      "description": "廣川奈々聖・松田美里・小玉梨々華・三品瑠香の4人からなるわーすたが、2027年2月14日に東京・SGC HALL ARIAKEで行う解散ライブ。「The World Standard」を略したグループ名のとおり海外志向を掲げ、2015年の結成以来デジタルネイティブ世代のアイドルとして活動してきた11年の歴史にこの日で幕を下ろす。ラストライブに先立ち、2026年9月から10月にかけて国内6都市を回るラストツアーと、タイ・韓国・台湾での海外公演が組まれている。チケットの受付方法など詳細は追って発表される。",
+      "description": "廣川奈々聖・松田美里・小玉梨々華・三品瑠香の4人からなるわーすたが、2027年2月14日に東京・SGC HALL ARIAKEで行う解散ライブ。「The World Standard」を略したグループ名のとおり海外志向を掲げ、2015年の結成以来デジタルネイティブ世代のアイドルとして活動してきた11年の歴史にこの日で幕を下ろす。ラストライブに先立ち、2026年9月から10月にかけて国内6都市を回るラストツアーと、タイ・韓国・台湾での海外公演が組まれた。公演名は「わーすた LAST LIVE～私たちが The World Standard！♡～」に決まり、開場16:00／開演17:00、スタンディング・指定席とも15,000円。オフィシャル先行（抽選）は2026年12月12日15:00から20日23:59まで受け付けている。",
       "genres": [
         "J-POP",
         "アイドル"
       ],
       "source_url": "https://avexnet.jp/news/1034301",
-      "release_time": null,
+      "release_time": "17:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "publisher": null,
-      "image_url": null
+      "image_url": null,
+      "presale": true,
+      "presale_datetime": "2026-12-12T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_url": "https://l-tike.com/st1/wasuta-official-lastlive",
+      "updated_at": "2026-12-16"
     },
     {
       "release_date_approx": false,
@@ -8032,7 +8052,7 @@
       ],
       "developer": "SIX60",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "ニュージーランドで最もライブ動員力のあるバンドと評されるロックバンドSIX60が、アジアツアー「Right Here Right Now Asia 2026 Tour」の一環として行う単独来日公演。ダニーデンの学生アパートから活動を始めたバンドで、本国チャートでは4作のアルバムが1位を獲得し、2025年にはAotearoa Music Awardsで同国初の“Chart Icon”に選ばれた。会場は代官山UNITで開場18:00／開演19:00、オールスタンディング8,800円（税込・ドリンク代別）。クリエイティブマン会員先行は10月16日15時から18日18時まで、一般発売は10月24日（土）10時から。",
+      "description": "ニュージーランドで最もライブ動員力のあるバンドと評されるロックバンドSIX60が、アジアツアー「Right Here Right Now Asia 2026 Tour」の一環として組んだ単独来日公演。ダニーデンの学生アパートから活動を始めたバンドで、本国チャートでは4作のアルバムが1位を獲得し、2025年にはAotearoa Music Awardsで同国初の“Chart Icon”に選ばれた。会場は代官山UNITで開場18:00／開演19:00、オールスタンディング8,800円（税込・ドリンク代別）と案内されていた。クリエイティブマン会員先行は10月16日15時から18日18時まで、一般発売は10月24日（土）10時から受け付けられた。",
       "genres": [
         "ロック",
         "来日公演"
@@ -8040,12 +8060,12 @@
       "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/10/SIX60-261300.jpg",
       "source_url": "https://www.creativeman.co.jp/event/six60-26/",
       "presale": false,
-      "presale_datetime": "2026-10-16T15:00:00+09:00",
-      "presale_end_datetime": "2026-10-18T18:00:00+09:00",
-      "presale_url": "https://www.cmp-members.com/tickets/six60/",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-24T10:00:00+09:00",
-      "updated_at": "2026-12-12"
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-the-lemon-twigs-japan-tour-2027-tokyo-20270122",
@@ -8929,9 +8949,9 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-06-13T10:00:00+09:00",
-      "general_sale_url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/",
-      "updated_at": "2026-11-28",
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-16",
       "id": "ja-a-perfect-circle-puscifer-tokyo-20261215",
       "name": "A Perfect Circle plus Special Guest PUSCIFER 東京公演",
       "release_date": "2026-12-15",
@@ -8948,7 +8968,7 @@
         "来日公演"
       ],
       "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/07/a-perfect-circle-puscifer1300.jpg",
-      "description": "メイナード・ジェームス・キーナンとビリー・ハワーデルによるア・パーフェクト・サークルが、前回から20年以上を経て来日。東京公演は2026年12月15日（火）Zepp DiverCity Tokyoで開場18:00／開演19:00、キーナンのもう一つのプロジェクトであるプシファーがスペシャル・ゲストとして出演し、転換中にはコメディアンのデイヴ・ヒルも登場する予定。1Fスタンディング・2F指定席はすでに完売しており、ステージが見づらい2Fスタンディングの追加販売のみが行われた。",
+      "description": "メイナード・ジェームス・キーナンとビリー・ハワーデルによるア・パーフェクト・サークルが、前回から20年以上を経て組んだ来日公演。東京公演は2026年12月15日（火）Zepp DiverCity Tokyoで開場18:00／開演19:00の日程で、キーナンのもう一つのプロジェクトであるプシファーがスペシャル・ゲストとして出演、転換中にはコメディアンのデイヴ・ヒルも登場すると告知されていた。1Fスタンディング・2F指定席は公演前に完売しており、ステージが見づらい2Fスタンディングの追加販売のみが行われた。",
       "source_url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/"
     },
     {
