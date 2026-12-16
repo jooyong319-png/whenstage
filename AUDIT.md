@@ -2,9 +2,34 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-11 | |
+| ko | 2026-12-11 | ← |
 | en | 2026-12-14 | |
-| ja | 2026-12-09 | ← |
+| ja | 2026-12-16 | |
+
+---
+
+## 2026-12-16 · ja
+
+로테이션상 ja가 가장 오래된 점검일(2026-12-09)이라 선택. 대상 창: 2026-10-17 ~ 2027-02-14(오늘 ±60일), 창 안 항목 157건(시작일 기준 지난 것 83 / 예정 74). 코드는 손대지 않았고 `data/concerts.ja.json`만 수정. push 전 `validate-data.mjs` 통과. 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-16`.
+
+**트랙 A (졸업 처리) — 11건**
+- 예매 필드·플래그 정리(§7) + description 과거형(새 사실 추가 없음 — "予定されていた/告知されていた/案内されていた"): ja-endrecheri-billboard-live-tour-2026-tokyo-20261130, ja-number-i-no3-osaka-20261202, ja-mwam-firestarter-tour-tokyo-20261209(12/10 종료), ja-number-i-no3-tokyo-20261209(12/10 종료), ja-fkj-tyber-tour-tokyo-20261210, ja-kid-fresino-still-water-tokyo-20261210, ja-kid-fresino-still-water-osaka-20261214, ja-harada-tomoyo-lultimo-anno-26-20261211(12/12 종료), ja-mei-ehara-domino-tokyo-20261211, ja-six60-right-here-right-now-tokyo-20261214, ja-a-perfect-circle-puscifer-tokyo-20261215
+- A-3: 창 안에 approx=true 없음
+- 의도적 제외(투어 진행 중): ja-jo0ji-ikari-tour-2026-20261101(12/19까지), ja-yonezu-kenshi-ghost-2026-20261106(12/17까지), ja-snowman-dome-tour-all-suite-sapporo-20261030(2027-01-07까지)
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없는 것 → 오래된 순). 취소·연기 공지는 8건 모두 발견되지 않음
+- ja-yoshii-kazuya-tour-2027-20270209 — 공식 투어 페이지·ぴあ: 2/9 유지. 당초 7공연 전부 매진, 3/3 KT Zepp Yokohama 추가 공연(일반판매 2027-02-05 18:00). 남아 있던 `presale=true`·URL 해제, `release_time` 19:00 보강
+- ja-wasuta-last-live-20270214 — 공식 공지: 정식 공연명 확정 → `name` 갱신, 개장16:00/개연17:00, 15,000엔, 오피셜 선행(추첨) 12/12 15:00~12/20 23:59 → `presale=true`+일시·URL 보강
+- ja-kismyft2-dome-tour-osaka-20261225 — 교세라돔 공식 일정: 12/25 18:00·12/26 15:00 일치. 내용 변경 없음(`updated_at`만)
+- ja-befirst-5th-dome-tour-tokyo-20270111 — 공식 특설: 1/11·12 유지, `release_time` 17:00 보강. "3도시 6공연·상세 추후 발표" → 5도시 10공연(오사카·아이치 추가)·요금·선행 종료로 정정
+- ja-befirst-5th-dome-tour-fukuoka-20270213 — 공식 특설: 2/13·14 유지, `release_time` 17:00 보강. "제2도시" → 3번째 도시로 정정, 로치케 선행(12/12~15) 반영
+- ja-da-ice-day-dome-phase-tokyo-20270204 — 공식·e+: 2/4 18:00 일치. 당초 전 좌석 매진, 注釈付き指定席 선착 접수 중(e+ 마감 2027-01-07 23:59) → `presale=true`+일시·URL 보강(시작 시각은 공식 21:00 / e+ 20:00로 달라 공식 채택)
+- ja-da-ice-day-dome-phase-osaka-20270213 — 공식·e+: 2/13 17:00·2/14 15:00 일치. 선착 접수 중(e+ 10/31 12:00~2027-01-04 23:59) → `presale=true`+일시·URL 보강
+- ja-ayumu-imazu-live-2027-budokan-20270131 — 공식: 1/31 18:00 유지. SOLD OUT, 일반판매 예정 없음 → `presale_url` null, description 반영
+- B-3 링크: 기존 source/예매 URL 7개 curl 전부 200(`image_url`은 8건 모두 null). 새로 넣은 eplus.jp/daice27 200. **l-tike.com 와스타 접수 URL은 curl 무응답(000)으로 직접 확인 실패** — l-tike 다른 페이지도 같은 증상이라 봇 차단으로 추정, 공식 공지에 실린 URL이라 그대로 등록
+
+**남은 것**: 트랙 A — yonezu(12/17)·jo0ji(12/19)·Snow Man(1/7) 종료 후 처리. 트랙 B 다음 순번: 10/14 묶음 ja-bruno-mars-romantic-tour 6건(나고야 1/4 ~ 도쿄 1/27), 그 다음 10/17 묶음(lemon-twigs, maroon-5 도쿄돔)
+**리서처 참고(추가 안 함)**: ① BE:FIRST 돔투어 추가 공연 — 교세라돔 오사카 2027-01-16·17, 반테린돔 나고야 2027-04-03·04가 ja에 별도 항목 없음 ② 吉井和哉 추가 공연 3/3 KT Zepp Yokohama — 현재 투어 항목 설명에만 반영 ③ Ayumu Imazu LIVE HALL TOUR 2027(7/23 삿포로~9/20 도쿄국제포럼, ぴあ 기사) — 등록 여부 미확인
 
 ---
 
