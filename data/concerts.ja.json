@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-16",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -6034,14 +6034,14 @@
         "ロック",
         "ワンマン公演"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Japan_Expo_13_-_MAN_WITH_A_MISSION_-_2012-0705-_P1400914.jpg/500px-Japan_Expo_13_-_MAN_WITH_A_MISSION_-_2012-0705-_P1400914.jpg",
       "source_url": "https://prtimes.jp/main/html/rd/p/000004965.000013546.html",
       "presale": false,
       "presale_datetime": "2026-08-14T21:30:00+09:00",
       "presale_url": "https://eplus.jp/mwam2026",
       "general_sale": false,
       "general_sale_url": "https://eplus.jp/mwam2026/",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-12-16"
     },
     {
       "release_time": null,
@@ -6056,14 +6056,14 @@
         "ヒップホップ",
         "エレクトロニック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Djkrush_headshot.jpg/500px-Djkrush_headshot.jpg",
       "source_url": "https://spincoaster.com/news/dj-krush-tokyohum-japan-tour-2026",
       "id": "ja-dj-krush-tokyohum-osaka-20261224",
       "name": "DJ KRUSH “TOKYØHUM” JAPAN TOUR 2026（心斎橋BIGCAT）",
       "release_date": "2026-12-24",
       "category": "concert_tour",
       "description": "DJ KRUSHが最新アルバム『TOKYØHUM』を携えて回るジャパンツアーの大阪公演。2026年12月24日（木）に心斎橋BIGCATで開催される。ツアーは仙台・熊本・京都・名古屋・札幌・横浜・大阪・高知・東京の全国9都市に加え、香港やソウルなどアジア各都市も巡る構成。大阪公演にはアルバムに参加したRiko Dan、MC Yallah、ELIMらのゲスト出演が予定されている。開場・開演時刻は順次発表。",
-      "updated_at": "2026-09-23"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-scandal-best-xmas-2026-20261224",
@@ -6177,14 +6177,14 @@
         "ヒップホップ",
         "エレクトロニック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Djkrush_headshot.jpg/500px-Djkrush_headshot.jpg",
       "source_url": "https://spincoaster.com/news/dj-krush-tokyohum-japan-tour-2026",
       "id": "ja-dj-krush-tokyohum-tokyo-20261227",
       "name": "DJ KRUSH “TOKYØHUM” JAPAN TOUR 2026（代官山UNIT）",
       "release_date": "2026-12-27",
       "category": "concert_tour",
       "description": "DJ KRUSHの最新アルバム『TOKYØHUM』を掲げたジャパンツアーの東京公演にして国内最終日。2026年12月27日（日）に東京・代官山UNITで行われる。11月13日の仙台CLUB SHAFTに始まり、熊本・京都・名古屋・札幌・横浜・大阪・高知を回る全国9都市ツアーの締めくくりで、アルバム参加のRiko Dan、MC Yallah、ELIMらがゲストとして名を連ねる。開場・開演時刻は順次発表される。",
-      "updated_at": "2026-09-23"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-miyamoto-hiroji-i-am-hero-aichi-20270105",
@@ -6763,10 +6763,14 @@
       ],
       "image_url": null,
       "source_url": "https://natalie.mu/music/news/687172",
-      "updated_at": "2026-09-26",
-      "presale": true,
-      "general_sale": false,
-      "presale_url": "https://eplus.jp/ann-and-me/"
+      "updated_at": "2026-12-16",
+      "presale": false,
+      "general_sale": true,
+      "presale_url": "https://eplus.jp/ann-and-me/",
+      "presale_datetime": "2026-08-28T22:00:00+09:00",
+      "presale_end_datetime": "2026-09-06T23:59:00+09:00",
+      "general_sale_datetime": "2026-10-10T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/ann-and-me/"
     },
     {
       "id": "ja-yoshii-kazuya-tour-2027-20270209",
@@ -6827,7 +6831,7 @@
         "東京ドーム"
       ],
       "developer": "XG",
-      "description": "XGの2度目のワールドツアー【XG WORLD TOUR: THE CORE】を締めくくるファイナルの東京ドーム2日間。2月10日（水）は「1」と題した公演で開場16:30・開演18:30、祝日の2月11日（木）は「7」と題した公演で開場15:00・開演17:00と、日ごとに異なるコンセプトのステージになる。イープラスでは抽選先行が3次まで終わり、10月15日15時から12月25日23時59分まで先着先行を受付中。",
+      "description": "XGの2度目のワールドツアー【XG WORLD TOUR: THE CORE】を締めくくるファイナルの東京ドーム2日間。2月10日（水）は「1」と題した公演で開場16:30・開演18:30、祝日の2月11日（木）は「7」と題した公演で開場15:00・開演17:00と、日ごとに異なるコンセプトのステージになる。イープラスでは抽選先行が3次まで終わり、10月15日15時から2027年1月15日23時59分まで先着先行を受付中。",
       "genres": [
         "J-POP",
         "ドームツアー"
@@ -6840,7 +6844,9 @@
       "publisher": null,
       "image_url": null,
       "presale_url": "https://eplus.jp/xg/",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-12-16",
+      "presale_datetime": "2026-10-15T15:00:00+09:00",
+      "presale_end_datetime": "2027-01-15T23:59:00+09:00"
     },
     {
       "id": "ja-tokyo-ska-paradise-orchestra-arena-tour-2027-20270211",
@@ -6891,12 +6897,13 @@
         "パワー・ポップ",
         "来日公演"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Weezer2026.jpg/500px-Weezer2026.jpg",
       "source_url": "https://www.cdjournal.com/news/weezer/128651",
       "presale": true,
       "presale_url": "https://www.cmp-members.com/tickets/weezer-3/",
       "general_sale": true,
-      "general_sale_datetime": "2026-09-05T00:00:00+09:00"
+      "general_sale_datetime": "2026-09-05T00:00:00+09:00",
+      "updated_at": "2026-12-16"
     },
     {
       "release_time": null,
@@ -7158,7 +7165,7 @@
         "京セラドーム大阪"
       ],
       "developer": "XG",
-      "description": "2026年2月にKアリーナ横浜で始まり、アジア・ヨーロッパ・オーストラリア・北米を回ったワールドツアーの最終地点となる京セラドーム大阪公演。2月27日（土）が「1」、28日（日）が「7」のステージで、開演は両日17時（開場15時）。チケットはファンクラブ「ALPHAZ」最速先行のあと複数回のプレオーダーが行われ、3次プレオーダーは10月16日12時から28日23時59分まで受け付けられた。",
+      "description": "2026年2月にKアリーナ横浜で始まり、アジア・ヨーロッパ・オーストラリア・北米を回ったワールドツアーの最終地点となる京セラドーム大阪公演。2月27日（土）が「1」、28日（日）が「7」のステージで、開演は両日17時（開場15時）。チケットはファンクラブ「ALPHAZ」最速先行のあと複数回のプレオーダーが行われ、イープラスの先着先行が12月8日12時から2027年1月15日18時まで受付中。",
       "genres": [
         "J-POP",
         "ドームツアー"
@@ -7171,7 +7178,9 @@
       "publisher": null,
       "image_url": null,
       "presale_url": "https://eplus.jp/xg/",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-12-16",
+      "presale_datetime": "2026-12-08T12:00:00+09:00",
+      "presale_end_datetime": "2027-01-15T18:00:00+09:00"
     },
     {
       "id": "ja-ano-nyanoesai-20270228",
@@ -7506,7 +7515,7 @@
       ],
       "developer": "STARGLOW",
       "publisher": "クリエイティブマンプロダクション",
-      "description": "BMSG所属のグループSTARGLOWが初のアリーナツアー「STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -」の東京公演を有明アリーナで行う。ツアーは2027年1月から4月にかけて全国7会場14公演を巡る構成で、プレデビュー1周年を記念した2026年9月22日のYouTube配信でサプライズ発表された。チケットは一般指定席および着席指定席が13,000円、ファンクラブ「STARS」とBMSGオンラインサロン「B-Town」会員限定のSS指定席（アップグレード）が18,000円（いずれも税込）。主催はクリエイティブマンプロダクション、企画はBMSG、制作はavex live creativeが担当する。有明アリーナでは2027年4月10日（開場16:00／開演17:00）と11日（開場15:00／開演16:00）の2日間公演が組まれている。",
+      "description": "BMSG所属のグループSTARGLOWが初のアリーナツアー「STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -」の東京公演を有明アリーナで行う。ツアーは2027年1月から4月にかけて全国7会場14公演を巡る構成で、プレデビュー1周年を記念した2026年9月22日のYouTube配信でサプライズ発表された。チケットは一般指定席および着席指定席が13,000円、ファンクラブ「STARS」とBMSGオンラインサロン「B-Town」会員限定のSS指定席（アップグレード）が18,000円（いずれも税込）。主催はクリエイティブマンプロダクション、企画はBMSG、制作はavex live creativeが担当する。有明アリーナでは2027年4月10日（開場16:00／開演17:00）と11日（開場15:00／開演16:00）の2日間公演が組まれている。一般発売は2026年12月12日10:00に始まり、イープラスでは両日とも予定枚数終了となっている。",
       "genres": [
         "J-POP",
         "ダンス",
@@ -7514,18 +7523,18 @@
       ],
       "image_url": null,
       "source_url": "https://www.creativeman.co.jp/event/starglow-arena-tour-2027/",
-      "presale": true,
+      "presale": false,
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": "https://starglow.tokyo/special/tour2027aurora",
       "general_sale": false,
-      "general_sale_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-10-24"
+      "general_sale_datetime": "2026-12-12T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/starglow/",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-sekai-no-owari-arena-tour-2027-20270417",
-      "name": "SEKAI NO OWARI ARENA TOUR 2027（全国11会場23公演）",
+      "name": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」（北海道から横浜まで11会場23公演）",
       "release_date": "2027-04-17",
       "release_time": "18:00",
       "category": "concert_tour",
@@ -7533,13 +7542,13 @@
         "北海道立総合体育センター 北海きたえーる（ほか全国11会場23公演）"
       ],
       "developer": "SEKAI NO OWARI",
-      "description": "SEKAI NO OWARIが全国11会場23公演で行うアリーナツアー。2027年4月17日・18日の北海道立総合体育センター 北海きたえーるで開幕し、広島グリーンアリーナ、サンドーム福井、ぴあアリーナMM、ポートメッセなごや、朱鷺メッセ、国立代々木競技場第一体育館、静岡エコパアリーナ、マリンメッセ福岡A館、大阪城ホールを経て、7月23日から25日のKアリーナ横浜3デイズで千秋楽を迎える。チケットは指定席・着席指定席とも12,000円（税込）で、着席指定席はファンクラブ会員限定。オフィシャル先行は2026年9月17日で受付を終え、9月18日18時からオフィシャル2次先行が10月4日23時59分まで受け付けられている。",
+      "description": "SEKAI NO OWARIが全国11会場23公演で行うアリーナツアー。2027年4月17日・18日の北海道立総合体育センター 北海きたえーるで開幕し、広島グリーンアリーナ、サンドーム福井、ぴあアリーナMM、ポートメッセなごや、朱鷺メッセ、国立代々木競技場第一体育館、静岡エコパアリーナ、マリンメッセ福岡A館、大阪城ホールを経て、7月23日から25日のKアリーナ横浜3デイズへと続く。チケットは指定席・着席指定席とも12,000円（税込）で、着席指定席はファンクラブ会員限定。この23公演は両席種とも完売した。12月11日にはツアータイトル「Thunder」とともに、神戸2公演とKアリーナ横浜3公演の追加が発表されている。",
       "genres": [
         "J-POP",
         "アリーナツアー"
       ],
-      "source_url": "https://sekainoowari.jp/info/2026/10/19/7918/",
-      "presale": true,
+      "source_url": "https://sekainoowari.jp/info/2026/12/11/7918/",
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-09-18T18:00:00+09:00",
       "presale_end_datetime": "2026-10-29T23:59:00+09:00",
@@ -7547,8 +7556,8 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "publisher": null,
-      "image_url": null,
-      "updated_at": "2026-10-24"
+      "image_url": "https://www.sekainoowari-tour.jp/s3/skiyaki/uploads/image/file/265777/412458_ogp.jpg",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-greenroom-festival-27-yokohama-20270522",
@@ -8114,7 +8123,7 @@
         "ポップス",
         "来日公演"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Seal_at_TIFF_2025_%28cropped%29.jpg/500px-Seal_at_TIFF_2025_%28cropped%29.jpg",
       "source_url": "https://www.udo.jp/shows/Seal27",
       "presale": false,
       "presale_datetime": null,
@@ -8122,7 +8131,7 @@
       "general_sale": true,
       "general_sale_datetime": "2026-10-31T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/seal2027/",
-      "updated_at": "2026-11-28"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-notd-lonely-in-paradise-tokyo-20270225",
@@ -8551,14 +8560,14 @@
       "timezone": "Asia/Tokyo",
       "publisher": null,
       "image_url": "https://lp.p.pia.jp/shared/materials/690a9f28-0f21-4518-811b-1616e8646ff9/origin.jpg",
-      "presale": true,
+      "presale": false,
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": "https://t.pia.jp/pia/event/event.do?eventCd=2641489",
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-16",
       "id": "ja-kizu-budokan-20270227",
       "name": "キズ 単独公演『武道館』",
       "release_date": "2027-02-27",
@@ -8708,12 +8717,12 @@
       "timezone": "Asia/Tokyo",
       "presale": true,
       "presale_datetime": null,
-      "presale_end_datetime": null,
+      "presale_end_datetime": "2026-12-16T23:59:00+09:00",
       "presale_url": "https://eplus.jp/oliviadean/",
       "general_sale": false,
       "general_sale_datetime": "2026-12-19T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/oliviadean/",
-      "updated_at": "2026-11-25",
+      "updated_at": "2026-12-16",
       "id": "ja-olivia-dean-art-of-loving-live-2027-k-arena-20270211",
       "name": "OLIVIA DEAN「The Art of Loving LIVE 2027」Kアリーナ横浜公演",
       "release_date": "2027-02-11",
@@ -9062,14 +9071,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-18T14:00:00+09:00",
       "presale_end_datetime": "2026-12-06T23:59:00+09:00",
       "presale_url": "https://smtown-official.jp/news/detail.php?nid=L06tD2wOb9Y=",
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "id": "ja-taeyeon-fly-in-tokyo-keio-arena-20270417",
       "name": "TAEYEON CONCERT - F.L.Y. in Tokyo",
       "release_date": "2027-04-17",
@@ -9091,14 +9100,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-04T17:00:00+09:00",
       "presale_end_datetime": "2026-12-13T23:59:00+09:00",
       "presale_url": "https://eplus.jp/mogwai/",
       "general_sale": false,
       "general_sale_datetime": "2026-12-19T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/mogwai/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "id": "ja-mogwai-30-tokyo-sgc-hall-ariake-20270326",
       "name": "MOGWAI/30 東京特別公演",
       "release_date": "2027-03-26",
@@ -9211,14 +9220,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-26T17:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://diskgarage.com/sp/yes2027/",
       "general_sale": false,
       "general_sale_datetime": "2027-02-06T10:00:00+09:00",
       "general_sale_url": "https://diskgarage.com/sp/yes2027/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "category": "concert_tour",
       "developer": "YES",
       "genres": [
@@ -9241,14 +9250,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-26T17:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://diskgarage.com/sp/yes2027/",
       "general_sale": false,
       "general_sale_datetime": "2027-02-06T10:00:00+09:00",
       "general_sale_url": "https://diskgarage.com/sp/yes2027/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "category": "concert_tour",
       "developer": "YES",
       "genres": [
@@ -9271,14 +9280,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-26T17:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://diskgarage.com/sp/yes2027/",
       "general_sale": false,
       "general_sale_datetime": "2027-02-06T10:00:00+09:00",
       "general_sale_url": "https://diskgarage.com/sp/yes2027/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "category": "concert_tour",
       "developer": "YES",
       "genres": [
@@ -9301,14 +9310,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-26T17:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://diskgarage.com/sp/yes2027/",
       "general_sale": false,
       "general_sale_datetime": "2027-02-06T10:00:00+09:00",
       "general_sale_url": "https://diskgarage.com/sp/yes2027/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "category": "concert_tour",
       "developer": "YES",
       "genres": [
@@ -9331,14 +9340,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-11-26T17:00:00+09:00",
       "presale_end_datetime": "2026-12-08T23:59:00+09:00",
       "presale_url": "https://diskgarage.com/sp/yes2027/",
       "general_sale": false,
       "general_sale_datetime": "2027-02-06T10:00:00+09:00",
       "general_sale_url": "https://diskgarage.com/sp/yes2027/",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-16",
       "category": "concert_tour",
       "developer": "YES",
       "genres": [
@@ -9366,7 +9375,7 @@
       "platforms": [
         "EX THEATER ROPPONGI"
       ],
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-08T15:00:00+09:00",
       "presale_end_datetime": "2026-12-13T18:00:00+09:00",
       "presale_url": "https://www.cmp-members.com/",
@@ -9386,7 +9395,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-the-halo-effect-japan-2027-osaka-20270601",
@@ -9396,7 +9405,7 @@
       "platforms": [
         "UMEDA CLUB QUATTRO（大阪・梅田）"
       ],
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-08T15:00:00+09:00",
       "presale_end_datetime": "2026-12-13T18:00:00+09:00",
       "presale_url": "https://www.cmp-members.com/",
@@ -9416,7 +9425,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ja-tinariwen-japan-2027-tokyo-20270318",
@@ -9779,6 +9788,430 @@
       "general_sale": false,
       "presale_url": "https://eplus.jp/jet_japan/",
       "description": "2007年に日本武道館で単独公演を行ったJETの、2018年以来となる東京公演。全2公演の来日ツアー最終日として3月12日（金）にEX THEATER ROPPONGIで開催され、開場18:00／開演19:00。東京のみ指定席（13,000円）が用意され、スタンディングは12,000円（いずれも税込・ドリンク代別）。小学生未満は保護者1名につき1名まで膝上鑑賞無料。デビュー・アルバム『GET BORN』の楽曲を中心に披露する。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-bts-arirang-in-japan-sapporo-20270327",
+      "name": "BTS WORLD TOUR 'ARIRANG' IN JAPAN 札幌公演",
+      "release_date": "2027-03-27",
+      "release_time": "17:00",
+      "platforms": [
+        "大和ハウス プレミストドーム（札幌ドーム）"
+      ],
+      "developer": "BTS",
+      "publisher": null,
+      "genres": [
+        "K-POP",
+        "ドームツアー"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg/500px-BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg",
+      "source_url": "https://bts-official.jp/news/c97a832ac90b",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2027-01-07T13:00:00+09:00",
+      "presale_end_datetime": "2027-01-14T23:59:00+09:00",
+      "presale_url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan",
+      "description": "BTSにとって約10年ぶりの北海道公演。2026年12月14日に発表された日本追加公演の先陣を切り、3月27日（土）は開場15:00／開演17:00、28日（日）は開場14:00／開演16:00の2日間で行われる。席種はVVIP席65,000円、VIP席45,000円、SS席35,000円、S席25,000円の4種で、A席の設定はない。最初の受付は日本公式ファンクラブ会員限定のCD購入者先行（抽選）で、2027年1月7日13:00から14日23:59まで。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-bts-arirang-in-japan-tokyo-national-stadium-20270408",
+      "name": "BTS WORLD TOUR 'ARIRANG' IN JAPAN 国立競技場公演（7公演）",
+      "release_date": "2027-04-08",
+      "release_time": "18:00",
+      "platforms": [
+        "MUFGスタジアム（国立競技場）"
+      ],
+      "developer": "BTS",
+      "publisher": null,
+      "genres": [
+        "K-POP",
+        "スタジアム公演"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg/500px-BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg",
+      "source_url": "https://rollingstonejapan.com/articles/detail/45949",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2027-01-07T13:00:00+09:00",
+      "presale_end_datetime": "2027-01-14T23:59:00+09:00",
+      "presale_url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan",
+      "description": "単独アーティストとして史上初となる国立競技場での7公演。日程は4月8日（木）・10日（土）・11日（日）・24日（土）・25日（日）・27日（火）が開場15:00／開演18:00、最終日の28日（水）のみ開場13:00／開演16:00。東京だけにA席20,000円が用意され、VVIP・VIP席は一般発売されない。CD購入者先行（1月7日13:00開始）に続き、ファンクラブ会員先行の抽選が1月27日13:00から2月1日23:59まで予定されている。一般発売の日程は未発表。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-underscores-galleria-osaka-20270215",
+      "name": "underscores「GALLERIA」来日公演 大阪",
+      "release_date": "2027-02-15",
+      "release_time": "19:00",
+      "platforms": [
+        "Yogibo META VALLEY"
+      ],
+      "developer": "underscores",
+      "publisher": "クリエイティブマンプロダクション",
+      "genres": [
+        "ハイパーポップ",
+        "エレクトロニック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-16T10:00:00+09:00",
+      "presale_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "general_sale_datetime": "2026-12-19T12:00:00+09:00",
+      "general_sale_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "description": "サンフランシスコ出身のエイプリル・ハーパー・グレイによるソロプロジェクト、underscoresの再来日ツアー初日。2月15日（月）、なんばのYogibo META VALLEYで開場18:00／開演19:00。ニューヨーク・ブルックリン拠点のプロデューサー／DJ、umruがスペシャルゲストで出演する。スタンディング8,800円（税込・ドリンク代別）。アーティスト先行とVIP販売が12月16日10:00に始まり、一般発売は12月19日12:00から。問い合わせはキョードーインフォメーション。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-underscores-galleria-tokyo-20270216",
+      "name": "underscores「GALLERIA」来日公演 東京",
+      "release_date": "2027-02-16",
+      "release_time": "19:00",
+      "platforms": [
+        "恵比寿 The Garden Hall（東京）"
+      ],
+      "developer": "underscores",
+      "publisher": "クリエイティブマンプロダクション",
+      "genres": [
+        "ハイパーポップ",
+        "エレクトロニック",
+        "来日公演"
+      ],
+      "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
+      "source_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-16T10:00:00+09:00",
+      "presale_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "general_sale_datetime": "2026-12-19T12:00:00+09:00",
+      "general_sale_url": "https://www.creativeman.co.jp/event/underscores27/",
+      "description": "前日の大阪に続く全2公演の最終日で、2月16日（火）に恵比寿ザ・ガーデンホールで行われる。19:00開演（18:00開場）、umruも出演。通常のスタンディングのほか、優先入場や限定トートバッグ、ライトスティックが付くVIP1（18,600円）と、ライトスティック付きのVIP2（12,400円）が選べる。クリエイティブマン会員先行は12月17日12:00から23:59までの1日限りで、12月19日12:00に一般発売となる。6歳未満は入場できない。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-luka-sulic-road-to-joy-osaka-20270325",
+      "name": "LUKA SULIC「ROAD TO JOY TOUR」大阪公演",
+      "release_date": "2027-03-25",
+      "release_time": "19:00",
+      "platforms": [
+        "COOL JAPAN PARK OSAKA（TTホール）"
+      ],
+      "developer": "ルカ・スーリッチ（LUKA SULIC）",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "クラシック・クロスオーバー",
+        "チェロ",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/L4zzBDEiD68ur0MOjGZYwl8CoAthGQ5WkAKP962c.jpg",
+      "source_url": "https://www.udo.jp/shows/LukaSulic27",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-15T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_url": "https://www.udo.jp/shows/LukaSulic27",
+      "general_sale_datetime": "2027-01-16T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/LukaSulic27",
+      "description": "元2CELLOSのチェリスト、ルカ・スーリッチが全曲を書き下ろした新作『ロード・トゥ・ジョイ』を携えて行う来日公演の初日。3月25日（木）にCOOL JAPAN PARK OSAKA TTホールで開場18:30／開演19:00、全席指定14,000円（税込）。主催はFM COCOLO。ウドー・プレミアムメンバーズ先行（先着・2枚まで）が12月15日12:00から20日23:59まで受付中で、一般発売は2027年1月16日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-luka-sulic-road-to-joy-tokyo-20270326",
+      "name": "LUKA SULIC「ROAD TO JOY TOUR」東京公演",
+      "release_date": "2027-03-26",
+      "release_time": "19:00",
+      "platforms": [
+        "Shibuya LOVEZ"
+      ],
+      "developer": "ルカ・スーリッチ（LUKA SULIC）",
+      "publisher": "ウドー音楽事務所",
+      "genres": [
+        "クラシック・クロスオーバー",
+        "チェロ",
+        "来日公演"
+      ],
+      "image_url": "https://www.udo.jp/media/L4zzBDEiD68ur0MOjGZYwl8CoAthGQ5WkAKP962c.jpg",
+      "source_url": "https://www.udo.jp/shows/LukaSulic27",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-15T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_url": "https://www.udo.jp/shows/LukaSulic27",
+      "general_sale_datetime": "2027-01-16T10:00:00+09:00",
+      "general_sale_url": "https://www.udo.jp/shows/LukaSulic27",
+      "description": "大阪公演の翌日、3月26日（金）にShibuya LOVEZで開かれる東京での一夜。開場は大阪より30分早い18:00、開演は19:00で、チケット代14,000円とは別にドリンク代がかかる。TOKYO FMが主催し、ソニー・ミュージックレーベルズが協力。12月17日12:00からはウドー・メンバーズ先行（先着・4枚まで）が1月15日18:00まで続き、翌16日10:00にぴあ、イープラス、ローソンチケットなどで一般発売される。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-aska-lock-on-plus-in-arena-20270522",
+      "name": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "release_date": "2027-05-22",
+      "release_time": null,
+      "platforms": [
+        "有明アリーナ（東京ほか愛知・大阪の全3都市6公演）"
+      ],
+      "developer": "ASKA",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://www.fellows.tokyo/news/detail/787",
+      "presale": false,
+      "general_sale": false,
+      "description": "ASKAがソロ最大規模となる全国44都市52公演のホールツアー“Lock-on”に続いて開催する東名阪アリーナツアー。2027年5月22日（土）・23日（日）の有明アリーナで始まり、6月5日（土）・6日（日）に愛知・IGアリーナ、6月19日（土）・20日（日）に大阪城ホールを回る。音楽ナタリーの12月10日付記事によると、ファンクラブ1次抽選先行は12月22日まで、一般発売は東京・大阪が2月27日、愛知が3月27日に始まる。開演時刻は公式サイトで未発表。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-sunny-day-service-1997-30th-nhk-hall-20270404",
+      "name": "サニーデイ・サービス 1997〜「愛と笑いの夜」「サニーデイ・サービス」30周年記念再演コンサート〜",
+      "release_date": "2027-04-04",
+      "release_time": "17:00",
+      "platforms": [
+        "NHKホール"
+      ],
+      "developer": "サニーデイ・サービス",
+      "publisher": null,
+      "genres": [
+        "ロック",
+        "J-POP",
+        "アニバーサリー"
+      ],
+      "image_url": "https://cdn.fujirockfestival.com/smash/tour/olU3M3dtR53pNdhCgLrtYcDzUS1rKN8Jzig2HQVE.jpg",
+      "source_url": "https://smash-jpn.com/live/?id=4829",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-08T19:00:00+09:00",
+      "presale_end_datetime": "2026-12-21T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/sunnydayservice",
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_url": "https://eplus.jp/sunnydayservice",
+      "description": "サニーデイ・サービスが1997年に発表したアルバム『愛と笑いの夜』『サニーデイ・サービス』の収録曲を再演する一夜限りの公演。2027年4月4日（日）、初のNHKホール単独公演として開場16:00／開演17:00。全席指定5,500円。イープラスのオフィシャル2次先行（抽選）が12月21日23:59まで受け付けられ、プレイガイド各社の抽選先行は12月22日12:00から1月11日23:59まで。一般発売は2027年1月23日10:00に始まる。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "fanmeeting",
+      "updated_at": "2026-12-16",
+      "id": "ja-choi-jin-hyuk-happy-jin-hyuk-day-20270211",
+      "name": "2027 CHOI JIN HYUK Fanmeeting in JAPAN [HAPPY JIN HYUK DAY]",
+      "release_date": "2027-02-11",
+      "release_time": "17:00",
+      "platforms": [
+        "一ツ橋ホール（東京）"
+      ],
+      "developer": "チェ・ジニョク",
+      "publisher": "J HARMONY",
+      "genres": [
+        "ファンミーティング",
+        "韓国俳優"
+      ],
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/44784/389/44784-389-db818b0a714b8e7e4a9383f01570a704-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000389.000044784.html",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-12T18:00:00+09:00",
+      "presale_end_datetime": "2026-12-22T23:59:00+09:00",
+      "presale_url": "https://jinhyukchoi.jp/",
+      "general_sale_datetime": "2027-02-04T18:00:00+09:00",
+      "general_sale_end_datetime": "2027-02-09T23:59:00+09:00",
+      "description": "韓国の俳優チェ・ジニョクが2027年2月11日（木・祝）に東京・一ツ橋ホールで開くファンミーティング。開場16:00／開演17:00。一般チケット14,300円にはハイタッチ会が付き、ファンクラブ限定のアップグレード（計22,000円）では1対20のグループフォト撮影会とハグ会に参加できる。ファンクラブ先行1次（抽選）は12月22日23:59まで、プレイガイド先行は1月13日18:00から、一般販売は2月4日18:00から9日23:59まで。先行で予定数に達した場合、以降の販売は行われないことがある。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "fanmeeting",
+      "updated_at": "2026-12-16",
+      "id": "ja-ji-chang-wook-fan-meeting-pia-arena-20270223",
+      "name": "2027 Ji Chang Wook Japan Fan Meeting 〜僕ルール好き、大好き、でもあなたの前ではルールなし！… チョア？ノムノムチョア！〜",
+      "release_date": "2027-02-23",
+      "release_time": "16:30",
+      "platforms": [
+        "ぴあアリーナMM"
+      ],
+      "developer": "チ・チャンウク",
+      "publisher": "KADOKAWA Kプラス",
+      "genres": [
+        "ファンミーティング",
+        "韓国俳優"
+      ],
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/7745/329/7745-329-c00798c96ddd9cd78e41b1ae47dd9331-1200x1800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000329.000007745.html",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-12-04T18:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T23:59:00+09:00",
+      "presale_url": "https://jichangwook.jp/",
+      "description": "日本テレビ系ドラマ『メリーベリーラブ』で日本の地上波連続ドラマに初主演したチ・チャンウクが、2027年2月23日（火・祝）に横浜のぴあアリーナMMで開くファンミーティング。開場15:30／開演16:30。タイトルは同ドラマの名セリフにちなみ、会場を自身の「アジト」に見立てる。一般チケットは14,300円、開演前後の限定セッションや優先配席が付くプラチナチケットは29,800円。ファンクラブ1次先行（抽選）は12月13日に締め切られ、以降の販売日程は未発表。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-sekai-no-owari-thunder-kobe-20270601",
+      "name": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」神戸公演（追加公演）",
+      "release_date": "2027-06-01",
+      "release_time": "19:00",
+      "platforms": [
+        "GLION ARENA KOBE"
+      ],
+      "developer": "SEKAI NO OWARI",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "アリーナツアー"
+      ],
+      "image_url": "https://www.sekainoowari-tour.jp/s3/skiyaki/uploads/image/file/265777/412458_ogp.jpg",
+      "source_url": "https://sekainoowari.jp/info/2026/12/11/7918/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-11T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-11T23:59:00+09:00",
+      "presale_url": "https://www.sekainoowari-tour.jp/",
+      "description": "全席完売となったアリーナツアー「Thunder」に新しく加わった神戸公演。当初の11会場には含まれていなかったGLION ARENA KOBEで、2027年6月1日（火）・2日（水）の平日2日間、いずれも開場18:00／開演19:00で行われる。ファンクラブのW会員先行は12月16日18:00から22日23:59まで、全会員先行は12月22日18:00から2027年1月11日23:59まで。問い合わせ先はDEAR FIELD。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-sekai-no-owari-thunder-k-arena-additional-20270730",
+      "name": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」Kアリーナ横浜（追加公演）",
+      "release_date": "2027-07-30",
+      "release_time": "19:00",
+      "platforms": [
+        "Kアリーナ横浜"
+      ],
+      "developer": "SEKAI NO OWARI",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "アリーナツアー"
+      ],
+      "image_url": "https://www.sekainoowari-tour.jp/s3/skiyaki/uploads/image/file/265777/412458_ogp.jpg",
+      "source_url": "https://sekainoowari.jp/info/2026/12/11/7918/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-11T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-11T23:59:00+09:00",
+      "presale_url": "https://www.sekainoowari-tour.jp/",
+      "description": "7月23日〜25日の3デイズに続き、翌週末にも組まれたKアリーナ横浜での追加3公演。7月30日（金）は開場17:30／開演19:00、31日（土）と8月1日（日）は開場15:30／開演17:00で、8月1日が全12会場28公演に拡大したツアーの新たな千秋楽となる。指定席・着席指定席とも12,000円（税込）、着席指定席はS.N.O.W.SとR.A.I.N.Sの会員限定。会員先行は抽選で1月11日まで段階的に実施され、一般発売の有無は発表されていない。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-spitz-jamboree-tour-2027-kettle-20270306",
+      "name": "SPITZ JAMBOREE TOUR 2027 “kettle”",
+      "release_date": "2027-03-06",
+      "release_time": "18:00",
+      "platforms": [
+        "横浜アリーナ（神奈川ほか全国13会場28公演）"
+      ],
+      "developer": "スピッツ",
+      "publisher": "VINTAGE ROCK std.",
+      "genres": [
+        "J-POP",
+        "ロック",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://www.yokohama-arena.co.jp/event/detail/spitz-jamboree-tour-2027-%E2%80%9Ckettle%E2%80%9D",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-10-28T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-23T23:59:00+09:00",
+      "presale_url": "https://spitz-web.com/kettle/tour/schedule/",
+      "description": "スピッツが2026年11月25日発売の18作目『kettle』を携えて行う全国アリーナツアー。2027年3月6日（土）・7日（日）の横浜アリーナ（両日とも開場17:00／開演18:00）から、6月20日（日）の愛知・クロコくんホールまで13会場28公演を回る。料金は公演日で異なり、横浜は初日13,500円、2日目12,000円。会員向け抽選先行のうち、SPITZ mobile先行は12月15日18:00から23日23:59まで。一般発売は横浜と千葉が2027年2月13日、有明アリーナが4月10日に始まる。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-kks-priest-japan-tour-2027-tokyo-20270515",
+      "name": "KK's Priest JAPAN TOUR 2027 東京公演",
+      "release_date": "2027-05-15",
+      "release_time": "18:00",
+      "platforms": [
+        "EX THEATER ROPPONGI"
+      ],
+      "developer": "KK's Priest",
+      "publisher": null,
+      "genres": [
+        "ヘヴィメタル",
+        "来日公演"
+      ],
+      "image_url": "https://www.t-onkyo.co.jp/wp-content/uploads/2026/11/KKsPriest_315.jpg",
+      "source_url": "https://www.t-onkyo.co.jp/ticket/kkspriest2027",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-11-25T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-14T23:59:00+09:00",
+      "presale_url": "https://w.pia.jp/t/kks-priest/",
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_end_datetime": "2027-05-13T23:59:00+09:00",
+      "general_sale_url": "https://www.t-onkyo.co.jp/ticket/kkspriest2027",
+      "description": "元ジューダス・プリーストのギタリスト、K・K・ダウニング率いるKK's Priestの来日公演。東京は六本木のEX THEATER ROPPONGIで2日間組まれ、5月15日（土）が開場17:00／開演18:00、16日（日）が開場16:00／開演17:00。ジューダス・プリーストの楽曲も多数演奏され、英国のTAILGUNNERがゲスト出演する。アリーナ立見13,000円、スタンド指定席15,000円。東京音協の案内では次の抽選先行が12月17日12:00から1月6日まで、一般発売は2027年1月23日10:00。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "updated_at": "2026-12-16",
+      "id": "ja-kks-priest-japan-tour-2027-osaka-20270518",
+      "name": "KK's Priest JAPAN TOUR 2027 大阪公演",
+      "release_date": "2027-05-18",
+      "release_time": "19:00",
+      "platforms": [
+        "Zepp Namba（大阪）"
+      ],
+      "developer": "KK's Priest",
+      "publisher": null,
+      "genres": [
+        "ヘヴィメタル",
+        "来日公演"
+      ],
+      "image_url": "https://www.t-onkyo.co.jp/wp-content/uploads/2026/11/KKsPriest_315.jpg",
+      "source_url": "https://www.t-onkyo.co.jp/ticket/kkspriest2027",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-11-25T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-14T23:59:00+09:00",
+      "presale_url": "https://w.pia.jp/t/kks-priest/",
+      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_end_datetime": "2027-05-15T23:59:00+09:00",
+      "general_sale_url": "https://www.t-onkyo.co.jp/ticket/kkspriest2027",
+      "description": "東京2公演を終えたKK's Priestがツアーの締めくくりに臨む、5月18日（火）のZepp Namba公演。開場18:00／開演19:00。1階はスタンディング（13,000円）、2階は指定席（15,000円）で、入場時にドリンク代600円が別にかかり、当日券は500円増し。K・K・ダウニングがプロデュースする英国のヘヴィメタル・バンド、TAILGUNNERが同行する。プレイガイドでの一般発売は1月23日10:00から5月15日23:59まで。公演の問い合わせはキョードーインフォメーション。"
     }
   ]
 }
