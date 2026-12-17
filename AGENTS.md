@@ -327,6 +327,12 @@ Error occurred prerendering page "/ko/concert/ko-wayv-vision-wings-20260810"
 - `data/artist-bios.json`은 **로케일별 중첩 구조**(`bios.ko` / `bios.en` / `bios.ja`)이고, 키는
   `normalizeArtistKey()` 결과와 일치해야 매칭된다
 
+### 아티스트 활동 기록과 일정 데이터 (2026-12-17)
+- 공연 리서처와 감사자는 기존 담당 파일만 수정한다. 일정 id를 재사용하지 말고 날짜·출처·출연진을 실제 근거대로 유지한다. 소개에 맞추려고 일정을 남기거나 추가하지 않는다.
+- `artist-bios.json`의 선택 필드 `activity.events`가 같은 언어의 일정 id와 시작일을 참조한다. 해당 일정의 삭제·연기·출연진·장소·회차·설명 변경 시 관련 아티스트와 id를 기존 작업 보고에 표시한다. 일정 정정은 그대로 진행한다.
+- 플래너와 프로필 담당자는 `prompts/ARTIST_PROFILE.md` §3-C를 따른다. `lib/types.ts`의 `artistKeysOf(developer)`로 개인별 연결을 확인한다. 합동 공연명과 출연자 명단을 개별 팀명으로 저장하지 않는다.
+- 2026-07 수치는 과거 기록이다. 현재 소개 연결 및 활동 해설 후보는 Node 24에서 `node scripts/audit-artist-profiles.mjs`로 다시 집계한다.
+
 ### 현재 상태 (2026-07-30 실측 — 백필의 표적을 정하는 숫자)
 | 로케일 | 공연장 (색인 / 전체) | 아티스트 (색인 / 전체) |
 |---|---|---|

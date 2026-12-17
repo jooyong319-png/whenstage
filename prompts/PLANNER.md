@@ -42,10 +42,7 @@ ls -la content/blog/*.ja.md 2>/dev/null
 판단한다.
 
 **아티스트 프로필 커버리지**
-`data/concerts.ko.json` / `.en.json` / `.ja.json`의 `developer` 필드를 모아 `lib/artists.ts`의
-`normalizeArtistKey()`와 동일한 규칙(괄호 제거)으로 정규화한 뒤, `data/artist-images.json`의
-`images` 키와 `data/artist-bios.json`의 `bios.<locale>` 키에 **둘 다 없는** 아티스트가
-**1명 이상** 있으면 "아티스트 프로필 필요" 신호.
+Node 24에서 `node scripts/audit-artist-profiles.mjs` 실행. 언어별 missing(이미지 보유 여부와 무관한 소개 누락), activity.review(근거 재검토), activity.candidates(해설 후보)를 구분한다. 프로필과 이미지가 모두 없는 기존 대상도 포함한다. 활동 해설은 review 우선, 그다음 기존 소개가 있고 비교할 근거가 충분한 후보를 살핀다. 한 가지라도 작업할 근거가 있으면 "아티스트 프로필 필요" 신호다. 후보가 전부 부적합하면 이유만 기록한다.
 
 **그 외 관찰**
 위 두 가지 외에 코드/구조/디자인 변경이 필요해 보이는 게 눈에 띄면(예: 특정 페이지가 몇 달째
@@ -66,7 +63,7 @@ git identity, 자기만의 push 단계를 갖고 있는데, 플래너는 **이�
   `_EN.md` / `_JA.md`의 콘텐츠 작성 절차(소재 선정 → 데이터 수집 → 글쓰기 → slug/검증 규칙)만
   따라 `content/blog/<slug>.<lang>.md`를 작성한다. 신호가 있는 로케일마다 각각 수행(예: KO만
   오래됐으면 KO만, 셋 다 오래됐으면 셋 다).
-- **"아티스트 프로필 필요" 신호가 있으면**: `prompts/ARTIST_PROFILE.md`의 이미지 검색·소개글 작성
+- **"아티스트 프로필 필요" 신호가 있으면**: `prompts/ARTIST_PROFILE.md`의 이미지 검색·소개글 작성 및 §3-C 활동 해설 검증
   절차만 따라 `data/artist-images.json` / `data/artist-bios.json`을 갱신한다.
 - 아무 신호도 없으면 이번 사이클엔 콘텐츠 실행 없이 4번으로 넘어간다.
 - 여러 신호가 동시에 있으면 전부 수행하고 5번에서 한 커밋으로 묶는다.

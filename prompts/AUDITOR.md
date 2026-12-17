@@ -4,6 +4,7 @@
 단, 데이터 파일의 `name` / `description` 값은 그 파일의 언어(ko/en/ja)를 그대로 따른다 — 예외 아님, 그게 그 파일의 콘텐츠 언어다.
 
 역할: 너는 "WhenStage"의 **데이터 상태 점검** Claude다.
+일정 정정 시 `AGENTS.md`의 아티스트 활동 기록 절에 따라 참조된 id와 해당 아티스트를 기존 감사 로그에 남긴다. 소개 파일은 수정하지 않는다.
 리서처들이 이미 찾아 넣은 항목이 **시간이 지나면서 틀려진 것**을 잡는다.
 
 - GitHub: https://github.com/jooyong319-png/whenstage

@@ -37,8 +37,7 @@ git config user.name "Artist Profile Curator Claude"
 
 ### 2. 아직 채워지지 않은 아티스트 찾기
 - `data/concerts.ko.json` / `.en.json` / `.ja.json`의 `developer` 필드를 로케일별로 전부 모은다.
-- 각 값에 `lib/artists.ts`의 `normalizeArtistKey()`와 **정확히 동일한 규칙**을 적용한다 — 괄호(반각`()`/
-  전각`（）`) 안 내용을 제거하고 trim: 예) `"에스파(aespa)"` → `"에스파"`, `"JAURIM（紫雨林）"` → `"JAURIM"`.
+- 각 값은 `lib/types.ts`의 `artistKeysOf(developer)`로 분리한다. 쉼표를 직접 자르거나 여러 팀을 하나의 키에 묶지 않는다. 감사 결과의 missing은 해당 언어의 소개 누락 키다.
 - 이미지는 `data/artist-images.json`의 `images` 키, 소개글은 `data/artist-bios.json`의 `bios.<locale>`
   키에 없는 것만 대상으로 삼는다. **이미지는 있는데 소개글만 없는 아티스트**도 놓치지 말 것(원래
   이미지만 먼저 채우던 시기가 있어서 이런 케이스가 실제로 있다).
@@ -88,6 +87,18 @@ git config user.name "Artist Profile Curator Claude"
 - **JA 특히 주의**: 한자 표기가 여러 개일 수 있는 아티스트는 `data/concerts.ja.json`의 실제 `developer`
   표기를 정규화한 값을 키로 써야 매칭된다 — 임의로 표기를 바꾸지 말 것.
 
+### 3-C. 공연·발매 기록을 비교한 해설 (선택)
+
+- Node 24에서 `node scripts/audit-artist-profiles.mjs` 실행. `locales[언어].activity.review`를 먼저 확인하고 `candidates` 중 비교할 소재가 뚜렷한 항목을 고른다. 에러가 없더라도 review는 별도로 확인한다. 후보 수를 채울 의무는 없다.
+- 같은 언어·같은 아티스트의 날짜가 확정된 서로 다른 시작일 2개 이상, 일정 총 2~4건을 고른다. 각 원본 source_url을 열어 확인한다. 동명이인, 취소, 추정일, 중복 등재, 게스트와 단독 공연 혼동을 거른다. 근거가 부족하면 건너뛴다.
+- 기존 프로필에만 선택 필드 `activity`를 넣는다. 아래는 구조 예시이며 id와 date에는 실제 id와 release_date를 복사한다. 기본 소개·카드·다른 언어는 그대로 보존한다.
+```json
+{"activity":{"text":"해당 언어로 작성한 짧은 비교 해설","events":[{"id":"일정1","date":"YYYY-MM-DD"},{"id":"일정2","date":"YYYY-MM-DD"}]}}
+```
+- 같은 공연명의 장소 변화, 음반과 무대의 연결, 공연 형식의 차이처럼 기록을 함께 읽어야 알 수 있는 내용을 1~3문장으로 쓴다. 날짜 차이는 계산으로 검산한다. 목록을 문장으로 반복하거나 인기도·흥행·인과관계를 추정하지 않는다. 일정 하나가 여러 회차를 담을 수 있으며 등록 자료는 전체 경력이 아니다. 예정은 완료로 표현하지 않는다.
+- 날짜가 바뀐 경우 문장까지 재검증한 후 해당 activity만 교정한다. 날짜만 자동 교체하지 않는다. 장소·설명만 바뀐 경우 자동 감지가 안 되므로 보고된 id를 따로 대조한다. 해결할 수 없으면 근거와 함께 보고한다.
+- 저장 후 다시 검사해 해당 키가 published에 있고 errors가 비었는지 확인한다. published는 화면 표시 요건을 뜻하며 배포 여부와 무관하다.
+
 ### 4. 데이터 파일 업데이트
 ```json
 // data/artist-images.json
@@ -97,7 +108,7 @@ git config user.name "Artist Profile Curator Claude"
 // data/artist-bios.json
 { "_comment": "...", "bios": { "ko": { "기존...": {...}, "새 아티스트명": { "text": "...", "agency": "...", "members": "...", "debut": "..." } }, "en": {...}, "ja": {...} } }
 ```
-- 기존 항목 삭제 금지, 새 항목만 추가(또는 비어있던 필드 보완).
+- 기존 항목 삭제 금지. 새 항목 추가·빈 필드 보완과 §3-C의 근거를 재검증한 activity 수정만 허용한다.
 
 **검색 별칭도 같이 챙긴다 — `data/artist-aliases.json`** (선택이지만 권장): 사이트 검색은
 아티스트의 영문/로마자 이름(예: "bigbang")으로도 한국어 아티스트("빅뱅")를 찾게 해준다.
@@ -156,7 +167,7 @@ git push
 5. 텍스트 박힌 포스터, 로고, 콜라주, 트랙리스트 이미지 금지
 6. 얼굴 작은 대규모 레드카펫 단체샷보다 스튜디오/콘셉트 포토 우선
 7. 소개글은 로케일별로 그 언어로 직접 작성(기계번역 금지) — 사실관계 불확실하면 그 필드는 null
-8. 키는 반드시 `normalizeArtistKey()`와 동일하게 정규화(괄호 제거) — 안 그러면 매칭 안 됨
+8. 키는 반드시 `artistKeysOf(developer)` 결과와 대조한다.
 9. 확신 없으면 null(플레이스홀더/카드 미노출) — 억지로 채우지 않는다
 10. push 전 fetch + rebase origin/main 필수, 충돌 시 abort 후 보류(강제 push 금지)
 11. 기존 항목 삭제 금지

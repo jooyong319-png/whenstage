@@ -7,6 +7,7 @@ import { EventList } from '@/components/EventList';
 import { ArtistAvatar } from '@/components/ArtistAvatar';
 import { SidebarSection } from '@/components/SidebarSection';
 import { RelatedArtistCard } from '@/components/RelatedArtistCard';
+import { resolveActivity } from '@/lib/artistActivity';
 import { UI, CAL, LOCALES, OG_LOCALE, DEFAULT_OG_IMAGE, type Locale } from '@/lib/i18nLabels';
 import { ReportForm } from '@/components/ReportForm';
 import { breadcrumbLd, jsonLd } from '@/lib/seo';
@@ -54,6 +55,9 @@ export default async function ArtistDetailPage(props: Props) {
   const t = CAL[lang];
   const artist = await getArtistBySlug(params.slug, lang);
   if (!artist) notFound();
+
+  const activity = resolveActivity(artist.bio?.activity, artist.events);
+  const activityTitle = { ko: 'WhenStage 활동 기록', en: 'From the WhenStage archive', ja: '公演・リリース記録から' }[lang];
 
   const others = (await getAllArtists(lang))
     .filter(a => a.slug !== artist.slug && a.upcomingCount > 0)
@@ -151,6 +155,22 @@ export default async function ArtistDetailPage(props: Props) {
                   </div>
                 )}
               </div>
+            )}
+            {activity && (
+              <section className={artistStyles.activity}>
+                <h2>{activityTitle}</h2>
+                <p>{activity.text}</p>
+                <ul>
+                  {activity.sources.map(event => (
+                    <li key={event.id}>
+                      <a href={`/${lang}/concert/${encodeURIComponent(event.id)}`}>
+                        <time dateTime={event.release_date}>{event.release_date.replaceAll('-', '.')}</time>
+                        <span>{event.name}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             )}
           </div>
         )}

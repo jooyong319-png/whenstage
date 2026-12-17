@@ -3,6 +3,7 @@ import path from 'path';
 import { promises as fs } from 'fs';
 import { getAllGames, type GameLocale } from './games';
 import type { Game } from './types';
+import type { ArtistActivity } from './artistActivity';
 import { normalizeArtistKey, splitArtists, artistKeysOf } from './types';
 
 // 아티스트 전용 큐레이션 이미지(공연/발매 리서치와 분리 관리) — data/artist-images.json.
@@ -38,6 +39,7 @@ export function getArtistAliases(): Promise<Record<string, string[]>> {
 }
 
 export interface ArtistBio {
+  activity?: ArtistActivity;
   text: string;
   agency: string | null;
   members: string | null;

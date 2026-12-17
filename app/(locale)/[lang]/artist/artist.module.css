@@ -52,6 +52,30 @@
   line-height: 1.75;
   font-size: var(--fs-base);
 }
+.activity {
+  flex: 1 0 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--text);
+}
+.activity h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.activity p { margin: 0; line-height: 1.75; }
+.activity ul { list-style: none; padding: 0; margin: 0.6rem 0 0; }
+.activity a {
+  display: flex;
+  gap: 0.85rem;
+  align-items: baseline;
+  min-height: 44px;
+  padding: 0.7rem 0;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+.activity time { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--text-faint); }
+.activity span { text-decoration: underline; text-underline-offset: 0.2em; }
+.activity li + li { border-top: 1px solid var(--border); }
+@media (max-width: 480px) {
+  .activity a { flex-direction: column; gap: 0.15rem; }
+}
 .factGrid {
   flex: 0 0 200px;
   display: grid;

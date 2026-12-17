@@ -6,13 +6,39 @@
         "text": "에스파는 카리나, 지젤, 윈터, 닝닝 4인조로 구성된 SM엔터테인먼트 소속 걸그룹이다. 현실 세계와 가상 세계를 넘나드는 독자적인 세계관을 앞세워 데뷔 초부터 화제를 모았으며, 강렬한 퍼포먼스 기반 타이틀곡으로 4세대 K-pop을 대표하는 그룹으로 자리매김했다.",
         "agency": "SM엔터테인먼트",
         "members": "4인조",
-        "debut": "2020.11.17"
+        "debut": "2020.11.17",
+        "activity": {
+          "text": "2026년 서울에서 에스파를 만날 수 있었던 두 무대는 성격이 달랐다. 8월 고척스카이돔은 월드투어의 출발점이었고, 11월 화정체육관은 데뷔 6주년을 기념해 팬덤 MY와 만나는 자리였다.",
+          "events": [
+            {
+              "id": "ko-aespa-synk-complaexity-seoul-20260807",
+              "date": "2026-08-07"
+            },
+            {
+              "id": "ko-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128",
+              "date": "2026-11-28"
+            }
+          ]
+        }
       },
       "레드벨벳": {
         "text": "레드벨벳은 아이린, 슬기, 웬디, 조이, 예리 5인조로 구성된 SM엔터테인먼트 소속 걸그룹이다. 청량한 '레드' 콘셉트와 몽환적인 '벨벳' 콘셉트를 오가는 이중적인 색깔로 데뷔 이후 꾸준한 사랑을 받아왔으며, 특히 여름마다 발매하는 시즌송으로 유명하다.",
         "agency": "SM엔터테인먼트",
         "members": "5인조",
-        "debut": "2014.08.01"
+        "debut": "2014.08.01",
+        "activity": {
+          "text": "레드벨벳은 2026년 7월 31일부터 8월 2일까지 서울 화정체육관에서 팬콘서트 ‘A Day in Red and Velvet’을 열었다. 마지막 공연 바로 다음 날인 8월 3일에는 미니앨범 ‘Velvet Summer’를 공개했다.",
+          "events": [
+            {
+              "id": "ko-redvelvet-a-day-in-red-and-velvet-20260731",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "ko-redvelvet-velvet-summer-20260803",
+              "date": "2026-08-03"
+            }
+          ]
+        }
       },
       "스트레이 키즈": {
         "text": "스트레이 키즈는 방찬, 리노, 창빈, 현진, 한, 필릭스, 승민, 아이엔 8인조로 구성된 JYP엔터테인먼트 소속 보이그룹이다. 그룹 내 프로듀싱팀 '3RACHA'가 앨범 대부분의 작사·작곡에 참여하는 자체 프로듀싱 역량으로 잘 알려져 있으며, 글로벌 투어를 활발히 이어가고 있다.",
@@ -27,22 +53,35 @@
         "debut": "2020.11.30"
       },
       "NCT 127": {
-        "text": "NCT 127은 SM엔터테인먼트의 다국적 프로젝트 그룹 NCT의 첫 번째 유닛이다. 활동하는 도시를 뜻하는 '서울의 위도 127'에서 이름을 따왔으며, 고정 멤버제가 아닌 유동적 구성이라는 NCT 특유의 정체성 속에서도 안정적인 라인업으로 다수의 히트곡을 남겼다.",
+        "text": "NCT 127은 서울을 기반으로 출발한 NCT의 유닛이다. 이름의 숫자 127은 서울의 경도인 동경 127도를 가리킨다. 2016년 첫 미니앨범에서 ‘소방차’를 선보였으며, 2026년 4월 마크가 팀을 떠난 뒤 쟈니·태용·유타·도영·재현·정우·해찬의 7인 체제로 바뀌었다.",
         "agency": "SM엔터테인먼트",
-        "members": "가변",
+        "members": "7인조",
         "debut": "2016.07.07"
       },
       "아르테미스": {
-        "text": "아르테미스(ARTMS)는 이달의 소녀 출신 멤버들이 결성한 모드하우스 소속 걸그룹이다. 하슬, 김립, 진솔, 최리, 희진 5인조로, 전작에서 이어지는 세계관과 실험적인 음악 색깔로 마니아층의 지지를 받고 있다.",
+        "text": "아르테미스(ARTMS)는 이달의 소녀 출신 희진·하슬·김립·진솔·최리로 구성된 모드하우스 소속 그룹이다. 2024년 5월 31일 첫 정규 앨범 〈Dall〉을 발표했다. ‘Birth’와 ‘Virtual Angel’이 이 앨범에 함께 실렸다.",
         "agency": "모드하우스",
         "members": "5인조",
-        "debut": "2023.09.25"
+        "debut": "2024.05.31 (정규 1집)"
       },
       "앤팀": {
-        "text": "앤팀(&TEAM)은 HYBE JAPAN과 하이브가 함께 만든 다국적 보이그룹으로, 일본 도쿄를 거점으로 활동한다. 오디션 프로그램을 통해 결성됐으며, 한국·일본 등 다양한 국적의 멤버로 구성돼 있다.",
-        "agency": "HYBE JAPAN",
+        "text": "앤팀(&TEAM)은 오디션 프로그램 ‘&AUDITION’을 통해 결성된 9인조 그룹이다. 일본을 기반으로 활동하며 2022년 12월 7일 데뷔 EP ‘First Howling : ME’를 발매했다.",
+        "agency": "YX LABELS",
         "members": "9인조",
-        "debut": "2024.02.28"
+        "debut": "2022.12.07 (일본 데뷔 EP)",
+        "activity": {
+          "text": "2026년 가을 앤팀의 한국 활동을 음반과 무대로 나눠 보면, 9월 8일 ‘Mark on Me’ 발매와 10월 3~4일 서울 앙코르 공연이 한 달 안에 들어온다. ‘BLAZE THE WAY’ 투어가 끝난 장소는 올림픽공원 KSPO DOME이었다.",
+          "events": [
+            {
+              "id": "ko-and-team-mark-on-me-20260908",
+              "date": "2026-09-08"
+            },
+            {
+              "id": "ko-andteam-blaze-the-way-encore-seoul-20261003",
+              "date": "2026-10-03"
+            }
+          ]
+        }
       },
       "라이즈": {
         "text": "라이즈(RIIZE)는 성찬, 은석, 소희, 원빈, 앤톤, 쇼타로 6인조로 구성된 SM엔터테인먼트 소속 보이그룹이다. 'Get A Guitar'로 데뷔해 밝고 청량한 이미지와 자연스러운 매력으로 데뷔 초부터 빠르게 팬덤을 확장했다.",
@@ -57,10 +96,10 @@
         "debut": "2023.07.05"
       },
       "키키": {
-        "text": "키키(KiiiKiii)는 스타쉽엔터테인먼트 소속 5인조 걸그룹이다. Mnet 서바이벌 프로그램 '걸스플래닛999'의 후속 프로젝트로 결성됐으며, Y2K 감성과 하이틴 무드를 살린 콘셉트로 데뷔와 동시에 화제를 모았다.",
+        "text": "키키(KiiiKiii)는 스타쉽엔터테인먼트 소속 5인조 걸그룹이다. 2025년 2월 디지털 싱글 ‘I DO ME’를 먼저 공개하고, 3월 24일 첫 EP ‘UNCUT GEM’을 발매했다. 이후 싱글 ‘DANCING ALONE’과 두 번째 EP ‘Delulu Pack’을 선보였다.",
         "agency": "스타쉽엔터테인먼트",
         "members": "5인조",
-        "debut": "2025.05.20"
+        "debut": "2025.03.24 (첫 EP)"
       },
       "티파니 영": {
         "text": "티파니 영은 소녀시대 출신으로, 소녀시대와 유닛 소녀시대-태티서로도 활동한 싱어송라이터다. 미국 샌프란시스코 출신으로 한국·미국을 오가며 솔로 활동을 이어왔으며, 2026년 배우로도 영역을 넓히는 한편 첫 정규앨범을 준비하고 있다.",
@@ -84,10 +123,27 @@
         "text": "빅뱅(BIGBANG)은 G-DRAGON, 태양, 대성 3인조로 활동 중인 YG엔터테인먼트 소속 그룹이다. 2006년 데뷔 이후 K-pop 4세대 이전 세대를 대표하는 그룹으로 자리매김했으며, 데뷔 20주년을 맞아 월드투어를 진행하고 있다.",
         "agency": "YG엔터테인먼트",
         "members": "3인조",
-        "debut": "2006.08.19"
+        "debut": "2006.08.19",
+        "activity": {
+          "text": "2026년 8월 19일에는 오후 6시 싱글 ‘BiiiG’ 발매에 맞춰 두 시간 뒤 여의도 한강공원에서 리스닝 파티가 열렸다. 이틀 뒤에는 고양종합운동장에서 사흘간의 월드투어 개막 공연이 시작됐다.",
+          "events": [
+            {
+              "id": "ko-bigbang-biiig-20260819",
+              "date": "2026-08-19"
+            },
+            {
+              "id": "ko-bigbang-20th-hangang-20260819",
+              "date": "2026-08-19"
+            },
+            {
+              "id": "ko-bigbang-worldtour-goyang-20260821",
+              "date": "2026-08-21"
+            }
+          ]
+        }
       },
       "에이엔": {
-        "text": "에이엔(AEN)은 스타쉽엔터테인먼트와 일본 아뮤즈가 협업해 선보인 한일 합작 보이그룹으로, 한국인 멤버 4명과 일본인 멤버 3명 등 총 7인조로 구성됐다. 지난해 진행된 글로벌 프로젝트 '데뷔스 플랜'을 통해 얼굴을 알린 멤버들과 새롭게 합류한 일본인 멤버가 함께하며, 그룹명은 '지금 이 순간을 새롭게 정의한다'는 뜻의 'A New Era of Now'와 일본어로 '영원'을 뜻하는 발음을 동시에 담았다. 2026년 8월 데뷔 EP 'A NEW ERA OF NOW'로 정식 데뷔했다.",
+        "text": "에이엔(AEN)은 스타쉽엔터테인먼트와 일본 아뮤즈가 협업해 선보인 한일 합작 보이그룹으로, 한국인 멤버 4명과 일본인 멤버 3명 등 총 7인조로 구성됐다. 글로벌 프로젝트 '데뷔스 플랜'을 통해 얼굴을 알린 멤버들과 새롭게 합류한 일본인 멤버가 함께하며, 그룹명은 '지금 이 순간을 새롭게 정의한다'는 뜻의 'A New Era of Now'와 일본어로 '영원'을 뜻하는 발음을 동시에 담았다. 2026년 8월 데뷔 EP 'A NEW ERA OF NOW'로 정식 데뷔했다.",
         "agency": "스타쉽엔터테인먼트",
         "members": "7인조(한국인 4인+일본인 3인)",
         "debut": "2026.08.05"
@@ -120,7 +176,24 @@
         "text": "임영웅은 대한민국의 트로트 가수로, 2016년에 데뷔했다. 2020년 TV조선 '내일은 미스터트롯'에서 압도적인 득표로 최종 1위(진)를 차지하며 전국적인 인기를 얻었다. 2022년 첫 정규앨범 'IM HERO'가 발매 첫 주 100만 장을 넘기는 등 솔로 가수로서 굵직한 기록을 세웠다.",
         "agency": "물고기뮤직",
         "members": "솔로",
-        "debut": "2016년"
+        "debut": "2016년",
+        "activity": {
+          "text": "2026년 ‘IM HERO’는 공연과 음반 양쪽에서 만날 수 있는 이름이다. 1월 고척스카이돔에 이어 9월 고양종합운동장에서는 ‘THE STADIUM 2’라는 부제가 붙었고, 같은 달 8일에는 디지털 앨범 ‘IM HERO 10’이 공개됐다.",
+          "events": [
+            {
+              "id": "ko-limyoungwoong-imhero-seoul-20260116",
+              "date": "2026-01-16"
+            },
+            {
+              "id": "ko-limyoungwoong-imhero-stadium2-20260904",
+              "date": "2026-09-04"
+            },
+            {
+              "id": "ko-limyoungwoong-imhero10-20260908",
+              "date": "2026-09-08"
+            }
+          ]
+        }
       },
       "전유진": {
         "text": "전유진은 2006년 경상북도 포항에서 태어난 대한민국의 트로트 가수다. 어린 시절 지역 가요제에서 두각을 나타낸 뒤 2020년 디지털 싱글로 정식 데뷔했으며, 여러 트로트 경연 프로그램을 통해 폭넓은 팬층을 확보했다. 안정적인 가창력과 폭넓은 음역대로 트로트뿐 아니라 다양한 장르를 소화한다.",
@@ -135,10 +208,10 @@
         "debut": "2011.04.06"
       },
       "이승철": {
-        "text": "이승철은 1985년 록 밴드 부활의 보컬로 데뷔해 이름을 알린 뒤 1988년 솔로로 독립한 대한민국의 가수다. '안녕이라고 말하지 마', '그런 사람 또 없습니다' 등 여러 세대에 사랑받은 발라드 히트곡으로 '가왕'이라 불리며 오랜 기간 정상급 보컬리스트로 활동해 왔다.",
+        "text": "이승철은 1986년 록 밴드 부활의 보컬로 데뷔해 ‘희야’와 ‘비와 당신의 이야기’를 불렀다. 1989년부터 솔로 가수로 활동하며 ‘안녕이라고 말하지 마’, ‘말리꽃’, ‘인연’ 등을 발표했다.",
         "agency": null,
         "members": "솔로",
-        "debut": "1985"
+        "debut": "1986 (부활)"
       },
       "포스트 말론": {
         "text": "포스트 말론은 힙합, 팝, 록, 컨트리를 넘나드는 장르 융합으로 2010년대 후반 미국 대중음악을 대표하게 된 싱어송라이터다. 2015년 'White Iverson'으로 주목받은 뒤 'Rockstar', 'Sunflower' 등 연이은 히트로 세계적인 스타로 자리매김했다.",
@@ -146,11 +219,11 @@
         "members": "솔로",
         "debut": "2015"
       },
-      "CNBLUE": {
-        "text": "CNBLUE는 FNC엔터테인먼트 소속의 밴드로, 정용화, 이정신, 강민혁으로 구성되어 있다. 2010년 '외톨이야'로 국내 데뷔해 밴드 사운드와 아이돌 팬덤을 아우르는 대중성으로 인기를 얻었으며, 멤버들이 직접 작사·작곡에 참여하는 자작곡 활동으로도 알려져 있다.",
+      "씨엔블루": {
+        "text": "씨엔블루(CNBLUE)는 정용화가 보컬과 기타, 강민혁이 드럼, 이정신이 베이스를 맡는 FNC엔터테인먼트 소속 밴드다. 2010년 1월 14일 첫 국내 미니앨범 ‘Bluetory’를 발표하고 ‘외톨이야’로 활동을 시작했다.",
         "agency": "FNC엔터테인먼트",
         "members": "3인조",
-        "debut": "2010.01.14"
+        "debut": "2010.01.14 (국내)"
       },
       "N.Flying": {
         "text": "N.Flying은 FNC엔터테인먼트 소속의 5인조 밴드다. 랩을 접목한 밴드 사운드가 특징이며, '옥탑방', '고민중독' 등의 곡으로 폭넓은 사랑을 받았다.",
@@ -216,7 +289,20 @@
         "text": "정은지는 걸그룹 에이핑크의 메인보컬로, 2016년 솔로 앨범 'Dream'으로 솔로 활동을 시작했다. 청량하면서도 짙은 감성의 보컬로 다수의 OST와 솔로곡을 히트시켰다.",
         "agency": null,
         "members": "솔로",
-        "debut": "2016"
+        "debut": "2016",
+        "activity": {
+          "text": "2026년 ‘Summer, I’는 음반에서 공연으로 이어졌다. 8월 11일 공개한 미니 5집과 같은 제목으로 9월 12일과 13일 서울에서 솔로 콘서트를 열고 수록곡을 무대에 올렸다.",
+          "events": [
+            {
+              "id": "ko-jeongeunji-summer-i-20260811",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "ko-jeongeunji-summer-i-concert-20260912",
+              "date": "2026-09-12"
+            }
+          ]
+        }
       },
       "박은빈": {
         "text": "박은빈은 1996년 아역으로 데뷔해 30년 가까이 활동해 온 배우다. 드라마와 영화를 오가며 폭넓은 배역을 소화해 왔고, 어린 시절부터 쌓아 온 필모그래피를 바탕으로 안정적인 연기력을 인정받고 있다. 최근에는 데뷔 30주년을 기념한 첫 단독 팬 콘서트로 팬들과 직접 만나는 자리를 마련했다.",
@@ -240,7 +326,7 @@
         "text": "위켄드(The Weeknd)는 캐나다 토론토 출신의 싱어송라이터 에이벌 테스파예의 활동명이다. 2011년 익명으로 공개한 믹스테이프 'House of Balloons'로 주목받았고, 어두운 분위기의 알앤비에 신스팝을 결합한 사운드로 독자적인 영역을 구축했다. 'Blinding Lights' 등 다수의 세계적 히트곡을 남겼다.",
         "agency": "XO / 리퍼블릭 레코드",
         "members": "솔로",
-        "debut": "2011"
+        "debut": "2011 (첫 믹스테이프)"
       },
       "찰리 푸스": {
         "text": "찰리 푸스(Charlie Puth)는 미국의 싱어송라이터이자 프로듀서다. 유튜브에 올린 커버 영상으로 알려진 뒤 2015년 'See You Again'이 세계적으로 크게 히트하며 이름을 알렸다. 직접 작곡·편곡·프로듀싱을 도맡는 것으로 유명하며, 완성도 높은 팝 멜로디와 화성 감각으로 평가받는다.",
@@ -252,7 +338,7 @@
         "text": "파이브 세컨즈 오브 서머(5 Seconds of Summer)는 2011년 호주 시드니에서 결성된 4인조 밴드다. 유튜브 커버 영상으로 팬층을 모은 뒤 2014년 첫 정규 앨범으로 세계 무대에 진출했다. 팝 펑크에서 출발해 신스팝과 얼터너티브 록을 오가며 사운드를 넓혀 왔다.",
         "agency": null,
         "members": "4인조",
-        "debut": "2014"
+        "debut": "2014 (첫 정규 앨범)"
       },
       "프로미스나인": {
         "text": "프로미스나인은 2018년 1월 24일 데뷔한 걸그룹이다. 2024년 말 기존 소속사와의 전속계약이 끝난 뒤 2025년 송하영·박지원·이나경·이채영·백지헌 5인 체제로 재편해 팀명을 그대로 유지한 채 활동을 이어가고 있다. 밝고 청량한 콘셉트의 곡들로 꾸준한 팬덤을 확보했다.",
@@ -279,8 +365,8 @@
         "debut": null
       },
       "인피니트": {
-        "text": "인피니트는 울림엔터테인먼트 소속 보이그룹으로 2010년 6월 데뷔했다. 한 치의 오차도 없는 이른바 '칼군무'로 대표되는 강한 퍼포먼스와 '내꺼하자', '추격자', 'Back' 등 서정적인 멜로디의 타이틀곡으로 2세대 K-pop을 대표하는 그룹이 됐다. 멤버 각자의 개별 활동을 이어가면서도 완전체 무대와 팬미팅을 꾸준히 열고 있다.",
-        "agency": "울림엔터테인먼트",
+        "text": "인피니트는 2010년 6월 데뷔한 6인조 보이그룹이다. ‘내꺼하자’, ‘추격자’, ‘Back’ 등에서 멤버들의 동작을 정교하게 맞춘 군무로 이름을 알렸다. 2023년에는 리더 김성규를 중심으로 인피니트 컴퍼니를 세우고 미니앨범 ‘13egin’을 발표했다.",
+        "agency": "인피니트 컴퍼니",
         "members": "6인조",
         "debut": "2010.06.09"
       },
@@ -335,8 +421,8 @@
       "원리퍼블릭": {
         "text": "원리퍼블릭(OneRepublic)은 2002년 미국 콜로라도에서 라이언 테더와 잭 필킨스를 중심으로 결성된 팝록 밴드다. 2007년 데뷔 앨범 'Dreaming Out Loud'와 수록곡 'Apologize'로 세계적인 주목을 받았고, 이후 'Counting Stars', 'I Ain't Worried' 등으로 히트를 이어갔다. 리더 라이언 테더는 다른 아티스트의 곡을 다수 만든 프로듀서 겸 작곡가로도 잘 알려져 있다.",
         "agency": "인터스코프 레코드",
-        "members": "5인조",
-        "debut": "2007"
+        "members": "6인조",
+        "debut": "2007 (첫 정규 앨범)"
       },
       "웨이션브이": {
         "text": "웨이션브이(WayV)는 SM엔터테인먼트의 중국 현지 레이블 레이블 브이(LABEL V)를 통해 2019년 1월 데뷔한 그룹으로, NCT의 중화권 유닛에서 출발했다. 중국어 곡을 중심으로 활동하며 강렬한 퍼포먼스와 멤버들의 프로듀싱 참여로 색깔을 다져왔다. 미니 8집 '비전 윙스' 발매와 함께 세 번째 콘서트 투어 [BORN THIS Way]에 나선다.",
@@ -372,7 +458,20 @@
         "text": "데이식스(DAY6)는 성진, 영케이, 원필, 도운으로 구성된 JYP엔터테인먼트 소속 밴드다. 멤버들이 직접 연주와 작사·작곡에 참여하는 밴드 정체성을 유지해 왔으며, 〈예뻤어〉·〈한 페이지가 될 수 있게〉처럼 발매 후 시간이 지나 역주행한 곡들로 폭넓은 청중을 얻었다.",
         "agency": "JYP엔터테인먼트",
         "members": "4인조",
-        "debut": "2015.09.07"
+        "debut": "2015.09.07",
+        "activity": {
+          "text": "2026년 여름과 가을, 데이식스는 서로 다른 형식으로 팬들과 사흘씩 만났다. 7월 서울 KSPO DOME에서는 10주년 투어의 막을 내렸고, 10월 인천 인스파이어 아레나에서는 다섯 번째 공식 팬미팅을 열었다.",
+          "events": [
+            {
+              "id": "ko-day6-the-decade-finale-seoul-20260703",
+              "date": "2026-07-03"
+            },
+            {
+              "id": "ko-day6-5th-fanmeeting-incheon-20261023",
+              "date": "2026-10-23"
+            }
+          ]
+        }
       },
       "마마무": {
         "text": "마마무는 솔라, 문별, 휘인, 화사로 구성된 4인조 걸그룹으로 2014년 6월 데뷔했다. 데뷔 초부터 재즈·R&B를 끌어들인 편곡과 네 멤버 모두가 메인 보컬급인 가창력으로 실력파 그룹이라는 평가를 받아 왔다. 이후 멤버들이 각자 다른 소속사로 옮긴 뒤에도 완전체 활동을 이어가고 있다.",
@@ -390,7 +489,24 @@
         "text": "원어스(ONEUS)는 서호, 이도, 건희, 환웅, 시온으로 구성된 5인조 보이그룹이다. 2019년 미니 1집 《LIGHT US》와 타이틀곡 〈발키리〉로 데뷔했으며, 국악·전통 요소를 현대적인 퍼포먼스와 결합한 무대로 자기 색을 만들어 왔다. 데뷔 당시 소속사였던 RBW를 떠나 현재는 B.WAVE 엔터테인먼트에서 활동한다.",
         "agency": "B.WAVE 엔터테인먼트",
         "members": "5인조",
-        "debut": "2019.01.09"
+        "debut": "2019.01.09",
+        "activity": {
+          "text": "2026년 서울 무대의 성격은 봄과 가을에 달랐다. 3월 광운대에서는 팬콘 ‘US’s ISLAND’로 팬들을 만났고, 9월 미니앨범 ‘FIRST LIGHT : 井’ 발매 한 달 뒤에는 세종대에서 월드투어 ‘FULL MOON’을 시작했다.",
+          "events": [
+            {
+              "id": "ko-oneus-us-island-fancon-seoul-20260321",
+              "date": "2026-03-21"
+            },
+            {
+              "id": "ko-oneus-first-light-20260923",
+              "date": "2026-09-23"
+            },
+            {
+              "id": "ko-oneus-full-moon-seoul-20261024",
+              "date": "2026-10-24"
+            }
+          ]
+        }
       },
       "트레저": {
         "text": "트레저(TREASURE)는 YG엔터테인먼트의 오디션 프로그램 'YG보석함'을 통해 결성돼 2020년 데뷔한 보이그룹이다. 데뷔 당시 12인조였으나 두 멤버가 팀을 떠나 현재는 10인조로 활동한다. 한국과 일본 출신 멤버가 함께 있어 일본에서도 두터운 팬층을 갖고 있으며, 멤버들이 곡 작업에 직접 참여하는 비중이 높은 편이다.",
@@ -408,7 +524,20 @@
         "text": "김재중은 2003년 동방신기 멤버로 데뷔한 가수 겸 배우다. 이후 JYJ로 활동했으며 현재는 직접 설립에 참여한 iNKODE 소속으로 솔로 활동을 이어가고 있다. 국내뿐 아니라 일본에서도 오랜 기간 음반과 콘서트를 병행해 왔고, 연기와 방송 활동도 함께하고 있다.",
         "agency": "iNKODE",
         "members": "솔로",
-        "debut": "2003 (동방신기)"
+        "debut": "2003 (동방신기)",
+        "activity": {
+          "text": "2026년 8월 김재중의 일정표에는 ‘더 웨이브’가 두 번 등장한다. 20일에는 싱글 앨범의 제목으로, 29일과 30일에는 서울 KBS아레나에서 열린 단독 콘서트의 이름으로 쓰였다.",
+          "events": [
+            {
+              "id": "ko-kimjaejoong-the-wave-single-20260820",
+              "date": "2026-08-20"
+            },
+            {
+              "id": "ko-kimjaejoong-the-wave-seoul-20260829",
+              "date": "2026-08-29"
+            }
+          ]
+        }
       },
       "세쿠": {
         "text": "세쿠(Sekou)는 영국 레스터 출신의 싱어송라이터로, 소울과 가스펠에 뿌리를 둔 창법과 폭발적인 성량으로 주목받았다. 10대 시절 노래하는 영상이 온라인에서 화제가 되며 유니버설 산하 아일랜드 레코드와 계약했고, 2023년 첫 EP 'Out of Mind'를 발표했다. 2024년 브릿 어워드 라이징 스타 부문 후보에 오르며 영국에서 가장 주목받는 신인 중 하나로 꼽혔다.",
@@ -423,16 +552,33 @@
         "debut": "2012.06.11"
       },
       "스티브 레이시": {
-        "text": "스티브 레이시는 밴드 디 인터넷(The Internet)의 기타리스트로 출발해 솔로 아티스트로 자리를 굳힌 미국의 싱어송라이터 겸 프로듀서다. 인디 록과 얼터너티브 R&B에 펑크·재즈·사이키델리아를 뒤섞은 사운드가 특징이다. 2022년 두 번째 정규 앨범 'Gemini Rights'와 수록곡 'Bad Habit'으로 빌보드 핫 100 정상에 올랐다.",
+        "text": "스티브 레이시는 밴드 디 인터넷(The Internet)의 기타리스트로 활동한 미국의 싱어송라이터이자 프로듀서다. 2017년 솔로 EP ‘Steve Lacy’s Demo’를 발표했다. 2022년에는 ‘Bad Habit’을 수록한 정규 앨범 ‘Gemini Rights’를 발매했다.",
         "agency": "RCA 레코드",
         "members": "솔로",
-        "debut": "2017"
+        "debut": "2017 (솔로 EP)"
       },
       "엔플라잉": {
         "text": "엔플라잉은 FNC엔터테인먼트 소속 5인조 밴드로, 이승협·차훈·김재현·유회승·서동성으로 구성돼 있다. 록에 힙합과 랩을 결합한 '하이브리드 밴드'를 표방하며 2015년 싱글 '기가 막혀'로 국내 데뷔했다. 2019년 '옥탑방'이 발매 이후 음원 차트를 역주행하면서 폭넓은 대중적 인지도를 얻었다.",
         "agency": "FNC엔터테인먼트",
         "members": "5인조",
-        "debut": "2015.05.20"
+        "debut": "2015.05.20",
+        "activity": {
+          "text": "2026년 8월 ‘into REM’의 대구·부산·광주 공연은 세 주말 연속으로 이어졌다. 세 도시 모두 토요일에 첫 무대를 열고 일요일에 한 번 더 관객을 만났다.",
+          "events": [
+            {
+              "id": "ko-nflying-into-rem-daegu-20260808",
+              "date": "2026-08-08"
+            },
+            {
+              "id": "ko-nflying-into-rem-busan-20260815",
+              "date": "2026-08-15"
+            },
+            {
+              "id": "ko-nflying-into-rem-gwangju-20260822",
+              "date": "2026-08-22"
+            }
+          ]
+        }
       },
       "원위": {
         "text": "원위(ONEWE)는 RBW 소속 5인조 밴드로 용훈·강현·하린·동명·기욱으로 구성돼 있다. 2015년 mas0094라는 이름으로 먼저 활동을 시작해 2019년 싱글 '1/4'로 지금의 이름을 걸고 다시 데뷔했다. 멤버들이 직접 작사·작곡과 연주에 참여하는 자작곡 중심의 밴드 사운드를 선보인다.",
@@ -486,7 +632,20 @@
         "text": "영탁은 TV조선 '미스터트롯' 출연을 계기로 폭넓은 대중적 인지도를 얻은 트로트 가수다. 현재 어비스컴퍼니 소속으로, '니가 왜 거기서 나와' 등의 히트곡과 브랜드 콘서트 'TAK SHOW' 시리즈로 알려져 있다. 정규 앨범 작업과 전국 투어를 병행하며 활동한다.",
         "agency": "어비스컴퍼니",
         "members": "솔로",
-        "debut": null
+        "debut": null,
+        "activity": {
+          "text": "영탁의 2026년 가을 일정은 정규 3집 ‘GOGO’와 ‘TAK SHOW5’로 이어진다. 9월 14일 앨범 발매일에서 19일 뒤인 10월 3일, 서울 화정체육관에서 사흘 연속 오후 3시 공연이 시작됐다.",
+          "events": [
+            {
+              "id": "ko-youngtak-gogo-20260914",
+              "date": "2026-09-14"
+            },
+            {
+              "id": "ko-youngtak-tak-show5-seoul-20261003",
+              "date": "2026-10-03"
+            }
+          ]
+        }
       },
       "박서진": {
         "text": "박서진은 경남 사천 출신의 트로트 가수로, 장구 연주를 곁들인 무대 덕에 '장구의 신'이라는 별명을 얻었다. 2013년 데뷔한 뒤 오랜 무명 시기를 거쳐 방송 출연을 계기로 인지도를 넓혔고, 이후 전국투어 콘서트를 이어가고 있다.",
@@ -618,7 +777,20 @@
         "text": "다이나믹 듀오는 개코와 최자로 이루어진 힙합 듀오다. 힙합 그룹 CB MASS 해체 이후 2004년 1집 'Taxi Driver'로 다시 출발했고, 2006년에는 직접 레이블 아메바컬쳐를 세워 소속 아티스트이자 경영자로 활동해 왔다. 20년 넘게 앨범과 전국 투어를 이어오며 한국 힙합의 대표 듀오로 자리 잡았다.",
         "agency": "아메바컬쳐",
         "members": "2인조",
-        "debut": "2004.05.17"
+        "debut": "2004.05.17",
+        "activity": {
+          "text": "2026년 서울에서 ‘가끔씩 오래 보자’는 두 공연장을 거쳤다. 1월 장충체육관과 11월 올림픽홀 모두 금요일부터 일요일까지 사흘씩 일정이 잡혔다.",
+          "events": [
+            {
+              "id": "ko-dynamicduo-once-in-a-while-seoul-20260123",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "ko-dynamicduo-once-in-a-while-seoul-20261127",
+              "date": "2026-11-27"
+            }
+          ]
+        }
       },
       "루시": {
         "text": "루시는 신예찬·최상엽·조원상·신광일 4인으로 구성된 밴드다. 2019년 JTBC '슈퍼밴드'에서 결성돼 준우승을 차지했고, 2020년 5월 데뷔 앨범 'DEAR.'를 발표했다. 바이올린을 전면에 내세운 편성과 밝고 서정적인 멜로디가 팀의 특징이다.",
@@ -660,7 +832,28 @@
         "text": "최유리는 따뜻한 음색과 우리말 중심의 가사로 알려진 싱어송라이터다. 2018년 제29회 유재하 음악경연대회에서 자작곡 '푸념'으로 대상을 받았고, 2020년 첫 미니앨범 '동그라미'로 정식 데뷔했다. 2022년 발표한 '숲'이 다른 아티스트들의 커버를 타고 뒤늦게 차트에 오르며 널리 알려졌다.",
         "agency": "네이브",
         "members": "솔로",
-        "debut": "2020.02.24"
+        "debut": "2020.02.24",
+        "activity": {
+          "text": "같은 제목의 ‘머무름’도 해마다 무대가 달랐다. 서울 공연장은 2025년 경희대 평화의전당에서 2026년 장충체육관으로 바뀌었고, 그해 11월에는 부산과 대구에서 한 주 간격으로 공연이 이어졌다.",
+          "events": [
+            {
+              "id": "ko-choiyuree-stay-seoul-20251101",
+              "date": "2025-11-01"
+            },
+            {
+              "id": "ko-choiyuree-stay-seoul-20261003",
+              "date": "2026-10-03"
+            },
+            {
+              "id": "ko-choiyuree-stay-busan-20261107",
+              "date": "2026-11-07"
+            },
+            {
+              "id": "ko-choiyuree-stay-daegu-20261114",
+              "date": "2026-11-14"
+            }
+          ]
+        }
       },
       "클로즈 유어 아이즈": {
         "text": "클로즈 유어 아이즈는 JTBC 서바이벌 '프로젝트 7'을 통해 결성된 7인조 보이그룹이다. 2025년 4월 미니앨범 'Eternalt'로 데뷔했으며 전민욱·마징시앙·장여준·김성민·송승호·켄신·서경배로 구성됐다. 눈을 감아도 설득력 있는 음악을 들려주겠다는 뜻을 팀명에 담았다.",
@@ -681,10 +874,10 @@
         "debut": null
       },
       "기무라 타쿠야": {
-        "text": "기무라 타쿠야는 일본을 대표하는 배우이자 아티스트로, 국민적 인기를 누린 그룹 SMAP의 멤버로 활동했다. 그룹 해체 이후에는 배우 활동과 음악 활동을 병행하며 솔로 아티스트로서의 무대도 이어가고 있다.",
+        "text": "기무라 타쿠야는 그룹 SMAP의 멤버로 활동한 일본 배우이자 가수다. 2020년 1월 8일 솔로 앨범 ‘Go with the Flow’를 발표했다.",
         "agency": "C&C STAGE",
         "members": "솔로",
-        "debut": "1987"
+        "debut": "2020.01.08 (솔로 앨범)"
       },
       "도미 앤 제이디 벡": {
         "text": "도미 앤 제이디 벡(DOMi & JD BECK)은 프랑스 출신 건반 주자 도미니크 르네와 미국 출신 드러머 JD 벡으로 이뤄진 재즈 듀오다. 재즈와 힙합, 퓨전을 오가는 밀도 높은 연주로 주목받았으며, 2022년 발표한 데뷔 앨범 'NOT TiGHT'로 국제적인 호평을 얻었다.",
@@ -918,7 +1111,20 @@
         "text": "플레이브는 블래스트가 제작한 버추얼 보이그룹으로, 2023년 3월 첫 싱글 'Asterum'으로 데뷔했다. 멤버들이 직접 작사·작곡과 안무 제작에 참여하며, 실시간 모션 캡처를 활용한 라이브 방송과 공연으로 독자적인 팬덤을 쌓았다.",
         "agency": "블래스트",
         "members": "5인조",
-        "debut": "2023.03.12"
+        "debut": "2023.03.12",
+        "activity": {
+          "text": "2026년 9월 일정에는 협업곡과 월드투어가 나란히 놓여 있다. 미레이(milet)가 참여한 싱글 ‘플레임’의 발매일에서 인천문학경기장 ‘KEEP IT MANIC’ 첫날까지는 9일 차이다.",
+          "events": [
+            {
+              "id": "ko-plave-flame-milet-20260903",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "ko-plave-keep-it-manic-incheon-20260912",
+              "date": "2026-09-12"
+            }
+          ]
+        }
       },
       "허각": {
         "text": "허각은 2010년 오디션 프로그램 '슈퍼스타K 2'에서 우승하며 데뷔한 가수다. 폭발적인 성량과 안정적인 가창력을 앞세운 발라드로 'hello', '1440' 등을 히트시켰고 다수의 드라마 OST에도 참여했다.",
@@ -933,10 +1139,10 @@
         "debut": "2017 (더보이즈)"
       },
       "황민현": {
-        "text": "황민현은 그룹 뉴이스트와 프로젝트 그룹 워너원을 거친 가수다. 2012년 뉴이스트로 데뷔했고, 팀 활동 종료 후 2022년 첫 솔로 미니앨범을 발표하며 솔로 아티스트로 활동 반경을 넓혔다.",
+        "text": "황민현은 2012년 뉴이스트로 데뷔한 뒤 프로젝트 그룹 워너원에서도 활동한 가수다. 2023년 2월 27일 첫 솔로 미니앨범 ‘Truth or Lie’를 발표했다.",
         "agency": null,
         "members": "솔로",
-        "debut": "2012 (뉴이스트)"
+        "debut": "2023.02.27 (첫 솔로 미니앨범)"
       },
       "김지원": {
         "text": "김지원은 2010년 광고로 데뷔한 뒤 드라마 '상속자들', '태양의 후예', '사랑의 불시착', '눈물의 여왕' 등에 출연하며 폭넓은 연기 스펙트럼을 보여 온 배우다. 담백한 감정 연기로 멜로부터 코미디까지 소화해 왔으며, 국내외 팬미팅으로 팬들과 직접 만나는 자리도 이어오고 있다.",
@@ -984,7 +1190,20 @@
         "text": "아일릿은 윤아, 민주, 모카, 원희, 이로하 다섯 명으로 구성된 빌리프랩 소속 걸그룹이다. 서바이벌 '알 유 넥스트?(R U Next?)'를 거쳐 2024년 데뷔했으며, 데뷔곡 '마그네틱(Magnetic)'이 발매 직후 국내외 차트에서 좋은 성적을 내며 빠르게 이름을 알렸다. 이후 한국과 일본을 오가며 활동 범위를 넓히고 있다.",
         "agency": "빌리프랩",
         "members": "5인조",
-        "debut": "2024.03.25"
+        "debut": "2024.03.25",
+        "activity": {
+          "text": "2026년 8월 17일과 10월 26일, 정확히 열 주 간격으로 두 발매일이 잡혔다. 먼저 일본 싱글 타이틀곡 ‘I Got Your Back’을 한국어로 선보였고, 이어 미니 5집 ‘BREAK EVEN’을 내놓았다.",
+          "events": [
+            {
+              "id": "ko-illit-i-got-your-back-kr-20260817",
+              "date": "2026-08-17"
+            },
+            {
+              "id": "ko-illit-break-even-20261026",
+              "date": "2026-10-26"
+            }
+          ]
+        }
       },
       "킥": {
         "text": "킥(KIK)은 펜타곤의 우석이 보컬을, 정민혁이 기타를, 오명석이 드럼을 맡아 2025년 결성한 3인조 밴드다. 청량하면서도 역동적인 밴드 사운드를 중심에 두고 있으며, 해외 아티스트와의 협업 싱글을 내놓는 등 활동 폭을 넓히고 있다.",
@@ -1053,9 +1272,9 @@
         "debut": "1968(조용필)"
       },
       "넬": {
-        "text": "넬은 김종완, 이재경, 정재원, 이정훈 네 명으로 구성된 밴드로 2001년 첫 앨범을 내며 활동을 시작했다. 서늘하고 사색적인 가사와 서정적인 모던록 사운드로 두터운 팬층을 쌓아 왔으며, 매년 연말에 여는 'Christmas in Nell's Room'은 20년 넘게 이어온 대표 브랜드 공연이다.",
+        "text": "넬(NELL)은 김종완·이재경·이정훈으로 구성된 모던 록 밴드다. 1999년에 결성돼 2001년 ‘Reflection of’와 ‘Speechless’를 발표했다. ‘기억을 걷는 시간’과 ‘모래시계’ 등에서 서정적인 멜로디와 공간감 있는 기타 사운드를 들을 수 있다.",
         "agency": "스페이스보헤미안",
-        "members": "4인조",
+        "members": "3인조",
         "debut": "2001"
       },
       "노벨브라이트": {
@@ -1131,10 +1350,10 @@
         "debut": "2002년"
       },
       "엔시티 위시": {
-        "text": "SM엔터테인먼트 소속의 6인조 보이그룹으로 NCT의 여섯 번째이자 마지막 유닛이다. 오디션 프로그램 'NCT Universe: LASTART'를 통해 시온, 리쿠, 유우시, 재희, 료, 사쿠야가 최종 멤버로 확정됐다. 2024년 2월 21일 일본에서 싱글 'WISH'를 내며 데뷔했고, 한국과 일본을 함께 겨냥한 활동을 이어가고 있다.",
+        "text": "엔시티 위시(NCT WISH)는 ‘NCT Universe : LASTART’를 통해 결성된 NCT의 마지막 유닛이다. 시온·리쿠·유우시·재희·료·사쿠야 여섯 멤버가 2024년 2월 21일 ‘WISH’로 한국과 일본에서 동시에 데뷔했다.",
         "agency": "SM엔터테인먼트",
         "members": "6인조",
-        "debut": "2024년 2월 21일"
+        "debut": "2024.02.21"
       },
       "유채훈": {
         "text": "JTBC '팬텀싱어 3'에서 우승한 크로스오버 4중창 라포엠의 테너이자 리더다. 한양대학교 성악과를 졸업한 성악가로, 팀 활동과 병행해 'Podium', 'Impasto', 'Sfumato' 등 솔로 EP를 발표해 왔다. 클래식 발성을 바탕으로 가곡과 대중가요를 넘나드는 레퍼토리를 소화한다.",
@@ -1162,21 +1381,21 @@
       },
       "노브레인": {
         "text": "노브레인은 1996년 서울 홍대 클럽 '드럭'을 기반으로 결성된 한국 1세대 펑크록 밴드다. 크라잉넛과 함께 조선펑크 씬을 상징하는 팀으로 꼽히며, 거친 연주에 직설적인 한국어 가사를 얹은 스타일로 꾸준히 활동해 왔다. 보컬 이성우를 중심으로 멤버 교체를 거치며 현재까지 라이브 무대를 이어가고 있다.",
-        "agency": "록스타뮤직",
-        "members": "3인조",
-        "debut": "1996(결성)"
+        "agency": "록스타뮤직앤라이브",
+        "members": "2인조",
+        "debut": "1997 (바다 사나이)"
       },
       "다비치": {
         "text": "다비치는 이해리와 강민경으로 구성된 2인조 보컬 듀오다. 팀명은 '다 비추다'에서 따온 것으로, 2008년 데뷔 이후 발라드를 중심으로 꾸준한 음원 성적을 기록해 왔다. 여성 듀오로는 드물게 장기간 활동을 이어오며 드라마 OST와 듀엣곡에서도 폭넓게 호흡을 맞췄다.",
-        "agency": "웨이크원",
+        "agency": "씨에이엠위더스",
         "members": "2인조",
         "debut": "2008.02.22"
       },
       "리갈릴리": {
-        "text": "리갈릴리는 2014년 결성된 일본의 3인조 밴드로, 보컬·기타 다카하시 호노카를 중심으로 활동한다. 몽환적인 기타 사운드와 문학적인 가사가 특징이며, 소니뮤직 계열 Ki/oon Music에 소속돼 있다. 애니메이션 주제가 참여를 통해 국내에도 팬층을 넓혔다.",
+        "text": "리갈릴리(リーガルリリー)는 보컬과 기타를 맡은 다카하시 호노카와 베이스를 맡은 우미로 구성된 일본 밴드다. 일본의 여러 음악 페스티벌과 미국 SXSW 무대에 올랐고 영화와 애니메이션 음악에도 참여했다.",
         "agency": "Ki/oon Music",
-        "members": "3인조",
-        "debut": "2015(인디)"
+        "members": "2인조",
+        "debut": null
       },
       "멜로망스": {
         "text": "멜로망스는 보컬 김민석과 피아노 정동환으로 구성된 2인조 팀이다. 피아노를 중심으로 한 담백한 편곡과 담담한 보컬이 특징이며, '선물', '사랑인가 봐' 등이 꾸준히 사랑받았다. 2015년 미니앨범 'Sentimental'로 데뷔했다.",
@@ -1245,10 +1464,10 @@
         "debut": "2011"
       },
       "정한 X 조슈아": {
-        "text": "정한 X 조슈아는 세븐틴의 보컬 라인 두 멤버가 꾸린 유닛이다. 그룹 활동과는 다른 결의 발라드·미디엄 템포 곡을 중심으로 두 사람의 음색 조화를 앞세운다. 2025년 첫 미니앨범 'DREAMSCAPE'를 발표했다.",
+        "text": "정한 X 조슈아는 세븐틴의 보컬 멤버 정한과 조슈아가 함께하는 유닛이다. 2026년 10월 19일 첫 미니앨범 ‘DREAMSCAPE’를 발표했다. 타이틀곡 ‘12 o’clock’은 디스코와 펑크 리듬을 활용한 댄스 록 곡이다.",
         "agency": "플레디스엔터테인먼트",
         "members": "2인",
-        "debut": "2025.10.19(유닛)"
+        "debut": "2026.10.19 (유닛)"
       },
       "조용필 & 위대한탄생": {
         "text": "조용필은 1968년 데뷔해 '돌아와요 부산항에', '창밖의 여자', '단발머리', '바운스' 등을 남기며 '가왕'으로 불려 온 한국 대중음악의 상징적인 가수다. 위대한탄생은 오랜 기간 그의 무대를 함께해 온 전속 밴드로, 두 이름을 나란히 건 전국투어는 조용필 콘서트의 오랜 형식이다.",
@@ -1263,9 +1482,9 @@
         "debut": null
       },
       "펜트하우스": {
-        "text": "펜트하우스(Penthouse)는 2018년 도쿄대학 밴드 서클에서 만난 멤버들이 결성한 일본의 시티소울 밴드다. '일상을 조금 멋스럽게 물들이는 음악'을 내세워 SNS 기반 커버·오리지널 곡으로 이름을 알렸고, 남녀 트윈 보컬과 탄탄한 연주력이 특징이다. 2021년 메이저 데뷔했다.",
+        "text": "펜트하우스(Penthouse)는 도쿄대 밴드 동아리에서 만난 여섯 멤버가 2019년 6월 활동을 시작한 일본의 시티 소울 밴드다. 두 보컬의 화음에 피아노와 기타, 베이스, 드럼 연주를 더한다. 2024년 두 번째 앨범 ‘Laundry’를 발매했다.",
         "agency": null,
-        "members": "5인조",
+        "members": "6인조",
         "debut": "2021(메이저)"
       },
       "폴 길버트": {
@@ -1332,7 +1551,7 @@
         "text": "NCT WISH는 SM엔터테인먼트의 NCT가 한국과 일본을 기반으로 선보인 보이그룹으로, 시온·리쿠·유우시·재희·료·사쿠야로 구성돼 있다. 2024년 2월 싱글 'WISH'로 데뷔했으며, 밝고 청량한 분위기의 음악과 퍼포먼스를 앞세워 한일 양국에서 활동하고 있다.",
         "agency": "SM엔터테인먼트",
         "members": "6인조",
-        "debut": "2024.02"
+        "debut": "2024.02.21"
       },
       "김경호": {
         "text": "김경호는 1994년 1집 '마지막 기도'로 데뷔한 록 보컬리스트다. 3옥타브를 넘나드는 고음과 폭발적인 샤우팅, 긴 머리로 상징되는 무대 매너로 1990년대 한국 록을 대표하는 얼굴이 됐다. '금지된 사랑', '나를 슬프게 하는 사람들', '나의 사랑 천상에서도' 등이 대표곡이다.",
@@ -1461,10 +1680,10 @@
         "debut": "2026.05"
       },
       "터치드": {
-        "text": "터치드(TOUCHED)는 보컬 윤민을 중심으로 한 5인조 혼성 록 밴드로, 2020년 데뷔했다. 강렬한 라이브와 탄탄한 연주력으로 페스티벌 무대에서 빠르게 이름을 알렸고, 매년 겨울 브랜드 공연 'HIGHLIGHT'를 이어 오고 있다.",
+        "text": "터치드(TOUCHED)는 윤민이 보컬과 기타, 김승빈이 드럼, 존비킴이 베이스, 채도현이 키보드를 맡는 4인조 밴드다. 2021년 싱글 ‘새벽별’로 데뷔했고 2022년 Mnet 밴드 경연 프로그램 ‘그레이트 서울 인베이전’에서 우승했다.",
         "agency": "엠피엠지뮤직",
-        "members": "5인조 밴드",
-        "debut": "2020"
+        "members": "4인조",
+        "debut": "2021.01.21 (첫 싱글)"
       },
       "데미안 라이스": {
         "text": "데미안 라이스(Damien Rice)는 아일랜드 더블린 출신 싱어송라이터다. 밴드 주니퍼(Juniper)에서 활동하다 1998년 탈퇴한 뒤, 2002년 데뷔 앨범 'O'로 영국 앨범 차트 8위에 올랐다. 'The Blower's Daughter', 'Cannonball', 'Volcano' 등 담백한 어쿠스틱 사운드의 곡으로 사랑받았고, 이후 '9'(2006), 'My Favourite Faded Fantasy'(2014)를 냈다.",
@@ -1706,7 +1925,24 @@
         "text": "Bryan Adams is a Canadian singer-songwriter who became a global rock star in the 1980s. After his 1980 self-titled debut, albums such as Cuts Like a Knife (1983) and Reckless (1984) produced enduring hits like \"Summer of '69\" and \"Run to You,\" and he has remained a durable arena draw for decades.",
         "agency": "A&M Records",
         "members": "Solo",
-        "debut": "1980"
+        "debut": "1980",
+        "activity": {
+          "text": "The May 2025 Roll With The Punches dates trace a quick route north. Manchester and Leeds were back-to-back on Friday and Saturday, with Glasgow’s OVO Hydro following on Tuesday.",
+          "events": [
+            {
+              "id": "en-bryan-adams-roll-with-the-punches-manchester-20250509",
+              "date": "2025-05-09"
+            },
+            {
+              "id": "en-bryan-adams-roll-with-the-punches-leeds-20250510",
+              "date": "2025-05-10"
+            },
+            {
+              "id": "en-bryan-adams-roll-with-the-punches-glasgow-20250513",
+              "date": "2025-05-13"
+            }
+          ]
+        }
       },
       "Fcukers": {
         "text": "Fcukers are a New York City dance-punk trio formed in 2022 by vocalist Shanny Wise, multi-instrumentalist Jackson Walker Lewis, and drummer Ben Scharf. Emerging from the city's club scene, they pair house and dance grooves with an irreverent, party-first sensibility.",
@@ -2054,7 +2290,7 @@
         "text": "Bon Jovi formed in Sayreville, New Jersey in 1983 around frontman Jon Bon Jovi, and broke through worldwide with the 1986 album Slippery When Wet and its singles \"Livin' on a Prayer\" and \"You Give Love a Bad Name.\" The long partnership between Jon Bon Jovi and guitarist Richie Sambora defined the band's arena-rock songwriting, and the group was inducted into the Rock and Roll Hall of Fame in 2018.",
         "agency": "Island Records",
         "members": "Band",
-        "debut": "1983"
+        "debut": "1984 (debut album)"
       },
       "Chrome Sparks": {
         "text": "Chrome Sparks is the electronic project of Jeremy Malvin, a classically trained percussionist who began releasing music under the name while studying at the University of Michigan. His work pairs lush analog synthesizers with intricate rhythmic detail, and the 2012 track \"Marijuana\" gave him an early online following. He has since released through the Australian label Future Classic.",
@@ -2108,7 +2344,7 @@
         "text": "Stereolab formed in London in 1990 around Tim Gane and Laetitia Sadier, folding motorik krautrock rhythms, lounge and French pop into a sound that influenced a generation of indie bands. They released much of their catalogue through their own Duophonic label. After a long hiatus beginning in 2009, the group returned to touring and to releasing new material.",
         "agency": "Duophonic Records",
         "members": "Band",
-        "debut": "1991"
+        "debut": "1991 (Super 45 EP)"
       },
       "Dropkick Murphys, Bad Religion, The Mainliners": {
         "text": "This listing covers the co-headlining Summer of Discontent tour. Dropkick Murphys, formed in Quincy, Massachusetts in 1996, fuse Celtic folk instrumentation with hardcore punk and are inseparable from Boston's sporting and civic life. Bad Religion have been a cornerstone of Southern California punk since 1980, known for dense vocal harmonies and lyrics that argue with authority. The Mainliners open the bill.",
@@ -2399,16 +2635,33 @@
         "debut": "2012"
       },
       "Steve Lacy": {
-        "text": "Steve Lacy is an American musician, singer and producer who first drew attention as the guitarist of the band The Internet. He released his debut solo album Apollo XXI in 2019, much of it recorded using an iPhone, and followed it with Gemini Rights on RCA Records in 2022. His music blends funk, R&B, bedroom pop and guitar-led rock.",
+        "text": "Steve Lacy first drew attention as the guitarist of The Internet. He released the solo EP Steve Lacy’s Demo in 2017, followed by his first full-length album Apollo XXI in 2019. His 2022 album Gemini Rights includes ‘Bad Habit’.",
         "agency": "RCA Records",
         "members": "Solo",
-        "debut": "2019"
+        "debut": "2017 (solo EP)"
       },
       "TAEMIN": {
         "text": "TAEMIN is a South Korean singer and dancer who debuted as the youngest member of SHINee in 2008. He launched his solo career in 2014 with the mini album Ace and has since become known for choreography-driven performances and a darker, more theatrical style than most of his peers. He is widely referred to within the industry as an idol's idol.",
         "agency": null,
         "members": "Solo",
-        "debut": "2014"
+        "debut": "2014 (solo)",
+        "activity": {
+          "text": "The August 2026 release of PHASE 1 : SOFT VIOLENCE and the October LiMiNaL tour dates show two sides of TAEMIN’s solo work. The US itinerary crossed from Los Angeles to Newark in eight days, linking Crypto.com Arena and Prudential Center.",
+          "events": [
+            {
+              "id": "en-taemin-phase-1-soft-violence-20260831",
+              "date": "2026-08-31"
+            },
+            {
+              "id": "en-taemin-liminal-crypto-com-arena-20261015",
+              "date": "2026-10-15"
+            },
+            {
+              "id": "en-taemin-liminal-world-tour-newark-20261023",
+              "date": "2026-10-23"
+            }
+          ]
+        }
       },
       "Claud": {
         "text": "Claud is an American singer-songwriter working in bedroom pop and indie rock. They were the first artist signed to Saddest Factory Records, the label founded by Phoebe Bridgers, and released the debut album Super Monster in 2021. Their songs pair conversational writing about young love and identity with lo-fi, hook-driven production.",
@@ -2468,7 +2721,28 @@
         "text": "KATSEYE is a global girl group formed through the survival show 'The Debut: Dream Academy', a joint project between HYBE and Geffen Records. The members come from several countries, and the group debuted in 2024 with the EP 'SIS (Soft Is Strong)'.",
         "agency": "HYBE x Geffen Records",
         "members": "6-piece",
-        "debut": "2024"
+        "debut": "2024",
+        "activity": {
+          "text": "The Wildworld Tour calendar puts 50 days between the September 4 date at The O2 in London and the October 24 stop at UBS Arena in New York State. The California dates were much closer together, with just two days between Oakland and Los Angeles.",
+          "events": [
+            {
+              "id": "en-katseye-wildworld-tour-london-20260904",
+              "date": "2026-09-04"
+            },
+            {
+              "id": "en-katseye-wildworld-tour-belmont-park-20261024",
+              "date": "2026-10-24"
+            },
+            {
+              "id": "en-katseye-wildworld-tour-oakland-20261119",
+              "date": "2026-11-19"
+            },
+            {
+              "id": "en-katseye-wildworld-tour-los-angeles-20261121",
+              "date": "2026-11-21"
+            }
+          ]
+        }
       },
       "Melanie Martinez": {
         "text": "Melanie Martinez is an American singer and songwriter who first appeared on 'The Voice' before building a career around album-length conceptual storytelling. Her records 'Cry Baby', 'K-12' and 'Portals' each follow a single character through a self-contained visual world.",
@@ -2510,7 +2784,24 @@
         "text": "The Darkness are a British hard rock band formed in Lowestoft in 2000, built around brothers Justin and Dan Hawkins. Their 2003 debut Permission to Land, powered by \"I Believe in a Thing Called Love\", went quadruple platinum in the UK and won them three Brit Awards in 2004. Their sound leans on falsetto vocals, twin-guitar riffs and a knowingly theatrical take on classic 1970s rock.",
         "agency": null,
         "members": "Four-piece",
-        "debut": "2003"
+        "debut": "2003",
+        "activity": {
+          "text": "In late 2026, The Darkness revisited their catalogue on record and on stage. The calendar places the Glasgow date eleven days after the November release of Crock Of Hits, with eight days between Glasgow and the London finale at The O2.",
+          "events": [
+            {
+              "id": "en-the-darkness-crock-of-hits-20261127",
+              "date": "2026-11-27"
+            },
+            {
+              "id": "en-the-darkness-glasgow-20261208",
+              "date": "2026-12-08"
+            },
+            {
+              "id": "en-the-darkness-london-20261216",
+              "date": "2026-12-16"
+            }
+          ]
+        }
       },
       "Supergrass": {
         "text": "Supergrass are an English rock band formed in Oxford in 1993, centred on Gaz Coombes, Mick Quinn and Danny Goffey, with Rob Coombes joining officially in 2002. Their 1995 debut I Should Coco became Parlophone's best-selling debut since the Beatles, and its single \"Alright\" turned into an international hit. The band split in 2010 and reunited a decade later for touring.",
@@ -2600,7 +2891,20 @@
         "text": "Laufey is an Icelandic-Chinese singer-songwriter and multi-instrumentalist who blends jazz standards with classical training and contemporary pop writing. She performed as a cello soloist with the Iceland Symphony Orchestra at fifteen and later studied at Berklee College of Music. Her albums Everything I Know About Love and Bewitched brought a young audience to jazz-inflected songwriting.",
         "agency": null,
         "members": "Solo",
-        "debut": "2020"
+        "debut": "2020",
+        "activity": {
+          "text": "In 2025, A Matter of Time took two very different shapes on stage. Laufey played two solo shows in one day at London’s Union Chapel in June. In September she spread two shows across two nights at Crypto.com Arena in Los Angeles.",
+          "events": [
+            {
+              "id": "en-laufey-london-20250630",
+              "date": "2025-06-30"
+            },
+            {
+              "id": "en-laufey-a-matter-of-time-los-angeles-20250926",
+              "date": "2025-09-26"
+            }
+          ]
+        }
       },
       "Iron Maiden": {
         "text": "Iron Maiden are an English heavy metal band formed in East London in 1975 by bassist and chief songwriter Steve Harris. Pioneers of the new wave of British heavy metal, they broke through with The Number of the Beast in 1982, the first album with singer Bruce Dickinson. Galloping bass lines, twin lead guitars and the mascot Eddie have been constants across their catalogue.",
@@ -2639,7 +2943,7 @@
         "debut": "March 4, 2019"
       },
       "NCT WISH": {
-        "text": "A six-member group under SM Entertainment and the final sub-unit of NCT, formed through the audition show 'NCT Universe: LASTART'. Sion, Riku, Yushi, Jaehee, Ryo and Sakuya debuted in Japan on February 21, 2024 with the single 'WISH'. The group works across both the Japanese and Korean markets.",
+        "text": "NCT WISH is the final unit of NCT. The six members, Sion, Riku, Yushi, Jaehee, Ryo and Sakuya, came together through NCT Universe : LASTART. They debuted in Korea and Japan on February 21, 2024 with ‘WISH’.",
         "agency": "SM Entertainment",
         "members": "6 members",
         "debut": "February 21, 2024"
@@ -2654,7 +2958,24 @@
         "text": "A five-member group under BELIFT LAB, formed through the survival show 'R U Next?'. Yunah, Minju, Moka, Wonhee and Iroha debuted in March 2024 with the EP 'Super Real Me' and its lead single 'Magnetic'. Their sound leans on light, understated pop production rather than heavy hooks.",
         "agency": "BELIFT LAB",
         "members": "5 members",
-        "debut": "March 25, 2024"
+        "debut": "March 25, 2024",
+        "activity": {
+          "text": "The two PRESS START encore dates in Incheon and the release of BREAK EVEN fell within ten days in October 2026. The second night at Inspire Arena was eight days before the fifth mini album’s release date.",
+          "events": [
+            {
+              "id": "en-illit-press-start-encore-incheon-20261017",
+              "date": "2026-10-17"
+            },
+            {
+              "id": "en-illit-press-start-encore-incheon-20261018",
+              "date": "2026-10-18"
+            },
+            {
+              "id": "en-illit-break-even-20261026",
+              "date": "2026-10-26"
+            }
+          ]
+        }
       },
       "RIIZE": {
         "text": "A boy group under SM Entertainment that debuted in September 2023 with the single 'Get A Guitar'. The members describe their direction as 'emotional pop', mixing R&B and pop textures with performance-heavy stages. Several members trained for years before debut, and the group broke through quickly in both Korea and Japan.",
@@ -2672,7 +2993,20 @@
         "text": "The leader and main vocalist of SHINee, who debuted with the group in 2008. His solo work, beginning with the 2018 EP 'Voice', leans toward warm mid-tempo pop and ballads that foreground his tone rather than production. He has also worked in musical theatre and television.",
         "agency": null,
         "members": "Solo",
-        "debut": null
+        "debut": null,
+        "activity": {
+          "text": "October 2026 brought a solo release and a homecoming for ONEW. The first Seoul date of THE LIVE : Q fell ten days after the release date of Chakgak, with three nights at Olympic Hall spanning the change from October to November.",
+          "events": [
+            {
+              "id": "en-onew-chakgak-20261020",
+              "date": "2026-10-20"
+            },
+            {
+              "id": "en-onew-the-live-q-seoul-20261030",
+              "date": "2026-10-30"
+            }
+          ]
+        }
       },
       "PENTAGON": {
         "text": "A South Korean group under Cube Entertainment, formed through the 2016 reality show 'Pentagon Maker'. Much of their catalogue is written and produced by the members themselves, most notably Hui and Wooseok. Their 2018 single 'Shine' became their commercial breakthrough.",
@@ -2720,7 +3054,7 @@
         "text": "5 Seconds of Summer are an Australian pop-rock band formed in Sydney in 2011, made up of Luke Hemmings, Michael Clifford, Calum Hood and Ashton Irwin. They built an early following by posting covers online before touring arenas worldwide, and have since moved from pop-punk toward a broader alternative-pop sound across albums such as Youngblood and CALM.",
         "agency": null,
         "members": "4-piece",
-        "debut": "2011"
+        "debut": "2014 (debut album)"
       },
       "AKMU": {
         "text": "AKMU (Akdong Musician) is a South Korean sibling duo made up of Lee Chan-hyuk and Lee Su-hyun. They won the second season of K-pop Star on the strength of Lee Chan-hyuk's self-written songs and debuted under YG Entertainment in 2014. Their work is known for playful, literate lyrics paired with acoustic, folk-leaning arrangements.",
@@ -2736,7 +3070,7 @@
       },
       "DAVICHI": {
         "text": "Davichi are a South Korean vocal duo made up of Lee Hae-ri and Kang Min-kyung, who debuted in 2008. Working mainly in ballads, they have remained one of Korea's longest-running female duos and are a familiar presence on drama soundtracks.",
-        "agency": "WAKEONE",
+        "agency": "CAM with us",
         "members": "Duo",
         "debut": "2008.02.22"
       },
@@ -2759,10 +3093,10 @@
         "debut": "2017.03.20"
       },
       "JEONGHAN X JOSHUA": {
-        "text": "Jeonghan X Joshua is a unit formed by two vocalists from the South Korean group SEVENTEEN. The pairing leans toward ballads and mid-tempo material that foregrounds the blend of their voices, apart from the group's usual performance-driven sound. They released their first mini album, DREAMSCAPE, in 2025.",
+        "text": "SEVENTEEN vocalists Jeonghan and Joshua released their first EP as a duo, DREAMSCAPE, on October 19, 2026. The lead single ‘12 o’clock’ pairs their voices with disco and funk rhythms, while ‘No looking back’ closes the record with a heavier band sound.",
         "agency": "PLEDIS Entertainment",
         "members": "Duo",
-        "debut": "2025.10.19"
+        "debut": "2026.10.19 (unit)"
       },
       "Kenny G": {
         "text": "Kenny G is an American saxophonist whose melodic, radio-friendly instrumental records made him one of the best-selling instrumentalists in history. Albums such as Duotones and Breathless brought smooth jazz to a mass pop audience, and he continues to tour internationally.",
@@ -2810,7 +3144,7 @@
         "text": "Hwang Minhyun is a South Korean singer and actor who debuted with the group NU'EST and later performed as part of Wanna One. He began a solo career in 2023, favouring restrained pop and ballads, and has also built a parallel career in television drama.",
         "agency": "PLEDIS Entertainment",
         "members": "Solo",
-        "debut": "2023"
+        "debut": "2023.02.27 (first solo EP)"
       },
       "SUNG HANBIN": {
         "text": "Sung Hanbin is a South Korean singer and the leader of the group ZEROBASEONE, which debuted in 2023 after he placed first in the survival show Boys Planet. He is known as a dancer and centre performer within the group.",
@@ -2819,10 +3153,10 @@
         "debut": "2023.07.10"
       },
       "&TEAM": {
-        "text": "&TEAM are a Japan-based boy group formed through the audition programme &AUDITION and launched by HYBE's Japanese label in December 2022. Their releases are built around a continuing narrative concept, and they perform mainly in Japanese and Korean.",
-        "agency": "HYBE LABELS JAPAN",
+        "text": "&TEAM are a nine-member group formed through the audition show &AUDITION. Based in Japan, they released their debut EP, First Howling : ME, on December 7, 2022. They perform in both Japanese and Korean.",
+        "agency": "YX LABELS",
         "members": "9-piece",
-        "debut": "2022.12"
+        "debut": "2022.12.07 (debut EP)"
       },
       "NEXZ": {
         "text": "NEXZ are a boy group formed through Nizi Project Season 2, a joint audition between JYP Entertainment and Sony Music in Japan. They debuted in 2024 and release in both Korean and Japanese, following the training-and-debut model JYP established with NiziU.",
@@ -2924,7 +3258,20 @@
         "text": "ONEUS is a five-member boy group: Seoho, Leedo, Keonhee, Hwanwoong and Xion. They debuted in 2019 with the mini album 'Light Us' and the lead single 'Valkyrie', and became known for stages that blend traditional Korean elements with modern choreography. Originally with RBW, they now work under B.WAVE Entertainment.",
         "agency": "B.WAVE Entertainment",
         "members": "5 members",
-        "debut": "2019.01.09"
+        "debut": "2019.01.09",
+        "activity": {
+          "text": "The two Seoul dates that opened FULL MOON in 2026 shared a venue but had different start times. At Sejong University’s Daeyang Hall, the Sunday show on October 25 began at 5 pm, an hour earlier than Saturday’s opener.",
+          "events": [
+            {
+              "id": "en-oneus-full-moon-seoul-20261024",
+              "date": "2026-10-24"
+            },
+            {
+              "id": "en-oneus-full-moon-seoul-20261025",
+              "date": "2026-10-25"
+            }
+          ]
+        }
       },
       "Roy Kim": {
         "text": "Roy Kim is a singer-songwriter who rose to fame by winning the audition show 'Superstar K4' in 2012. His 2013 single 'Bom Bom Bom' became a major hit, and he has continued to release lyrical, acoustic-based songs that he writes himself.",
@@ -2933,10 +3280,10 @@
         "debut": "2013"
       },
       "WOODZ": {
-        "text": "WOODZ is the solo name of singer-songwriter Cho Seung-youn, formerly of the groups UNIQ and X1. He has released music as WOODZ since 2020, writing and producing much of it himself, and his guitar-driven songs moved him from idol pop toward a band-rock sound. His single 'Drowning' climbed the charts years after release, broadening his audience.",
+        "text": "WOODZ is the stage name of South Korean singer-songwriter Cho Seung-youn, a former member of UNIQ and X1. He released ‘Pool’ featuring SUMIN under the name WOODZ in May 2018. His later work includes the guitar-driven track ‘Drowning’.",
         "agency": "EDAM Entertainment",
         "members": "Solo",
-        "debut": "2020 (as WOODZ)"
+        "debut": "2018 (as WOODZ)"
       },
       "tripleS": {
         "text": "tripleS is a 24-member multinational girl group under MODHAUS that debuted as a full group in February 2023. Alongside full-group releases, it puts out records through rotating sub-units, and fans vote on unit lineups and tracks as part of the group's participatory model.",
@@ -3464,7 +3811,7 @@
         "text": "The Weeknd (Abel Tesfaye) is a Canadian singer-songwriter from Toronto. He first drew attention with self-released mixtapes in 2011, then reached global stardom with 'Can't Feel My Face' and 'Blinding Lights', the latter from the 2020 album 'After Hours'. His dark, cinematic take on R&B and synth-pop carries through his stadium tour 'After Hours til Dawn'.",
         "agency": null,
         "members": "Solo",
-        "debut": "2011"
+        "debut": "2011 (first mixtape)"
       },
       "Olivia Rodrigo": {
         "text": "Olivia Rodrigo is an American singer-songwriter who rose to fame with her 2021 debut single 'drivers license'. Her debut album 'SOUR' (2021) and follow-up 'GUTS' (2023) mixed confessional pop with pop-punk energy and won her multiple Grammy Awards.",
@@ -3506,7 +3853,7 @@
         "text": "Megadeth is a thrash metal band formed in Los Angeles in 1983 by guitarist and singer Dave Mustaine after his departure from Metallica. Albums such as 'Peace Sells... but Who's Buying?' (1986) and 'Rust in Peace' (1990) made them one of thrash metal's 'Big Four'.",
         "agency": null,
         "members": "Band",
-        "debut": "1985"
+        "debut": "1985 (debut album)"
       },
       "System of a Down": {
         "text": "System of a Down is an Armenian-American metal band from Los Angeles made up of Serj Tankian, Daron Malakian, Shavo Odadjian and John Dolmayan. Their album 'Toxicity' (2001) and singles like 'Chop Suey!' combined heavy riffs with sudden shifts in tempo and politically charged lyrics.",
@@ -3811,10 +4158,10 @@
     },
     "ja": {
       "木村拓哉": {
-        "text": "木村拓哉は日本を代表する俳優・アーティストの一人で、SMAPのメンバーとしても活動した。俳優業と並行して音楽活動も継続しており、幅広いジャンルのアーティストとのコラボレーションでも知られる。",
+        "text": "木村拓哉は俳優として映画やドラマに出演し、SMAPのメンバーとしても活動した。2020年1月8日にソロアルバム『Go with the Flow』を発表した。",
         "agency": "C&C STAGE",
         "members": "ソロ",
-        "debut": "1987"
+        "debut": "2020.01.08（ソロアルバム）"
       },
       "福山雅治": {
         "text": "福山雅治は俳優・ミュージシャンとして長年第一線で活躍する日本の総合アーティスト。シンガーソングライターとして数多くのヒット曲を生み出す一方、映画・ドラマ出演でも高い評価を得ている。",
@@ -3874,7 +4221,7 @@
         "text": "ザ・ウィークエンドはカナダ・トロント出身のシンガーソングライター、エイベル・テスファイのソロ名義。ダークで退廃的な世界観のR&Bサウンドで一躍注目を集め、「Blinding Lights」などのヒット曲でグローバルなポップスターへと成長した。アルバム『After Hours』『Dawn FM』など、映画的なコンセプトを軸にした作品作りでも知られる。",
         "agency": "XO / Republic Records",
         "members": "ソロ",
-        "debut": "2010"
+        "debut": "2011（初ミックステープ）"
       },
       "Post Malone": {
         "text": "ポスト・マローンはヒップホップ、ポップ、カントリーなどジャンルを横断するサウンドで人気を集めるアメリカのシンガーソングライター。「Circles」「Sunflower」といった大ヒット曲で知られ、近年はカントリー色を強めたアルバムも発表するなど、既存のジャンルにとらわれない音楽性で幅広い層のリスナーを獲得している。",
@@ -3898,7 +4245,7 @@
         "text": "リョウクは韓国のグループSUPER JUNIOR、およびユニットSUPER JUNIOR-K.R.Y.のメンバーで、透明感のある高音ボーカルを持つメインボーカリストとして知られる。2016年にミニアルバム『The Little Prince』でソロデビューし、グループ活動と並行してソロコンサートやミュージカルなど活動の幅を広げている。",
         "agency": "レーベルSJ（SMエンターテインメント）",
         "members": "ソロ",
-        "debut": "2016.02 (ソロ)"
+        "debut": "2016.01.28（ソロ）"
       },
       "JAURIM": {
         "text": "JAURIM（自雨林）は1997年にデビューした韓国の混成ロックバンドで、ボーカル キム・ユナを中心に文学的な歌詞と多彩な音楽性で高い評価を得てきた。「Hey Hey Hey」などのヒット曲を持ち、結成から四半世紀を超えてなお精力的に音楽活動を続ける韓国を代表するロックバンドの一つ。",
@@ -3922,7 +4269,24 @@
         "text": "Number_i(ナンバーアイ)は、元King & Princeの平野紫耀・神宮寺勇太・岸優太の3人からなる男性グループである。滝沢秀明が設立した事務所TOBEに所属し、2023年に結成を発表、2024年1月にデジタルシングル「GOAT」でデビューした。高いパフォーマンス力とグローバルを見据えた活動で注目を集めている。",
         "agency": "TOBE",
         "members": "3人組",
-        "debut": "2024年1月"
+        "debut": "2024年1月",
+        "activity": {
+          "text": "2026年の夏から秋にかけて、8月の東京でのファンミーティング、9月のシングル『REBON / BUGS LIFE / DIGITAL GIRL』、10月の札幌ドーム公演と、月ごとに違う形で活動が続いた。",
+          "events": [
+            {
+              "id": "ja-number-i-numbers-ur26-20260825",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "ja-number-i-rebon-20260923",
+              "date": "2026-09-23"
+            },
+            {
+              "id": "ja-number-i-no3-sapporo-20261024",
+              "date": "2026-10-24"
+            }
+          ]
+        }
       },
       "桑田佳祐": {
         "text": "桑田佳祐は神奈川県出身のシンガーソングライターで、サザンオールスターズのボーカル・ギターとして知られる。1978年にサザンオールスターズ「勝手にシンドバッド」でデビューし、1987年にはソロとしても活動を開始した。「白い恋人達」「波乗りジョニー」など数々のヒット曲を生み出し、日本のポピュラー音楽を代表する存在である。",
@@ -3934,7 +4298,7 @@
         "text": "5 Seconds of Summer（5SOS）は、2011年にシドニーで結成されたオーストラリアのポップ・ロックバンド。ルーク・ヘミングス、マイケル・クリフォード、カラム・フッド、アシュトン・アーウィンの4人組で、YouTubeへのカバー投稿から人気に火がつき、2014年のデビュー・アルバムを世界的ヒットへと導いた。",
         "agency": null,
         "members": "4人組",
-        "debut": "2014"
+        "debut": "2014（初アルバム）"
       },
       "QUEENS OF THE STONE AGE": {
         "text": "クイーンズ・オブ・ザ・ストーン・エイジ（QOTSA）は、カイアス解散後にジョシュ・オムがヴォーカル／ギターとして1996年にカリフォルニアで結成したアメリカのロックバンド。反復するリフを軸にした重厚でグルーヴィなサウンドで知られ、オムを中心にメンバーを変えながら活動を続けている。",
@@ -4024,7 +4388,20 @@
         "text": "BE:FIRSTはSKY-HIが主宰するBMSG所属のダンス&ボーカルグループである。オーディション番組「THE FIRST」から誕生し、2021年に「Gifted.」でデビュー、高い歌唱力とパフォーマンス力で幅広い支持を集めている。",
         "agency": "BMSG",
         "members": "6人組",
-        "debut": "2021.11.03"
+        "debut": "2021.11.03",
+        "activity": {
+          "text": "2026年夏の配信曲と秋のEPをつなぐのは海外アーティストとの共演だ。7月31日の「BRUCE WAYNE feat. Flo Milli, ATL Jacob」から、グローバルEP『WATCH ME』の発売日まではちょうど7週間だった。",
+          "events": [
+            {
+              "id": "ja-befirst-bruce-wayne-20260731",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "ja-befirst-watch-me-20260918",
+              "date": "2026-09-18"
+            }
+          ]
+        }
       },
       "BUMP OF CHICKEN": {
         "text": "BUMP OF CHICKENは千葉県出身の4人組ロックバンドで、藤原基央を中心に幼なじみで結成された。文学的で情景豊かな歌詞とメロディアスな楽曲で幅広い世代に支持され、日本のロックシーンを代表するバンドの一つである。",
@@ -4138,7 +4515,28 @@
         "text": "サカナクションは山口一郎を中心に2005年に北海道で結成された日本のバンドである。ロックとエレクトロニックミュージックを高度に融合させたサウンドと、映像や照明を駆使した先鋭的なライブ演出で高く評価されている。",
         "agency": null,
         "members": "5人組",
-        "debut": null
+        "debut": null,
+        "activity": {
+          "text": "「透明」ツアーの2026年9月の日程をたどると、日本武道館から4日後には大阪城ホールへ。月末には神戸のGLION ARENA KOBEで、29日と30日の2日間にわたって公演が組まれた。",
+          "events": [
+            {
+              "id": "ja-sakanaction-toumei-budokan-20260908",
+              "date": "2026-09-08"
+            },
+            {
+              "id": "ja-sakanaction-toumei-osakajo-hall-20260912",
+              "date": "2026-09-12"
+            },
+            {
+              "id": "ja-sakanaction-toumei-glion-arena-kobe-20260929",
+              "date": "2026-09-29"
+            },
+            {
+              "id": "ja-sakanaction-toumei-glion-arena-kobe-20260930",
+              "date": "2026-09-30"
+            }
+          ]
+        }
       },
       "上白石萌音": {
         "text": "上白石萌音は女優・歌手として活動するアーティストで、透明感のある歌声と豊かな表現力で知られる。ミュージカルや映画で活躍する一方、歌手としても作品を発表し、幅広いジャンルで存在感を示している。",
@@ -4174,7 +4572,20 @@
         "text": "日向坂46は坂道シリーズの一つとして知られる日本の女性アイドルグループである。前身のけやき坂46(ひらがなけやき)を経て2019年に改名・改めてデビューし、明るく前向きなグループカラーで人気を集めている。",
         "agency": null,
         "members": null,
-        "debut": "2019"
+        "debut": "2019",
+        "activity": {
+          "text": "2024年と2026年の「ひなたフェス」には、会場のほかにも共通点がある。どちらも9月最初の土曜と日曜に、ひなたサンマリンスタジアム宮崎をライブの舞台にした。",
+          "events": [
+            {
+              "id": "ja-hinatazaka46-hinata-fes-2024-20240907",
+              "date": "2024-09-07"
+            },
+            {
+              "id": "ja-hinatazaka46-hinata-fes-2026-20260905",
+              "date": "2026-09-05"
+            }
+          ]
+        }
       },
       "森山直太朗": {
         "text": "森山直太朗は日本のシンガーソングライターで、伸びやかで表現力豊かな歌声で知られる。「さくら(独唱)」で広く知られるようになり、叙情的で日本語の美しさを生かした楽曲を数多く発表している。",
@@ -4198,13 +4609,39 @@
         "text": "米津玄師はシンガーソングライター。「ハチ」名義でボーカロイド楽曲を発表して注目を集め、2012年に本人名義のアルバム『diorama』で活動を始めた。作詞・作曲・編曲に加えイラストや映像も自ら手がけることが多く、ドラマ・アニメ・映画の主題歌でも広く知られている。",
         "agency": "ソニー・ミュージックレーベルズ",
         "members": "ソロ",
-        "debut": "2012"
+        "debut": "2012",
+        "activity": {
+          "text": "2026年の「GHOST」ツアーは、11月6日と7日の長野ビッグハット公演でスタート。大阪城ホール公演の初日も同じ11月で、長野の初日から数えて12日後にあたる。",
+          "events": [
+            {
+              "id": "ja-yonezu-kenshi-ghost-2026-20261106",
+              "date": "2026-11-06"
+            },
+            {
+              "id": "ja-yonezu-kenshi-ghost-osakajo-hall-20261118",
+              "date": "2026-11-18"
+            }
+          ]
+        }
       },
       "緑黄色社会": {
         "text": "緑黄色社会は長屋晴子（Vo.）、小林壱誓（G）、peppe（Key）、穴見真吾（B）による男女混合4人組バンド。愛知県で2012年に結成され、2018年11月にエピックレコードジャパンからメジャーデビューした。「リョクシャカ」の愛称で親しまれ、伸びやかなボーカルとポップな鍵盤アレンジが特徴。",
         "agency": "エピックレコードジャパン",
         "members": "4人組",
-        "debut": "2018.11.07"
+        "debut": "2018.11.07",
+        "activity": {
+          "text": "2026年9月9日の『あたまご』発売から10日後、アルバムを携えたアリーナツアーが千葉で開幕。初日のLaLa arena TOKYO-BAYから最終日の横浜アリーナまで、5都市で計10公演が組まれた。",
+          "events": [
+            {
+              "id": "ja-ryokushaka-atamago-20260909",
+              "date": "2026-09-09"
+            },
+            {
+              "id": "ja-ryokushaka-arena-tour-2026-20260919",
+              "date": "2026-09-19"
+            }
+          ]
+        }
       },
       "雀斑 Freckles": {
         "text": "雀斑 Frecklesは台湾のインディー・ポップバンド。2003年に結成され一度は解散したが、2014年に再結成した。ボーカル・ギターの林以樂（benben）を中心に、柔らかなメロディと軽やかなアレンジを聴かせるスタイルで、2017年のアルバム『Imperfect Lover』は台湾シティポップの代表作として日本でも評価された。",
@@ -4264,7 +4701,7 @@
         "text": "BABYMONSTERはYGエンターテインメント所属のガールズグループ。オーディションを経て結成され、2023年11月にデジタルシングル「BATTER UP」で活動を開始し、2024年に7人体制で本格デビューした。力強いボーカルとラップ、パフォーマンスを軸に、デビューから短期間でワールドツアーやドーム公演へと規模を広げている。",
         "agency": "YGエンターテインメント",
         "members": "7人組",
-        "debut": "2023.11.27"
+        "debut": "2024.04.01（公式デビュー）"
       },
       "DEFTONES": {
         "text": "DEFTONESは1988年に米カリフォルニア州サクラメントで結成されたオルタナティヴ・メタル・バンド。重心の低いギターと、囁きと叫びを行き来するチノ・モレノのボーカルを組み合わせ、『Around the Fur』『White Pony』などでジャンルの枠を越えた評価を確立した。2025年には10作目のアルバム『Private Music』を発表し、約15年ぶりとなる単独来日公演も行った。",
@@ -4366,7 +4803,7 @@
         "text": "スティーヴ・レイシーはカリフォルニア州コンプトン出身のシンガー／ギタリスト／プロデューサー。バンドThe Internetのギタリストとして頭角を現し、スマートフォンだけで制作した楽曲でも注目を集めた。ソロでは2022年のアルバム『Gemini Rights』が世界的にヒットし、グラミー賞を受賞している。",
         "agency": "RCA Records",
         "members": "ソロ",
-        "debut": "2017"
+        "debut": "2017（ソロEP）"
       },
       "ジョーイ・オミシル": {
         "text": "ジョーイ・オミシル（Jowee Omicil）はカナダ・モントリオール生まれ、ハイチ系のマルチ奏者／作曲家。父の教会で音楽に触れ、サックスを中心にクラリネットやトランペット、鍵盤まで持ち替える。バークリー音楽大学で学んだ後、ゴスペルやアフリカ／カリブの伝統リズムにジャズ、ヒップホップ、ソウルを溶かし込んだ独自のスタイル「BasH!」を掲げて活動している。",
@@ -4492,7 +4929,20 @@
         "text": "Snow Manは、STARTO ENTERTAINMENTに所属する9人組のダンス&ボーカルグループ。2020年1月にシングル「D.D./Imitation Rain」でCDデビューし、以降リリースするシングルが軒並みヒットを記録している。アクロバットを取り入れた激しいパフォーマンスと、メンバー個々の俳優・バラエティでの活躍が特徴。",
         "agency": "STARTO ENTERTAINMENT",
         "members": "9人組",
-        "debut": "2020.01.22"
+        "debut": "2020.01.22",
+        "activity": {
+          "text": "2026年10月のアルバムとツアーをつなぐキーワードは「ホテル」。メンバーがホテルのスタッフに扮する『AMENITY』の発売から23日後、スイートルームを思わせる「ALL SUITE」の名を掲げたドームツアーが札幌で幕を開けた。",
+          "events": [
+            {
+              "id": "ja-snowman-amenity-20261007",
+              "date": "2026-10-07"
+            },
+            {
+              "id": "ja-snowman-dome-tour-all-suite-sapporo-20261030",
+              "date": "2026-10-30"
+            }
+          ]
+        }
       },
       "lynch.": {
         "text": "lynch.は2004年に名古屋で結成されたロックバンド。ヘヴィなギターリフとダークな世界観を軸に、ヴィジュアル系シーンの中でもとりわけラウドな音像で知られる。結成以来コンスタントに作品を発表し、国内外でのライブ活動を続けている。",
@@ -4501,10 +4951,10 @@
         "debut": null
       },
       "さだまさし": {
-        "text": "さだまさしは日本を代表するシンガーソングライターの一人。1972年にフォークデュオ「グレープ」としてデビューし、「精霊流し」などのヒットを経て1976年からソロ活動に転じた。物語性の強い歌詞と、コンサートでの長いトークでも広く知られ、小説家としても作品を発表している。",
+        "text": "さだまさしは日本を代表するシンガーソングライターの一人。1973年にフォークデュオ「グレープ」としてデビューし、「精霊流し」などのヒットを経て1976年からソロ活動に転じた。物語性の強い歌詞と、コンサートでの長いトークでも広く知られ、小説家としても作品を発表している。",
         "agency": null,
         "members": "ソロ",
-        "debut": "1972"
+        "debut": "1973（グレープ）"
       },
       "広瀬香美": {
         "text": "広瀬香美はシンガーソングライター・音楽プロデューサーとして活動する日本のアーティスト。1992年のデビュー以降、「ロマンスの神様」「ゲレンデがとけるほど恋したい」などウィンターソングのヒットを重ね、冬の定番アーティストとして定着した。近年は音楽塾の主宰や配信を通じた発信にも力を入れている。",
@@ -5212,7 +5662,7 @@
         "text": "HIGHLIGHTは韓国のボーイズグループで、2009年にBEASTとしてデビューし、2017年に現在のグループ名へ改めた。ユン・ドゥジュン、ヤン・ヨソプ、イ・ギグァン、ソン・ドンウンの4人で活動し、甘いボーカルと息の長いチームワークで支持を集めている。",
         "agency": "AROUND US ENTERTAINMENT",
         "members": "4人組",
-        "debut": "2009.10.16"
+        "debut": "2017.03.20（HIGHLIGHT名義）"
       },
       "アンジュルム": {
         "text": "アンジュルムはハロー！プロジェクトに所属するアイドルグループで、2009年結成のスマイレージを前身とし、2014年に現在の名前へ改名した。メンバーの加入と卒業を重ねながら、力強いパフォーマンスと個性の強いステージで独自の存在感を築いている。",
@@ -5248,7 +5698,7 @@
         "text": "ボン・ジョヴィはアメリカ・ニュージャージー州出身のロックバンド。ジョン・ボン・ジョヴィを中心に1983年に結成され、翌1984年にアルバム『夜明けのランナウェイ』でデビューした。「リヴィン・オン・ア・プレイヤー」や「イッツ・マイ・ライフ」などのヒットで世界的な人気を得て、日本でも東京ドーム公演を重ねてきた。",
         "agency": null,
         "members": "バンド",
-        "debut": "1984"
+        "debut": "1984（初アルバム）"
       },
       "ももいろクローバーZ": {
         "text": "ももいろクローバーZは百田夏菜子、玉井詩織、佐々木彩夏、高城れにの4人で活動するアイドルグループ。2008年に「ももいろクローバー」として結成され、2010年にシングル「行くぜっ!怪盗少女」でメジャーデビュー、2011年に現在のグループ名に改めた。全力のパフォーマンスとジャンルを越えた楽曲で国立競技場など大規模公演を成功させてきた。",
