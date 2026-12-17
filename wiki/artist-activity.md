@@ -1,6 +1,11 @@
 # 아티스트 활동 기록 · 2026-12-17
 
-[[artist-audit-2026-12]]의 기본 소개 교정에 이어, 일정 두 건 이상을 함께 봐야 알 수 있는 내용을 직접 편집했다. 로컬 작업이며 운영 배포 전이다.
+[[artist-audit-2026-12]]의 기본 소개 교정에 이어, 일정 두 건 이상을 함께 봐야 알 수 있는 내용을 직접 편집했다. 2026-12-17 운영 배포 완료.
+
+[코드 db90d47](https://github.com/jooyong319-png/whenstage/commit/db90d478abfdfb5a1fd04212d44cd9b6770cdc5d) · [Vercel Production](https://vercel.com/kimjuyongs-projects-47977f8b/whenstage/5vQyt2MfgUX39pLk9QuMcrkZyvBW)
+
+Vercel에서 Next.js 전체 빌드가 성공했고 whenstage.com에 연결됐다. 운영 HTML에서 아티스트 73개와 근거 일정 75개 모두 HTTP 200과 제목을 확인했다. 기본 교정 45건과 해설 30편 중 2개 페이지가 겹친다. 소개·카드 값, 해설 본문과 링크, 키키의 해설 미표시를 검사했다. 로컬 500이 발생했던 에스파와 앤팀 경로도 통과했다. 배포 직후 해당 배포의 최근 1시간 오류·치명적 오류 로그 집계는 비어 있었다. 브라우저 시각 검수는 포함하지 않았다.
+
 
 | 언어 | 작성 | 추가 검토 후보 |
 |---|---:|---:|
