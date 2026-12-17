@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-17",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -4958,7 +4958,7 @@
         "밴드",
         "콘서트"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26012666_p.gif",
       "source_url": "https://tickets.interpark.com/goods/26012666",
       "presale": false,
       "presale_datetime": null,
@@ -4971,7 +4971,7 @@
       "related_locale_ids": {
         "en": "en-wave-to-earth-the-pieces-tour-seoul-20261218"
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-17"
     },
     {
       "id": "ko-mumyeongjeonseol-busan-encore-20261231",
@@ -4991,7 +4991,7 @@
         "트로트",
         "전국투어"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26011605_p.gif",
       "source_url": "https://www.slist.kr/news/articleView.html?idxno=757852",
       "presale": false,
       "presale_datetime": null,
@@ -5001,7 +5001,7 @@
       "general_sale_datetime": "2026-08-10T13:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://tickets.interpark.com/goods/26011605",
-      "updated_at": "2026-11-09"
+      "updated_at": "2026-12-17"
     },
     {
       "id": "ko-maroon5-live-in-korea-goyang-20270127",
@@ -7597,7 +7597,7 @@
         "트로트",
         "콘서트"
       ],
-      "image_url": null,
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014308_p.gif",
       "source_url": "https://sports.khan.co.kr/article/202610021621003",
       "presale": false,
       "presale_datetime": null,
@@ -7607,7 +7607,7 @@
       "general_sale_datetime": "2026-10-06T14:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26014308",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-12-17"
     },
     {
       "id": "ko-lucy-island-daegu-20260711",
@@ -9158,15 +9158,15 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261119141840d8c1e068-56bf-4ef1-9b92-e612ebc9ba34.jpg",
       "source_url": "https://www.slist.kr/news/articleView.html?idxno=783458",
-      "presale": false,
+      "presale": true,
       "presale_datetime": "2026-12-16T20:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-18T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-12-17",
       "related_locale_ids": {
         "en": "en-ive-show-what-i-am-encore-seoul-20270129"
       }
@@ -9711,7 +9711,7 @@
       ],
       "developer": "승리의 여신: 니케(NIKKE)",
       "publisher": "LIVET",
-      "description": "모바일 게임 '승리의 여신: 니케'의 세 번째 오케스트라 콘서트가 고양아람누리 아람극장에서 3월 20일(토) 오후 7시, 21일(일) 오후 2시·6시 세 차례 열린다. 타카키 히로시가 세 번째로 음악감독·지휘를 맡고 '스페셜 오케스트라 밴드: 니케'가 버전 테마곡과 스토리 이벤트 OST를 연주하며, 써니·강윤정이 게스트 보컬로 나선다. 예매는 12월 15일(화) 오후 8시 멜론티켓에서 열리고 S석 14만3000원·A석 13만2000원, 구매자 전원에게 굿즈 세트를 준다. 주관 원더로크, 8세 이상 관람가.",
+      "description": "모바일 게임 '승리의 여신: 니케'의 세 번째 오케스트라 콘서트가 고양아람누리 아람극장에서 3월 20일(토) 오후 7시, 21일(일) 오후 2시·6시 세 차례 열린다. 타카키 히로시가 세 번째로 음악감독·지휘를 맡고 '스페셜 오케스트라 밴드: 니케'가 버전 테마곡과 스토리 이벤트 OST를 연주하며, 써니·강윤정이 게스트 보컬로 나선다. 예매는 12월 15일(화) 오후 8시 멜론티켓에서 시작됐고 S석 14만3000원·A석 13만2000원, 구매자 전원에게 굿즈 세트를 준다. 주관 원더로크, 8세 이상 관람가.",
       "genres": [
         "게임음악",
         "오케스트라"
@@ -9722,11 +9722,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-15T20:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-12-14",
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
+      "updated_at": "2026-12-17",
       "related_locale_ids": {
         "en": "en-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320"
       }
@@ -9736,7 +9736,7 @@
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
       "general_sale_end_datetime": null,
-      "updated_at": "2026-12-14",
+      "updated_at": "2026-12-17",
       "id": "ko-hololive-our-new-symphony-seoul-20270123",
       "name": "홀로라이브 콘서트 \"Our New Symphony\" in Seoul",
       "release_date": "2027-01-23",
@@ -9760,7 +9760,10 @@
       "presale_url": null,
       "general_sale": true,
       "general_sale_datetime": "2026-12-18T18:00:00+09:00",
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492"
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
+      "related_locale_ids": {
+        "en": "en-hololive-our-new-symphony-seoul-20270123"
+      }
     },
     {
       "release_date_approx": false,
@@ -9860,6 +9863,521 @@
       "general_sale": true,
       "general_sale_datetime": "2026-12-07T14:00:00+09:00",
       "general_sale_url": null
+    },
+    {
+      "id": "ko-umamusume-7th-event-the-stage-seoul-20270313",
+      "name": "우마무스메 프리티 더비 7th EVENT WORLD TOUR \"THE STAGE\" in SEOUL",
+      "release_date": "2027-03-13",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고려대학교 화정체육관"
+      ],
+      "developer": "우마무스메 프리티 더비(Umamusume)",
+      "publisher": "AEG Presents Asia·Private Curve",
+      "description": "게임 '우마무스메 프리티 더비'의 넘버링 이벤트가 처음으로 한국에서 열린다. 2027년 3월 13일(토)과 14일(일) 모두 오후 6시 고려대학교 화정체육관에서 시작하며, 골드 쉽 역의 우에다 히토미, 아몬드 아이 역의 이시하라 카오리 등 성우 17명이 이틀에 걸쳐 무대에 오른다. 도쿄에서 출발해 런던·서울을 거쳐 요코하마에서 끝나는 투어의 한 구간이다. 멜론티켓 예매는 12월 17일(목) 오후 5시에 열리고, VIP석 47만원·P1석 22만원·P2석 14만원·P3석 11만원이다.",
+      "genres": [
+        "게임·애니",
+        "성우",
+        "콘서트"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121116544280f74ebe-0a40-49e7-bd1d-33c4dbc1dc90.png",
+      "source_url": "https://www.wikitree.co.kr/articles/1183145",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-17T17:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13497",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-kc-kollective-seoul-20270123",
+      "name": "KOLLECTIVE, SEOUL 2027",
+      "release_date": "2027-01-23",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "올림픽공원(올림픽홀)"
+      ],
+      "developer": "KC",
+      "publisher": "KC·크림라이브유나이티드",
+      "description": "식케이·김하온·제이민·나우아임영이 속한 힙합 레이블 KC의 두 번째 서울 단독 공연. 1월 23일(토)과 24일(일) 오후 5시 올림픽공원 올림픽홀에서 이틀간 열린다. 2025년 12월 장충체육관에서 연 첫 서울 공연은 예매 10초 만에 매진됐다. 이번 일반예매는 12월 21일(월) 오후 8시 멜론티켓에서 시작하며 스탠딩 14만원, 지정석 12만원이다. 만 14세 이상 관람가이고, 휠체어석은 22일 오전 9시부터 고객센터 전화로 받는다.",
+      "genres": [
+        "힙합",
+        "콘서트"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261214163820a762b862-2701-42ee-9230-36ef3d5fe21a.jpg",
+      "source_url": "https://www.mydaily.co.kr/page/view/2026121509581978721",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-21T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-seoul-jazz-festival-2027-20270521",
+      "name": "제19회 서울재즈페스티벌 2027",
+      "release_date": "2027-05-21",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "festival",
+      "platforms": [
+        "올림픽공원"
+      ],
+      "developer": null,
+      "publisher": "프라이빗커브",
+      "description": "서울재즈페스티벌이 19회째를 맞아 2027년 5월 21일(금)부터 23일(일)까지 사흘간 올림픽공원에서 열린다. 88잔디마당, KSPO DOME, 티켓링크 라이브 아레나, 88호수 수변무대를 함께 쓰며 재즈와 팝·록·힙합 무대를 나란히 꾸민다. 라인업은 아직 공개되지 않았다. 출연진 발표 전에 파는 3일권 할인권인 블라인드 티켓은 멜론티켓 안내 기준 12월 23일(수)에 단독으로 열린다. 2026년에는 3일권과 주말 1일권이 공연 두 달 전에 모두 팔렸다.",
+      "genres": [
+        "재즈",
+        "페스티벌"
+      ],
+      "image_url": null,
+      "source_url": "https://korean-vibe.com/article/179560207217569",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-zerobaseone-into-the-v-seoul-20270205",
+      "name": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL",
+      "release_date": "2027-02-05",
+      "release_time": "19:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고려대학교 화정체육관"
+      ],
+      "developer": "제로베이스원(ZEROBASEONE)",
+      "publisher": "CJ ENM·웨이크원",
+      "description": "5인조로 재편한 제로베이스원이 새 월드투어 'INTO THE V'를 서울에서 시작한다. 공연은 2월 5일(금) 오후 7시 30분, 6일(토)과 7일(일) 오후 5시 고려대학교 화정체육관에서 세 차례다. 이후 가오슝·싱가포르·도쿄를 거쳐 팀의 첫 북미 투어로 이어져 모두 10개 도시 14회를 돈다. 멜론티켓에서 팬클럽 선예매가 12월 29일(화) 오후 8시, 일반예매가 30일(수) 오후 8시에 열리며 VIP석 19만8000원, 일반석 15만4000원이다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121418214988aca11d-556c-48ab-84c2-1b7fd6952259.jpg",
+      "source_url": "https://sports.khan.co.kr/en/article/202612031505007/",
+      "presale": false,
+      "presale_datetime": "2026-12-29T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-rapbeat-2027-seoul-20270409",
+      "name": "랩비트 2027 (RAPBEAT 2027)",
+      "release_date": "2027-04-09",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "festival",
+      "platforms": [
+        "문화비축기지"
+      ],
+      "developer": null,
+      "publisher": "컬쳐띵크",
+      "description": "힙합 페스티벌 랩비트가 4월 9일(금)부터 11일(일)까지 사흘로 늘려 서울 문화비축기지에서 열린다. 3개 무대를 운영하며 1차로 90팀 규모의 출연진을 공개했다. 첫날은 박재범과 식케이·릴 모쉬핏, 둘째 날은 레이블 KC, 마지막 날은 지코와 이센스·허키 시바세키가 간판으로 선다. 블라인드 티켓은 이미 매진됐고, 1일권은 12월 18일(금) 오후 6시부터 NOL티켓·트립닷컴·크림·카카오톡 선물하기에서 판다. VIP 19만9000원, 1ST TICKET 9만9000원.",
+      "genres": [
+        "힙합",
+        "페스티벌"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/article/202612161105013",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T18:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "festival_days": [
+        {
+          "date": "2027-04-09",
+          "lineup": [
+            "박재범",
+            "식케이",
+            "릴 모쉬핏",
+            "다이나믹 듀오",
+            "비와이",
+            "쿠기",
+            "바비",
+            "주헌",
+            "피에이치원",
+            "릴보이",
+            "우디 고차일드",
+            "애쉬 아일랜드",
+            "비오",
+            "카모",
+            "언에듀케이티드 키드",
+            "폴로다레드",
+            "플리키뱅",
+            "트레이비"
+          ]
+        },
+        {
+          "date": "2027-04-10",
+          "lineup": [
+            "KC(식케이·김하온·제이민·나우아임영)",
+            "키드밀리",
+            "오카시",
+            "씨잼",
+            "블랙넛",
+            "지미 페이지",
+            "포티 몽키",
+            "이슬림탄탄",
+            "쥬 이안",
+            "키미 곤"
+          ]
+        },
+        {
+          "date": "2027-04-11",
+          "lineup": [
+            "지코",
+            "이센스",
+            "허키 시바세키",
+            "사이먼 도미닉",
+            "루피",
+            "나플라",
+            "저스디스",
+            "버벌진트",
+            "한요한",
+            "노엘",
+            "스윙스",
+            "노창",
+            "제네 더 질라",
+            "던말릭",
+            "해쉬스완",
+            "김효은"
+          ]
+        }
+      ],
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-sontaejin-bon-voyage-goyang-20270227",
+      "name": "2027 손태진 전국투어 콘서트 'Bon Voyage' - 고양",
+      "release_date": "2027-02-27",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "고양아람누리(아람극장)"
+      ],
+      "developer": "손태진",
+      "publisher": "미스틱엔터테인먼트·드림어스컴퍼니·라이브네이션코리아",
+      "description": "현재 공개된 'Bon Voyage' 네 도시 가운데 마지막 순서로, 2월 27일(토) 오후 5시와 28일(일) 오후 3시 고양아람누리 아람극장에서 막을 올린다. 예매는 12월 17일(목) 오후 7시에 시작하며 NOL과 예스24 티켓이 각각 오픈을 공지했다. 가격은 서울 공연과 같은 VIP석 16만5000원, R석 14만3000원, S석 12만1000원 구성이고 회차마다 한 사람이 8매까지 살 수 있다. 주관은 쇼플러스와 신세계이엔티가 맡았다.",
+      "genres": [
+        "트로트",
+        "전국투어"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017508_p.gif",
+      "source_url": "https://nol.yanolja.com/ticket/products/26017508",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-17T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017508",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-younghoon-not-goodbye-good-bam-seoul-20270116",
+      "name": "2027 영훈 팬미팅 〈NOT GOODBYE, GOOD 밤〉",
+      "release_date": "2027-01-16",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "블루스퀘어(우리WON뱅킹홀)"
+      ],
+      "developer": "영훈(YOUNGHOON)",
+      "publisher": null,
+      "description": "더보이즈 영훈이 1월 16일(토) 오후 7시 서울 한남동 블루스퀘어 우리WON뱅킹홀에서 단독 팬미팅을 연다. 1월 6일 일본, 9일 중국에 이어 한국에서 마무리하는 3개국 일정이다. 배우로도 활동하는 영훈은 나무엑터스로 옮긴 뒤 2026년 8월 연세대학교 대강당에서 첫 단독 팬미팅을 열었고, 이번이 그 다음 국내 무대다. 티켓은 12월 18일(금) 오후 7시부터 NOL에서 살 수 있다.",
+      "genres": [
+        "K-pop",
+        "팬미팅"
+      ],
+      "image_url": null,
+      "source_url": "http://www.atstar1.com/news/articleView.html?idxno=6041791",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-alphadriveone-allyz-basecamp-seoul-20270117",
+      "name": "ALPHA DRIVE ONE 1ST ANNIVERSARY 〈ALLYZ BASECAMP〉",
+      "release_date": "2027-01-17",
+      "release_time": "14:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "코엑스아티움(우리은행홀)"
+      ],
+      "developer": "알파드라이브원(ALPHA DRIVE ONE)",
+      "publisher": "웨이크원",
+      "description": "알파드라이브원이 데뷔 1주년을 기념하는 팬 행사를 1월 17일(일) 코엑스아티움 우리은행홀에서 오후 2시와 6시 두 차례 연다. 별이 뜬 밤하늘 아래 캠프파이어를 그린 포스터처럼 팬덤 앨리즈와 둘러앉아 지난 1년을 돌아보는 '홈커밍' 콘셉트다. 엠넷 '보이즈 2 플래닛'으로 결성된 이 팀은 2026년 1월 12일 미니 1집 'EUPHORIA'로 데뷔해 첫 주 144만 장을 팔았다. 예매처는 NOL이다.",
+      "genres": [
+        "K-pop",
+        "팬미팅"
+      ],
+      "image_url": null,
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=788251",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-jeonghan-joshua-journey-into-dreaming-busan-20270130",
+      "name": "JEONGHAN X JOSHUA 〈JOURNEY INTO [DREAMING]〉 - BUSAN",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "부산 벡스코(제1전시장)"
+      ],
+      "developer": "정한 X 조슈아(JEONGHAN X JOSHUA)",
+      "publisher": "플레디스 엔터테인먼트",
+      "description": "세븐틴 유닛 정한X조슈아가 투어 막바지에 부산을 찾는다. 1월 30일(토) 오후 6시와 31일(일) 오후 5시 벡스코 제1전시장에서 공연하며, 사이타마·마카오·타이베이를 돈 뒤 다시 서는 국내 무대다. 다음 도시인 홍콩(2월 20~21일)이 투어의 끝이다. 전석 14만3000원, 9세 이상 관람가. NOL 안내 기준 캐럿 멤버십 선예매는 국내 12월 18일·글로벌 21일, 일반예매는 23일에 차례로 열린다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
+      "source_url": "https://www.munhwa.com/article/11619942",
+      "presale": true,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": "https://nol.yanolja.com/ticket/products/26017337",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017337",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-leechaeyeon-levitate-seoul-20270116",
+      "name": "2027 LEE CHAEYEON 1ST CONCERT 〈LEVITATE〉",
+      "release_date": "2027-01-16",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "예스24 라이브홀"
+      ],
+      "developer": "이채연(LEE CHAEYEON)",
+      "publisher": "데이원드림·셋더스테이지",
+      "description": "아이즈원 출신 솔로 가수 이채연이 이름을 건 첫 단독 콘서트를 연다. 1월 16일(토) 오후 6시와 17일(일) 오후 5시 서울 광장동 예스24 라이브홀에서 이틀간 진행한다. 팬클럽 선예매는 12월 16일(수) 오후 8시에 시작해 17일 밤까지 이어지고, 일반예매는 18일(금) 오후 8시 예스24 티켓에서 열린다. VIP석 18만7000원, R석 15만4000원, S석 14만3000원이며 휠체어석은 21일 오전 9시부터 받는다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://lcy.dayonedream.com/notice",
+      "presale": true,
+      "presale_datetime": "2026-12-16T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-17T23:59:00+09:00",
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-taeyeon-fly-seoul-20270115",
+      "name": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "release_date": "2027-01-15",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO DOME(올림픽체조경기장)"
+      ],
+      "developer": "태연(TAEYEON)",
+      "publisher": "SM엔터테인먼트",
+      "description": "태연의 일곱 번째 단독 콘서트로, 정규 4집 'Unspecial' 발매에 맞춘 아시아 투어의 첫 공연이다. 1월 15일(금) 오후 7시, 16일(토)·17일(일) 오후 5시 KSPO DOME에서 사흘간 열린다. 12월 1~2일 팬클럽 선예매에서 시야제한석까지 매진됐으나, 난간 공사로 판매를 미뤘던 좌석이 추가로 풀려 일반예매가 12월 17일(목) 오후 8시 멜론티켓에서 열린다. 일반석과 시야제한석 모두 16만5000원, 7세 이상 관람가.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.newsflix.co.kr/news/articleView.html?idxno=33672",
+      "presale": false,
+      "presale_datetime": "2026-12-01T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": "https://ticket.melon.com/performance/index.htm?prodId=214353",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-17T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/performance/index.htm?prodId=214353",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-evan-everlasting-incheon-20270130",
+      "name": "EVAN FAN LIVE 'EVERLASTING' IN KOREA",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "인스파이어 아레나(네이버 아레나)"
+      ],
+      "developer": "에반(EVAN)",
+      "publisher": "빌리프랩·하이브",
+      "description": "솔로로 나선 에반의 첫 팬 라이브 투어 국내 공연이 1월 30일(토) 오후 6시와 31일(일) 오후 5시 인천 인스파이어 안의 네이버 아레나(옛 인스파이어 아레나)에서 열린다. 투어는 1월 21~22일 도쿄에서 시작해 인천, 방콕·홍콩·타이베이를 거쳐 4~5월 북미 9개 도시까지 간다. 티켓은 NOL에서 판매하며 일반석 14만3000원, 사운드체크석 19만8000원, M&G석 24만2000원이다. 만 9세 이상 관람가.",
+      "genres": [
+        "K-pop",
+        "팬콘서트"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202612020222007/",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016904",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-miyeon-this-is-my-scene-seoul-20270131",
+      "name": "2027 MIYEON FAN-CON [this is MY scene]",
+      "release_date": "2027-01-31",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "예스24 라이브홀"
+      ],
+      "developer": "미연(MIYEON)",
+      "publisher": "큐브엔터테인먼트",
+      "description": "아이들 미연이 자신의 생일인 1월 31일(일) 오후 6시 서울 광진구 예스24 라이브홀에서 데뷔 후 첫 단독 팬콘을 연다. 영화관 객석을 배경으로 한 포스터를 12월 16일 공개했으며, 미연이 주연과 연출을 맡은 영화 한 편을 팬덤 네버랜드와 함께 완성한다는 콘셉트다. 솔로로는 미니앨범 'MY'와 'MY, Lover'를 냈다. 예매 일정과 가격은 아직 나오지 않았고 아이들 공식 SNS로 안내할 예정이다.",
+      "genres": [
+        "K-pop",
+        "팬콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.mydaily.co.kr/page/view/2026121708221759334",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-attack-on-titan-symphony-from-paradis-seoul-20270312",
+      "name": "진격의 거인 오피셜 오케스트라 콘서트 - Symphony from Paradis",
+      "release_date": "2027-03-12",
+      "release_time": "19:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "롯데콘서트홀"
+      ],
+      "developer": "진격의 거인(Attack on Titan)",
+      "publisher": "낫싱벗칠",
+      "description": "애니메이션 '진격의 거인' 최초의 공식 라이선스 교향악 공연이 서울 잠실 롯데콘서트홀에서 사흘간 네 차례 열린다. 3월 12일(금)은 오후 7시 30분, 13일(토)은 오후 2시와 저녁, 14일(일)은 오후 2시 공연이다. 원작 음악가 사와노 히로유키와 야마모토 코타가 기획한 새 편곡을 100명이 넘는 연주자와 합창단이 들려준다. 11월 23일 예매를 시작했고 R석 15만4000원, S석 14만3000원, A석 12만1000원, 13세 이상 관람가다.",
+      "genres": [
+        "게임·애니",
+        "오케스트라"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016420_p.gif",
+      "source_url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=486927",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-23T13:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016420",
+      "related_locale_ids": {
+        "en": "en-attack-on-titan-symphony-from-paradis-seoul-20270312"
+      },
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-kai-birthday-party-2-seoul-20270112",
+      "name": "2027 KAI B-day PARTY [곰일파티 2]",
+      "release_date": "2027-01-12",
+      "release_time": "20:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "예스24 라이브홀"
+      ],
+      "developer": "카이(KAI)",
+      "publisher": "SM엔터테인먼트",
+      "description": "엑소 카이의 생일 파티 '곰일파티'가 2년 연속 열린다. 생일을 이틀 앞둔 1월 12일(화) 오후 8시 서울 예스24 라이브홀에서 한 차례 진행하며, 2026년 1월 14일에 열린 첫 행사와 같은 장소다. 티켓은 전석 7만7000원으로 예스24 티켓에서 판매하고, 팬클럽 선예매분을 포함해 한 사람이 1매만 살 수 있다. 만 7세 이상 관람가이며 온라인 생중계 예매는 위버스에서 따로 안내한다.",
+      "genres": [
+        "K-pop",
+        "생일파티"
+      ],
+      "image_url": null,
+      "source_url": "https://weverse.io/exo/notice/41542",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-17"
     }
   ]
 }
