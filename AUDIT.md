@@ -2,9 +2,35 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-11 | ← |
-| en | 2026-12-14 | |
+| ko | 2026-12-18 | |
+| en | 2026-12-14 | ← |
 | ja | 2026-12-16 | |
+
+---
+
+## 2026-12-18 · ko
+
+로테이션상 ko가 가장 오래된 점검일(2026-12-11)이라 선택. 대상 창: 2026-10-19 ~ 2027-02-16(오늘 ±60일), 창 안 항목 141건(끝난 것 80 / 예정 61). 코드는 손대지 않았고 `data/concerts.ko.json`만 수정(파일 상단 `last_updated` 2026-12-18). push 전 `validate-data.mjs` 통과. 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-18`.
+
+**트랙 A (졸업 처리) — 12건**
+- A-1/A-2/A-4 끝난 공연(12/11~12/16)의 예매 필드·플래그 정리(§7) + description 과거형(새 사실 추가 없음): ko-leeseungyoon-zero-goyang-20261211(12/13 종료), ko-domi-jdbeck-who-asked-seoul-20261212, ko-leeseungchul-the-voice-incheon-20261212, ko-kwonjinah-this-winter-daegu-20261212(12/13 종료), ko-dynamicduo-once-in-a-while-busan-20261212, ko-mulasakiima-purple-shelter-seoul-20261212, ko-davichi-in-our-scenes-seoul-20261212(12/13 종료), ko-the-greatest-sohyang-kimkitae-goyang-20261212, ko-johangjo-saenggak-goyang-20261212, ko-kimjanghoon-dasinalda-goyang-20261213, ko-yuhki-kuramoto-peacefully-gimhae-20261215("이듬날" 오타도 교정), ko-yuhki-kuramoto-peacefully-daegu-20261216
+- A-3: 창 안에 approx=true 없음
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순). 취소·연기 공지는 8건 모두 발견되지 않음
+- ko-2am-again-today-paju-20261226 — **공연장 소재지 오류 정정**: "경기 파주" → "서울 강북구"(NOL 공연장 주소: 강북구 도봉로76가길 55). 예스24 61207에서 12/26 18:00·12/27 17:00 일치. `general_sale_url`·`image_url`·가격 보강. id의 `paju`는 URL이라 그대로 둠
+- ko-penthouse-neon-garden-seoul-20261219 — 예스24 59886: 12/19 19:00 일치. **"5인조" → "6인조" 정정**(ぴあ 기사에 멤버 6명 명기), 지난 배송 안내를 현장 수령으로 교체
+- ko-forestella-beyond-edge-of-light-goyang-20261224 — 예스24 61127: 12/24 19:30·12/25 18:00. `release_time`·일반 예매(11/16 20:00)·예매 URL·포스터·가격 보강, 12/14 A석 추가 오픈(공식 팬카페) 반영
+- ko-dynamicduo-once-in-a-while-daejeon-20261219 — NOL 26013730: 12/19 일치. `release_time` 18:00·가격 보강
+- ko-kwonjinah-this-winter-busan-20261225 — NOL 26013067·스포츠경향(12/14): 12/25 18:00·12/26 17:00. `release_time`·가격 보강
+- ko-touched-highlight-v-seoul-20270123 — 멜론 13211·NOL 26016043: 1/23 18:00·1/24 17:00 일치. 티켓 오픈 시제 교정, `general_sale_url`을 멜론 오픈 공지에서 NOL 상품 페이지로 교체
+- ko-parkseojin-my-name-is-seojin-god-seoul-20261225 — 티켓링크 추천 목록·톱스타뉴스: 12/25~26 일치. 내용 변경 없음. 티켓링크 상품 URL은 찾지 못해 `general_sale_url` 비워 둠(확인 실패)
+- ko-kenshi-yonezu-ghost-world-tour-incheon-20270114 — NOL 26015024: 1/14 19:30, 1/16·17 19:00 일치. 내용 변경 없음
+- B-3 링크: 기존 source/image/예매 URL 16개 중 13개와 새로 넣은 예스24 페이지·포스터 4개는 200. NOL 상품 3개(26013730·26013067·26015024)는 사용자 PC curl에서 403 — 앞의 둘은 검색 결과 본문, 26013730·26015024는 웹 조회로 내용이 확인돼 봇 차단으로 보고 유지. 새로 넣은 NOL 26016043은 검색 결과 본문으로만 확인
+
+**남은 것**: 트랙 A — 규현(12/20)·VOS 천안(12/18) 등 이번 주 종료 공연은 다음 회차. 트랙 B 다음 순번: ko-forestella-beyond-edge-of-light-daejeon-20270103(11/19), 그 다음 11/23 묶음(ko-kyuhyun-continue-seoul-20261218, ko-simondominic-simon-says-seoul-20270109), 11/25 묶음(VOS 경산, 김정민, Hump Back)
+**활동 기록 참고**: `artist-bios.json`의 `activity.events`가 이번에 고친 id를 참조하는 경우 없음
+**운영자 참고(수정 권한 밖)**: 블로그 `christmas-week-concerts-202612.ko.md`(20행)와 `japanese-artists-korea-tours-2026-winter.ko.md`에 펜트하우스가 "5인조"로 적혀 있음 → 6인조가 맞음
+**리서처 참고(추가 안 함)**: 신규 미등록 공연은 따로 확인하지 않음
 
 ---
 
