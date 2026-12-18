@@ -43,7 +43,7 @@ keyword: 내한공연
 
 **[자젠보이즈(ZAZEN BOYS) 〈MATSURI SESSION IN SEOUL 2026〉](/ko/concert/ko-zazenboys-matsuri-session-seoul-20261206)** 는 12월 6일 일요일 오후 5시, [무신사 개러지](/ko/venue/%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80)입니다. 얼터너티브 록밴드 [자젠보이즈](/ko/artist/%EC%9E%90%EC%A0%A0%EB%B3%B4%EC%9D%B4%EC%A6%88)의 공연으로 전석 스탠딩 9만9000원입니다. 오후 5시라는 이른 시작 시간 덕분에 공연이 끝난 뒤에도 일요일 저녁 일정이 남습니다.
 
-**[펜트하우스(Penthouse) 〈Neon Garden〉](/ko/concert/ko-penthouse-neon-garden-seoul-20261219)** 은 12월 19일 토요일 오후 7시, 예스24 라이브홀입니다. 5인조 밴드 [펜트하우스](/ko/artist/%ED%8E%9C%ED%8A%B8%ED%95%98%EC%9A%B0%EC%8A%A4)의 단독 공연으로, 장르 표기가 J-POP과 시티팝입니다. 지정석 12만1000원, 스탠딩석 11만원이며 1인 4매까지 살 수 있어 일행과 함께 가기 비교적 수월합니다. 미취학 아동은 입장할 수 없습니다.
+**[펜트하우스(Penthouse) 〈Neon Garden〉](/ko/concert/ko-penthouse-neon-garden-seoul-20261219)** 은 12월 19일 토요일 오후 7시, 예스24 라이브홀입니다. 6인조 밴드 [펜트하우스](/ko/artist/%ED%8E%9C%ED%8A%B8%ED%95%98%EC%9A%B0%EC%8A%A4)의 단독 공연으로, 장르 표기가 J-POP과 시티팝입니다. 지정석 12만1000원, 스탠딩석 11만원이며 1인 4매까지 살 수 있어 일행과 함께 가기 비교적 수월합니다. 미취학 아동은 입장할 수 없습니다.
 
 **[험프백(Hump Back) 〈HELLO ANEW TOUR SEOUL 2027〉](/ko/concert/ko-humpback-hello-anew-seoul-20270123)** 은 해를 넘겨 2027년 1월 23일 토요일 오후 6시, 역시 예스24 라이브홀입니다. 3인조 걸 밴드 [험프백](/ko/artist/%ED%97%98%ED%94%84%EB%B0%B1)의 공연으로, 스탠딩과 지정석 모두 13만2000원입니다. 이 목록에서 예매 일정이 확인된 공연 가운데 가장 늦게 예매가 열렸습니다. 일반 예매는 10월 7일 낮 12시에 시작됐습니다. 아직 좌석 상황을 확인해 볼 만한 시점입니다.
 
