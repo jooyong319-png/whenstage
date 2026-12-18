@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -4891,7 +4891,7 @@
       ],
       "developer": "도미 앤 제이디 벡(DOMi & JD BECK)",
       "publisher": "엠피엠지·민트페이퍼",
-      "description": "그래미 후보에 오른 재즈 듀오 도미 앤 제이디 벡이 2026년 12월 12일 오후 7시 서울 중구 공감홀에서 첫 단독 내한공연 'WHO ASKED? TOUR DOMi & JD BECK LIVE IN SEOUL'을 연다. 프랑스 출신 키보디스트 도미와 미국 드러머 제이디 벡으로 구성된 팀으로, 2022년 데뷔작 'NOT TiGHT'으로 그래미 2개 부문 후보에 올랐고 방탄소년단 RM의 솔로 앨범에도 참여했다. 약 4년 만의 두 번째 정규 'WHO ASKED?' 발매 이후 도는 월드투어의 일환이며, 티켓은 8월 25일 오후 7시 NOL티켓에서 열렸다.",
+      "description": "그래미 후보에 오른 재즈 듀오 도미 앤 제이디 벡이 2026년 12월 12일 오후 7시 서울 중구 공감홀에서 첫 단독 내한공연 'WHO ASKED? TOUR DOMi & JD BECK LIVE IN SEOUL' 일정을 잡았다. 프랑스 출신 키보디스트 도미와 미국 드러머 제이디 벡으로 구성된 팀으로, 2022년 데뷔작 'NOT TiGHT'으로 그래미 2개 부문 후보에 올랐고 방탄소년단 RM의 솔로 앨범에도 참여했다. 약 4년 만의 두 번째 정규 'WHO ASKED?' 발매 이후 도는 월드투어의 일환이었으며, 티켓은 8월 25일 오후 7시 NOL티켓에서 열렸다.",
       "genres": [
         "재즈",
         "콘서트",
@@ -4900,13 +4900,13 @@
       "image_url": null,
       "source_url": "https://www.etnews.com/20260812000409",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-25T19:00:00+09:00",
-      "general_sale_url": "https://tickets.interpark.com/goods/26012221",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "en": "en-domi-jd-beck-who-asked-seoul-20261212"
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-leeseungchul-the-voice-incheon-20261212",
@@ -4921,7 +4921,7 @@
       ],
       "developer": "이승철",
       "publisher": null,
-      "description": "이승철이 12월 12일 오후 4시 인천 인스파이어 아레나에서 데뷔 40주년 콘서트 ［THE VOICE: LEE SEUNG CHUL］ 인천 공연을 연다. 20분의 인터미션을 포함해 약 120분 동안 진행되며 8세 이상 관람할 수 있다. 좌석은 FS석과 VIP석 등으로 나뉘어 운영된다. 1986년 부활 보컬로 데뷔한 이승철이 40년간 쌓아온 대표곡들을 아레나 규모 무대에서 선보이는 자리다.",
+      "description": "이승철이 12월 12일 오후 4시 인천 인스파이어 아레나에서 데뷔 40주년 콘서트 ［THE VOICE: LEE SEUNG CHUL］ 인천 공연 일정을 잡았다. 20분의 인터미션을 포함해 약 120분으로 안내됐고 8세 이상 관람가였다. 좌석은 FS석과 VIP석 등으로 나뉘었다. 1986년 부활 보컬로 데뷔한 이승철이 40년간 쌓아온 대표곡들을 아레나 규모 무대에서 선보이는 자리로 소개됐다.",
       "genres": [
         "발라드",
         "콘서트",
@@ -4933,11 +4933,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26011556",
-      "updated_at": "2026-12-11"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-wavetoearth-seoul-20261219",
@@ -6122,7 +6122,7 @@
       ],
       "developer": "권진아",
       "publisher": null,
-      "description": "권진아의 연말 브랜드 공연 'THIS WINTER'가 12월 12일과 13일 이틀간 대구 엑스코 오디토리움에서 열린다. 데뷔 10주년 기념 첫 전국 투어의 한 축으로, 11월 서울 스탠딩 공연과는 다른 세트리스트를 짜 겨울 정서에 맞춘 무대를 꾸민다고 예고했다. 관람 연령은 만 8세 이상이다. 팬클럽 선예매는 9월 21일 오후 5시, 일반 예매는 9월 23일 오후 5시 NOL 티켓 단독으로 진행됐다.",
+      "description": "권진아의 연말 브랜드 공연 'THIS WINTER'가 12월 12일과 13일 이틀간 대구 엑스코 오디토리움 일정으로 마련됐다. 데뷔 10주년 기념 첫 전국 투어의 한 축으로, 11월 서울 스탠딩 공연과는 다른 세트리스트를 짜 겨울 정서에 맞춘 무대를 꾸민다고 예고했었다. 관람 연령은 만 8세 이상이었다. 팬클럽 선예매는 9월 21일 오후 5시, 일반 예매는 9월 23일 오후 5시 NOL 티켓 단독으로 진행됐다.",
       "genres": [
         "발라드",
         "콘서트"
@@ -6130,20 +6130,20 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26013115_p.gif",
       "source_url": "https://tickets.interpark.com/goods/26013115",
       "presale": false,
-      "presale_datetime": "2026-09-21T17:00:00+09:00",
-      "presale_end_datetime": "2026-09-22T23:59:00+09:00",
-      "presale_url": "https://tickets.interpark.com/goods/26013115",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-23T17:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013115",
-      "updated_at": "2026-12-11"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-kwonjinah-this-winter-busan-20261225",
       "name": "2026 KWON JIN AH LIVE TOUR 'THIS WINTER' IN BUSAN",
       "release_date": "2026-12-25",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "concert_tour",
@@ -6152,7 +6152,7 @@
       ],
       "developer": "권진아",
       "publisher": null,
-      "description": "권진아가 성탄절인 12월 25일과 26일 이틀간 부산 KBS부산홀에서 연말 공연 'THIS WINTER'를 연다. 데뷔 10주년 기념 첫 전국 투어의 마지막 지역 일정으로, 서울 스탠딩 공연과는 다른 세트리스트로 차분한 겨울 무대를 준비한다. 관람 연령은 만 8세 이상이다. 팬클럽 선예매는 9월 21일 오후 6시, 일반 예매는 9월 23일 오후 6시에 NOL 티켓에서 단독으로 열렸다.",
+      "description": "권진아가 성탄절인 12월 25일(금) 오후 6시와 26일(토) 오후 5시 부산 KBS부산홀에서 연말 공연 'THIS WINTER'를 연다. 데뷔 10주년 기념 첫 전국 투어의 마지막 지역 일정으로, 서울 스탠딩 공연과는 다른 세트리스트로 차분한 겨울 무대를 준비한다. 관람 연령은 만 8세 이상이고 R석 14만3000원, S석 13만2000원이다. 팬클럽 선예매는 9월 21일 오후 6시, 일반 예매는 9월 23일 오후 6시에 NOL 티켓에서 단독으로 열렸다.",
       "genres": [
         "발라드",
         "콘서트"
@@ -6167,7 +6167,7 @@
       "general_sale_datetime": "2026-09-23T18:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://tickets.interpark.com/goods/26013067",
-      "updated_at": "2026-11-09"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-malcolmtodd-do-that-again-seoul-20261202",
@@ -6526,7 +6526,7 @@
       ],
       "developer": "다이나믹 듀오(Dynamic Duo)",
       "publisher": null,
-      "description": "다이나믹 듀오가 12월 12일 부산 KBS부산홀에서 단독 콘서트 '가끔씩 오래 보자' 부산 공연을 연다. 11월 27~29일 서울 올림픽홀 공연에 이어지는 전국 투어 일정으로, 개코와 최자가 데뷔 이후 쌓아온 히트곡과 최근 작업물을 함께 풀어낼 무대다. 부산 공연 일반 예매는 9월 30일 오후 7시 NOL 티켓에서 단독으로 진행됐다. 세대를 아우르는 관객층을 모아온 브랜드 공연이라는 점에서 지역 공연에도 관심이 쏠린다.",
+      "description": "다이나믹 듀오가 12월 12일 부산 KBS부산홀에서 단독 콘서트 '가끔씩 오래 보자' 부산 공연 일정을 잡았다. 11월 27~29일 서울 올림픽홀 공연에 이어지는 전국 투어 일정으로, 개코와 최자가 데뷔 이후 쌓아온 히트곡과 최근 작업물을 함께 풀어낼 무대로 소개됐다. 부산 공연 일반 예매는 9월 30일 오후 7시 NOL 티켓에서 단독으로 진행됐다. 세대를 아우르는 관객층을 모아온 브랜드 공연이라는 점에서 지역 공연에도 관심이 쏠렸다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -6537,17 +6537,17 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-30T19:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013663",
-      "updated_at": "2026-11-09"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-dynamicduo-once-in-a-while-daejeon-20261219",
       "name": "2026 다이나믹 듀오 단독 콘서트 '가끔씩 오래 보자' - 대전",
       "release_date": "2026-12-19",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "concert_tour",
@@ -6556,7 +6556,7 @@
       ],
       "developer": "다이나믹 듀오(Dynamic Duo)",
       "publisher": null,
-      "description": "다이나믹 듀오가 12월 19일 대전 충남대학교 정심화홀에서 단독 콘서트 '가끔씩 오래 보자' 대전 공연을 연다. 11월 서울, 12월 부산에 이어 투어를 마무리하는 자리로, 연말 분위기에 맞춘 세트리스트가 예고됐다. 만 7세 이상 관람 가능하며 일반 예매는 9월 30일 오후 8시 NOL 티켓에서 단독으로 열렸다. 다이나믹 듀오가 대전을 포함한 3개 도시 투어로 이 브랜드 공연을 확장한 것은 올해가 처음이다.",
+      "description": "다이나믹 듀오가 12월 19일(토) 오후 6시 대전 충남대학교 정심화홀에서 단독 콘서트 '가끔씩 오래 보자' 대전 공연을 연다. 11월 서울, 12월 부산에 이어 투어를 마무리하는 자리로, 연말 분위기에 맞춘 세트리스트가 예고됐다. 지정석 14만3000원, 만 7세 이상 관람가이며 일반 예매는 9월 30일 오후 8시 NOL 티켓에서 단독으로 열렸다. 다이나믹 듀오가 대전을 포함한 3개 도시 투어로 이 브랜드 공연을 확장한 것은 올해가 처음이다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -6571,7 +6571,7 @@
       "general_sale_datetime": "2026-09-30T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://tickets.interpark.com/goods/26013730",
-      "updated_at": "2026-11-09"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-monstax-the-x-nexus-encore-incheon-20261121",
@@ -6997,7 +6997,7 @@
       ],
       "developer": "무라사키 이마(Mulasaki Ima)",
       "publisher": null,
-      "description": "일본 싱어송라이터 무라사키 이마(紫 今)가 12월 12일 오후 6시 서울 예스24 원더로크홀에서 원맨 투어 'PURPLE SHELTER -ep.1- EXTRA' 서울 공연을 연다. 공연 시간은 90분이며 스탠딩석과 지정석 모두 9만9000원 동일 가격이다. 예스24 티켓 단독 판매로 9월 23일 오후 8시 예매가 열렸고 1인 3매로 제한된다. 관람 등급은 8세 이상이며 예매·취소는 관람 전일 오전 11시까지 가능하다.",
+      "description": "일본 싱어송라이터 무라사키 이마(紫 今)가 12월 12일 오후 6시 서울 예스24 원더로크홀에서 원맨 투어 'PURPLE SHELTER -ep.1- EXTRA' 서울 공연 일정을 잡았다. 공연 시간은 90분으로 안내됐고 스탠딩석과 지정석 모두 9만9000원 동일 가격이었다. 예스24 티켓 단독 판매로 9월 23일 오후 8시 예매가 열렸고 1인 3매로 제한됐다. 관람 등급은 8세 이상이었고 예매·취소는 관람 전일 오전 11시까지 가능했다.",
       "genres": [
         "J-POP",
         "싱어송라이터",
@@ -7009,11 +7009,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-23T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.yes24.com/Perf/60203",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-penthouse-neon-garden-seoul-20261219",
@@ -7028,7 +7028,7 @@
       ],
       "developer": "펜트하우스(Penthouse)",
       "publisher": null,
-      "description": "일본 5인조 밴드 펜트하우스(Penthouse)가 12월 19일 오후 7시 서울 예스24 라이브홀에서 단독 내한공연 'ONE MAN LIVE TOUR 2026 「Neon Garden」'을 연다. 티켓은 지정석 12만1000원, 스탠딩석 11만원 두 등급으로 판매되며 예스24 티켓 단독 판매다. 1인 4매로 구매가 제한되고 미취학 아동은 입장할 수 없다. 티켓 일괄배송은 11월 30일 진행된다.",
+      "description": "일본 6인조 밴드 펜트하우스(Penthouse)가 12월 19일 오후 7시 서울 예스24 라이브홀에서 단독 내한공연 'ONE MAN LIVE TOUR 2026 「Neon Garden」'을 연다. 티켓은 지정석 12만1000원, 스탠딩석 11만원 두 등급으로 판매되며 예스24 티켓 단독 판매다. 1인 4매로 구매가 제한되고 미취학 아동은 입장할 수 없다. 티켓은 현장 수령만 가능하다.",
       "genres": [
         "J-POP",
         "시티팝",
@@ -7044,7 +7044,7 @@
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.yes24.com/Perf/59886",
-      "updated_at": "2026-11-18"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-fujiikaze-prema-world-tour-seoul-20270109",
@@ -7251,7 +7251,7 @@
       ],
       "developer": "다비치(DAVICHI)",
       "publisher": null,
-      "description": "다비치가 12월 12일과 13일 서울 올림픽공원 KSPO DOME에서 연말 단독 콘서트 'IN OUR SCENES'를 연다. 12일은 오후 6시, 13일은 오후 5시에 시작하며 공연 시간은 120분이다. 팬클럽 선예매는 10월 6일 오후 6시부터 7일 오후 6시까지, 일반 예매는 10월 8일 오후 7시에 NOL 티켓 단독으로 열린다. 티켓은 VIP석 17만6000원·R석 16만5000원·S석 15만4000원이고 만 8세 이상 관람할 수 있다.",
+      "description": "다비치가 12월 12일과 13일 서울 올림픽공원 KSPO DOME에서 연말 단독 콘서트 'IN OUR SCENES' 일정을 잡았다. 12일은 오후 6시, 13일은 오후 5시 시작, 공연 시간은 120분으로 안내됐다. 팬클럽 선예매는 10월 6일 오후 6시부터 7일 오후 6시까지, 일반 예매는 10월 8일 오후 7시에 NOL 티켓 단독으로 진행됐다. 티켓은 VIP석 17만6000원·R석 16만5000원·S석 15만4000원이었고 만 8세 이상 관람가였다.",
       "genres": [
         "발라드",
         "K-POP",
@@ -7260,14 +7260,14 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014056_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26014056",
       "presale": false,
-      "presale_datetime": "2026-10-06T18:00:00+09:00",
-      "presale_end_datetime": "2026-10-07T18:00:00+09:00",
-      "presale_url": "https://nol.yanolja.com/ticket/products/26014056",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-08T19:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014056",
-      "updated_at": "2026-11-30",
+      "general_sale_url": null,
+      "updated_at": "2026-12-18",
       "related_locale_ids": {
         "en": "en-davichi-in-our-scenes-seoul-20261212"
       }
@@ -7285,7 +7285,7 @@
       ],
       "developer": "소향 & 김기태",
       "publisher": "오름기획",
-      "description": "보컬리스트 소향과 김기태가 함께 무대에 오르는 전국투어 'THE GREATEST : 전율' 고양 공연이 12월 12일 오후 2시 고양어울림누리 어울림극장에서 열린다. 공연 시간은 인터미션 없이 120분이며 만 7세 이상 관람할 수 있다. 티켓은 VIP석 14만3000원부터 A석 8만8000원까지 네 등급으로 나뉘고 티켓링크와 NOL 티켓에서 예매한다. 폭발적인 성량의 소향과 거친 음색의 김기태가 한 무대에서 번갈아 노래하는 구성이 예고됐다. 주최는 오름기획, 제작은 좋은콘서트다.",
+      "description": "보컬리스트 소향과 김기태가 함께 무대에 오르는 전국투어 'THE GREATEST : 전율' 고양 공연이 12월 12일 오후 2시 고양어울림누리 어울림극장 일정으로 잡혔다. 공연 시간은 인터미션 없이 120분, 만 7세 이상 관람가로 안내됐다. 티켓은 VIP석 14만3000원부터 A석 8만8000원까지 네 등급으로 나뉘어 티켓링크와 NOL 티켓에서 판매됐다. 폭발적인 성량의 소향과 거친 음색의 김기태가 한 무대에서 번갈아 노래하는 구성이 예고됐다. 주최는 오름기획, 제작은 좋은콘서트가 맡았다.",
       "genres": [
         "발라드",
         "콘서트"
@@ -7296,11 +7296,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-02T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014150",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-johangjo-saenggak-goyang-20261212",
@@ -7315,7 +7315,7 @@
       ],
       "developer": "조항조",
       "publisher": "오름기획",
-      "description": "트로트 가수 조항조의 전국투어 '생각' 고양 공연이 12월 12일 오후 7시 30분 고양어울림누리 어울림극장에서 열린다. 8월 부천 공연에 이어지는 일정으로, 인터미션 없이 120분간 진행되고 만 7세 이상 관람할 수 있다. 티켓은 VVIP석 14만3000원부터 S석 8만8000원까지 네 등급이며 티켓링크와 NOL 티켓에서 예매한다. '고마운 사람에게', '사랑찾아 인생찾아' 등 대표곡과 스토리텔링을 엮은 구성이 예고됐다. 주최는 오름기획, 제작은 좋은콘서트다.",
+      "description": "트로트 가수 조항조의 전국투어 '생각' 고양 공연이 12월 12일 오후 7시 30분 고양어울림누리 어울림극장에서 선보이는 일정으로 공지됐다. 8월 부천 공연에 이어지는 일정이었고, 인터미션 없이 120분에 만 7세 이상 관람가였다. 티켓은 VVIP석 14만3000원부터 S석 8만8000원까지 네 등급이었으며 예매는 티켓링크와 NOL 티켓에서 받았다. '고마운 사람에게', '사랑찾아 인생찾아' 등 대표곡과 스토리텔링을 엮은 구성이 예고됐다. 주최는 오름기획, 제작은 좋은콘서트였다.",
       "genres": [
         "트로트",
         "콘서트"
@@ -7326,11 +7326,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-02T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014100",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-kimjanghoon-dasinalda-goyang-20261213",
@@ -7345,7 +7345,7 @@
       ],
       "developer": "김장훈",
       "publisher": "오름기획",
-      "description": "김장훈의 전국투어 원맨쇼 '김장훈, 다시 날다' 고양 공연이 12월 13일 오후 5시 고양어울림누리 어울림극장에서 열린다. 12월 5일 서울 잠실학생체육관 공연에 이어지는 투어 일정이다. 인터미션 없이 120분간 진행되며 만 7세 이상 관람할 수 있다. 티켓은 R석 7만7000원·S석 6만6000원이고 청소년은 2만원으로 할인된다. 노래와 함께 웃음과 이야기를 섞는 그의 쇼 형식 무대가 예고됐다. 주최는 오름기획과 굿초이스, 제작은 좋은콘서트와 FX솔루션이다.",
+      "description": "김장훈의 전국투어 원맨쇼 '김장훈, 다시 날다' 고양 공연이 12월 13일 오후 5시 고양어울림누리 어울림극장 무대로 편성됐다. 12월 5일 서울 잠실학생체육관 공연에 이어지는 투어 일정이었다. 인터미션 없이 120분 구성이었고 만 7세 이상 관람가였다. 티켓은 R석 7만7000원·S석 6만6000원이었고 청소년은 2만원으로 할인됐다. 노래와 함께 웃음과 이야기를 섞는 그의 쇼 형식 무대가 예고됐다. 주최는 오름기획과 굿초이스, 제작은 좋은콘서트와 FX솔루션이었다.",
       "genres": [
         "록",
         "콘서트"
@@ -7356,11 +7356,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-02T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014108",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-yuhki-kuramoto-peacefully-gimhae-20261215",
@@ -7375,7 +7375,7 @@
       ],
       "developer": "유키 구라모토(Yuhki Kuramoto)",
       "publisher": null,
-      "description": "일본 뉴에이지 피아니스트 유키 구라모토의 내한 투어 'Peacefully' 김해 공연이 12월 15일 오후 7시 30분 김해문화의전당 마루홀에서 열린다. 인터미션 15분을 포함해 100분간 진행되고 만 7세 이상 관람할 수 있다. 티켓은 R석 9만원부터 C석 5만원까지 다섯 등급으로 나뉘며 장애인과 국가유공자에게 20% 할인이 적용된다. 일반 예매는 10월 1일 오전 10시 NOL 티켓에서 시작됐다. 이듬날 대구 공연이 이어진다.",
+      "description": "일본 뉴에이지 피아니스트 유키 구라모토의 내한 투어 'Peacefully' 김해 공연이 12월 15일 오후 7시 30분 김해문화의전당 마루홀 일정으로 잡혔다. 인터미션 15분을 포함해 100분으로 안내됐고 만 7세 이상 관람가였다. 티켓은 R석 9만원부터 C석 5만원까지 다섯 등급으로 나뉘었으며 장애인과 국가유공자에게 20% 할인이 적용됐다. 일반 예매는 10월 1일 오전 10시 NOL 티켓에서 시작됐다. 이튿날에는 대구 공연이 잡혀 있었다.",
       "genres": [
         "뉴에이지",
         "피아노",
@@ -7387,11 +7387,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-01T10:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014068",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-yuhki-kuramoto-peacefully-daegu-20261216",
@@ -7406,7 +7406,7 @@
       ],
       "developer": "유키 구라모토(Yuhki Kuramoto)",
       "publisher": null,
-      "description": "일본 뉴에이지 피아니스트 유키 구라모토의 내한 투어 'Peacefully' 대구 공연이 12월 16일 오후 7시 30분 경산 영남대학교 천마아트센터 그랜드홀에서 열린다. 하루 전 김해 공연에 이어지는 일정이다. 인터미션 15분을 포함해 100분간 진행되며 만 7세 이상 관람할 수 있다. 티켓은 R석 9만원부터 C석 5만원까지 다섯 등급이고 장애인·국가유공자 20% 할인이 있다. 일반 예매는 10월 1일 오전 10시 NOL 티켓에서 열렸다.",
+      "description": "일본 뉴에이지 피아니스트 유키 구라모토의 내한 투어 'Peacefully' 대구 공연이 12월 16일 오후 7시 30분 경산 영남대학교 천마아트센터 그랜드홀에서 선보이는 일정으로 공지됐다. 하루 전 김해 공연에 이어지는 일정이었다. 인터미션 15분을 포함해 100분 구성에 만 7세 이상 관람가였다. 티켓은 R석 9만원부터 C석 5만원까지 다섯 등급이었고 장애인·국가유공자 20% 할인이 있었다. 일반 예매는 10월 1일 오전 10시 NOL 티켓에서 열렸다.",
       "genres": [
         "뉴에이지",
         "피아노",
@@ -7418,11 +7418,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-01T10:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26013986",
-      "updated_at": "2026-11-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-paul-gilbert-wroc-world-tour-seoul-20261018",
@@ -8594,7 +8594,7 @@
       ],
       "developer": "이승윤",
       "publisher": null,
-      "description": "싱어송라이터 이승윤이 12월 11일부터 13일까지 사흘간 고양 킨텍스 제2전시장 10홀에서 연말 단독 콘서트 '0'을 연다. 시작 시각은 11일(금) 오후 7시 30분, 12일(토) 오후 6시, 13일(일) 오후 5시다. 티켓은 NOL 티켓에서 10월 30일 오후 7시에 열렸고, 예매가 시작되자마자 NOL 콘서트 랭킹 1위에 올랐다. 올해 진행한 클럽 투어를 마친 뒤 이어지는 대형 공연으로, 한 해를 정리하는 무대가 될 전망이다.",
+      "description": "싱어송라이터 이승윤이 12월 11일부터 13일까지 사흘간 고양 킨텍스 제2전시장 10홀에서 연말 단독 콘서트 '0' 일정을 잡았다. 시작 시각은 11일(금) 오후 7시 30분, 12일(토) 오후 6시, 13일(일) 오후 5시였다. 티켓은 NOL 티켓에서 10월 30일 오후 7시에 열렸고, 예매가 시작되자마자 NOL 콘서트 랭킹 1위에 올랐다. 올해 진행한 클럽 투어를 마친 뒤 이어지는 대형 공연으로, 한 해를 정리하는 무대로 소개됐다.",
       "genres": [
         "밴드",
         "싱어송라이터",
@@ -8606,11 +8606,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-30T19:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26015138",
-      "updated_at": "2026-12-11"
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-byunjinsub-time-machine-seoul-encore-20261219",
@@ -8721,7 +8721,7 @@
       ],
       "developer": "터치드(TOUCHED)",
       "publisher": "엠피엠지뮤직",
-      "description": "밴드 터치드(TOUCHED)가 매년 겨울 이어온 브랜드 공연 'HIGHLIGHT'의 다섯 번째 시리즈를 2027년 1월 23일(토) 오후 6시, 24일(일) 오후 5시 고려대학교 화정체육관에서 연다. 10월 그랜드 민트 페스티벌 2026 무대 말미에 처음 발표한 공연으로, 첫 정규앨범 '극야'를 바탕으로 한 새 레퍼토리가 예고됐다. 1층 스탠딩·2층 지정석으로 운영되며 R석 14만3000원·S석 13만2000원·A석 12만1000원, 관람 시간 130분, 초등학생 이상 관람가다. 티켓은 11월 10일 오후 7시 멜론티켓에서 열린다.",
+      "description": "밴드 터치드(TOUCHED)가 매년 겨울 이어온 브랜드 공연 'HIGHLIGHT'의 다섯 번째 시리즈를 2027년 1월 23일(토) 오후 6시, 24일(일) 오후 5시 고려대학교 화정체육관에서 연다. 10월 그랜드 민트 페스티벌 2026 무대 말미에 처음 발표한 공연으로, 첫 정규앨범 '극야'를 바탕으로 한 새 레퍼토리가 예고됐다. 1층 스탠딩·2층 지정석으로 운영되며 R석 14만3000원·S석 13만2000원·A석 12만1000원, 관람 시간 130분, 초등학생 이상 관람가다. 티켓은 11월 10일 오후 7시 멜론티켓과 NOL 티켓에서 열렸다.",
       "genres": [
         "밴드",
         "록",
@@ -8734,8 +8734,8 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-10T19:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13211",
-      "updated_at": "2026-11-09",
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016043",
+      "updated_at": "2026-12-18",
       "related_locale_ids": {
         "en": "en-touched-highlight-v-seoul-20270123"
       }
@@ -8829,7 +8829,7 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-03T19:00:00+09:00",
       "general_sale_end_datetime": null,
-      "updated_at": "2026-11-09"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-kenshi-yonezu-ghost-world-tour-incheon-20270114",
@@ -8861,7 +8861,7 @@
       "related_locale_ids": {
         "en": "en-kenshi-yonezu-ghost-world-tour-incheon-20270114"
       },
-      "updated_at": "2026-11-12"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "ko-beabadoobee-powerlines-tour-seoul-20270323",
@@ -9057,8 +9057,8 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-18T20:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-11-19",
+      "general_sale_url": "https://ticket.yes24.com/Perf/61207",
+      "updated_at": "2026-12-18",
       "id": "ko-2am-again-today-paju-20261226",
       "name": "2026 2am 콘서트 '다시, 오늘'",
       "release_date": "2026-12-26",
@@ -9069,13 +9069,13 @@
       ],
       "developer": "2am",
       "publisher": null,
-      "description": "조권·이창민·임슬옹·정진운 네 멤버의 2am이 완전체로 12월 26일(토) 오후 6시와 27일(일) 오후 5시 경기 파주 성신여자대학교 운정그린캠퍼스 대강당에서 단독 콘서트 '다시, 오늘'을 연다. 지난 6월 서울 공연 '오늘, 2am'의 흐름을 잇는 무대로, '이 노래', '죽어도 못 보내' 등 히트곡을 중심으로 꾸민다. 티켓은 11월 18일(수) 오후 8시 예스24 티켓에서 단독으로 열렸다.",
+      "description": "조권·이창민·임슬옹·정진운 네 멤버의 2am이 완전체로 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 강북구 성신여자대학교 운정그린캠퍼스 대강당에서 단독 콘서트 '다시, 오늘'을 연다. 지난 6월 서울 공연 '오늘, 2am'의 흐름을 잇는 무대로, '이 노래', '죽어도 못 보내' 등 히트곡을 중심으로 꾸민다. 티켓은 11월 18일(수) 오후 8시 예스24 티켓에서 단독으로 열렸다. VIP석 15만4000원·R석 13만2000원이며 공연 시간은 120분이다.",
       "genres": [
         "발라드",
         "K-pop",
         "콘서트"
       ],
-      "image_url": null,
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61207.jpg",
       "source_url": "https://isplus.com/article/view/isp202611160050"
     },
     {
@@ -9085,27 +9085,27 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
-      "general_sale_datetime": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-16T20:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-11-19",
+      "general_sale_url": "https://ticket.yes24.com/Perf/61127",
+      "updated_at": "2026-12-18",
       "id": "ko-forestella-beyond-edge-of-light-goyang-20261224",
       "name": "2026-27 FORESTELLA CONCERT [BEYOND : EDGE OF LIGHT] 고양",
       "release_date": "2026-12-24",
-      "release_time": null,
+      "release_time": "19:30",
       "category": "concert_tour",
       "platforms": [
         "킨텍스(제2전시장 9B홀)"
       ],
       "developer": "포레스텔라(Forestella)",
       "publisher": null,
-      "description": "크로스오버 그룹 포레스텔라가 12월 24일과 25일 경기 고양 킨텍스 제2전시장 9B홀에서 연말 콘서트 'BEYOND : EDGE OF LIGHT'를 2회 연다. 정규 4집 'THE LEGACY' 전국 투어 'THE LEGACY: SYMPHONY'를 마무리한 뒤 여는 크리스마스 공연으로, 포스터에는 'AND THE FINAL CONCERT'라는 문구가 들어갔다. 일정은 11월 5일 공식 SNS로 공개됐고, 이어 2027년 1월부터 북미 투어 'BEYOND : ACROSS THE HORIZON'이 이어진다.",
+      "description": "크로스오버 그룹 포레스텔라가 12월 24일(목) 오후 7시 30분과 25일(금) 오후 6시 경기 고양 킨텍스 제2전시장 9B홀에서 연말 콘서트 'BEYOND : EDGE OF LIGHT'를 2회 연다. 정규 4집 'THE LEGACY' 전국 투어 'THE LEGACY: SYMPHONY'를 마무리한 뒤 여는 크리스마스 공연으로, 포스터에는 'AND THE FINAL CONCERT'라는 문구가 들어갔다. 일정은 11월 5일 공식 SNS로 공개됐고, 이어 2027년 1월부터 북미 투어 'BEYOND : ACROSS THE HORIZON'이 이어진다. 티켓은 11월 16일 오후 8시 예스24 티켓 단독으로 열렸고 12월 14일 A석 일부가 추가로 풀렸다. R석 15만4000원·S석 14만3000원·A석 13만2000원, 인터미션 포함 150분, 8세 이상 관람가다.",
       "genres": [
         "크로스오버",
         "콘서트"
       ],
-      "image_url": null,
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261113/20261113-61127.jpg",
       "source_url": "https://enews.imbc.com/News/ViewAmp/523808"
     },
     {
