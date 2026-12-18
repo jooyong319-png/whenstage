@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-18",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -8424,9 +8424,9 @@
         "Jazz",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Korean_band_wave_to_earth_at_Irving_Plaza_in_New_York_City_in_2023.jpg/500px-Korean_band_wave_to_earth_at_Irving_Plaza_in_New_York_City_in_2023.jpg",
       "source_url": "https://www.allkpop.com/article/2026/09/wave-to-earth-to-close-the-pieces-tour-with-two-seoul-concerts-in-december",
-      "updated_at": "2026-12-14",
+      "updated_at": "2026-12-18",
       "presale": false,
       "general_sale": false,
       "related_locale_ids": {
@@ -8640,13 +8640,13 @@
         "Indie Rock",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Lord_Huron.jpg/500px-Lord_Huron.jpg",
       "source_url": "https://consequence.net/2026/08/lord-huron-announce-23-nights-at-the-broken-bottle-traveling-residency-tour/",
       "presale": false,
       "general_sale": true,
       "general_sale_datetime": "2026-08-07T10:00:00-07:00",
       "general_sale_url": "https://www.ticketmaster.com/lord-huron-tickets/artist/1486841",
-      "updated_at": "2026-10-23"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "en-fujii-kaze-prema-world-tour-seoul-20270109",
@@ -8667,9 +8667,9 @@
         "Pop",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Fujii_Kaze_performing_during_Best_Of_Fujii_Kaze_2020-2024_Asia_Tour_in_Axiata_Arena_Kuala_Lumpur_%28cropped%29_%282%29.jpg/500px-Fujii_Kaze_performing_during_Best_Of_Fujii_Kaze_2020-2024_Asia_Tour_in_Axiata_Arena_Kuala_Lumpur_%28cropped%29_%282%29.jpg",
       "source_url": "https://hehn.fujiikaze.com/pwt/en/",
-      "updated_at": "2026-09-29",
+      "updated_at": "2026-12-18",
       "general_sale": true,
       "general_sale_datetime": "2026-06-17T19:00:00+09:00",
       "related_locale_ids": {
@@ -8695,13 +8695,13 @@
         "Indie Rock",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Lord_Huron.jpg/500px-Lord_Huron.jpg",
       "source_url": "https://consequence.net/2026/08/lord-huron-announce-23-nights-at-the-broken-bottle-traveling-residency-tour/",
       "presale": false,
       "general_sale": true,
       "general_sale_datetime": "2026-08-07T10:00:00-07:00",
       "general_sale_url": "https://www.ticketmaster.com/lord-huron-tickets/artist/1486841",
-      "updated_at": "2026-10-23"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "en-70000-tons-of-metal-2027-20270114",
@@ -11247,13 +11247,13 @@
       "presale_datetime": "2026-12-17T20:00:00+09:00",
       "presale_end_datetime": "2026-12-17T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-18T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
       "related_locale_ids": {
         "ko": "ko-ive-show-what-i-am-encore-seoul-20270129"
       },
-      "updated_at": "2026-11-24"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "en-byeon-woo-seok-secret-library-encore-seoul-20261230",
@@ -11436,11 +11436,11 @@
         "K-Pop",
         "Concert"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/AKMU_Marie_Claire_Korea_2021.jpg/500px-AKMU_Marie_Claire_Korea_2021.jpg",
       "source_url": "https://sports.khan.co.kr/en/article/202611051510007",
       "presale": false,
       "general_sale": false,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-18"
     },
     {
       "release_date_approx": false,
@@ -11480,7 +11480,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-18",
       "id": "en-rescene-notes-blooming-seoul-20270219",
       "name": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
       "release_date": "2027-02-19",
@@ -11491,7 +11491,7 @@
       ],
       "developer": "RESCENE",
       "publisher": "The Muse Entertainment, Coupang Play",
-      "description": "RESCENE stage their first solo concert, NOTES : BLOOMING, over three days at Olympic Hall in Seoul's Olympic Park from February 19 to 21, 2027, co-hosted by their agency The Muse Entertainment and Coupang Play. Tickets are sold only in the Coupang Play mobile app, and both rounds require a Coupang WOW membership; no separate global sale was announced. Members of the REMINE fan club who completed the pre-survey get a presale on December 10 at 8 p.m. KST, and general sale for all WOW members opens December 11 at 8 p.m. KST. The limit is two tickets per show, and entry uses non-transferable wristbands issued after an ID check.",
+      "description": "RESCENE stage their first solo concert, NOTES : BLOOMING, over three days at Olympic Hall in Seoul's Olympic Park from February 19 to 21, 2027, co-hosted by their agency The Muse Entertainment and Coupang Play. Tickets are sold only in the Coupang Play mobile app, and both rounds require a Coupang WOW membership; no separate global sale was announced. Members of the REMINE fan club who completed the pre-survey had a presale on December 10 at 8 p.m. KST, and general sale for all WOW members opened December 11 at 8 p.m. KST. The limit is two tickets per show, and entry uses non-transferable wristbands issued after an ID check.",
       "genres": [
         "K-Pop",
         "Concert"
@@ -11501,7 +11501,7 @@
       "presale": false,
       "presale_datetime": "2026-12-10T20:00:00+09:00",
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-11T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
@@ -11616,7 +11616,7 @@
       ],
       "developer": "Goddess of Victory: NIKKE",
       "publisher": "LIVET",
-      "description": "The third orchestral concert for the mobile game Goddess of Victory: NIKKE comes to Aram Theater at Goyang Aram Nuri, northwest of Seoul, with three performances: March 20, 2027 at 7pm and March 21 at 2pm and 6pm KST. Tickets go on sale on Melon Ticket on December 15, 2026 at 8pm KST, first come first served, at 143,000 won for S seats and 132,000 won for A seats. Every buyer receives a goods set with an in-game reward code. Ages 8 and up.",
+      "description": "The third orchestral concert for the mobile game Goddess of Victory: NIKKE comes to Aram Theater at Goyang Aram Nuri, northwest of Seoul, with three performances: March 20, 2027 at 7pm and March 21 at 2pm and 6pm KST. Tickets went on sale on Melon Ticket on December 15, 2026 at 8pm KST, first come first served, at 143,000 won for S seats and 132,000 won for A seats. Every buyer receives a goods set with an in-game reward code. Ages 8 and up.",
       "genres": [
         "Game Music",
         "Orchestra",
@@ -11626,13 +11626,13 @@
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
       "presale": false,
       "presale_datetime": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-15T20:00:00+09:00",
-      "general_sale_url": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
       "related_locale_ids": {
         "ko": "ko-nikke-orchestral-concert-echoes-of-eternity-goyang-20270320"
       },
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "en-hololive-our-new-symphony-seoul-20270123",
@@ -11657,13 +11657,13 @@
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
       "presale": false,
       "presale_datetime": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-18T18:00:00+09:00",
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
       "related_locale_ids": {
         "ko": "ko-hololive-our-new-symphony-seoul-20270123"
       },
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "en-attack-on-titan-symphony-from-paradis-seoul-20270312",
@@ -11691,7 +11691,554 @@
       "general_sale": true,
       "general_sale_datetime": "2026-11-23T13:00:00+09:00",
       "general_sale_url": "https://world.nol.com/en/ticket/products/26016420",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-18",
+      "related_locale_ids": {
+        "ko": "ko-attack-on-titan-symphony-from-paradis-seoul-20270312"
+      }
+    },
+    {
+      "id": "en-zerobaseone-into-the-v-seoul-20270205",
+      "name": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] in Seoul",
+      "release_date": "2027-02-05",
+      "release_time": "19:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Korea University, Seoul(Hwajung Gymnasium)"
+      ],
+      "developer": "ZEROBASEONE",
+      "publisher": "CJ ENM, WAKEONE",
+      "description": "ZEROBASEONE, now a five-member group, open their INTO THE V world tour with three Seoul shows: February 5, 2027 at 7:30pm, then February 6 and 7 at 5pm KST. The ZEROSE fan club presale runs December 29 from 8pm to 11:59pm KST on both the Korean and global Melon Ticket pages, and general sale opens December 30 at 8pm. To join the presale, 4th-term ZEROSE members must finish the Plus Chat survey by December 21 and verify on Melon Ticket from December 23 at 2pm. Verify on the global page if you plan to buy there; it takes only cards issued outside Korea. VIP seats with soundcheck are 198,000 won, general seats 154,000.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121418214988aca11d-556c-48ab-84c2-1b7fd6952259.jpg",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
+      "presale": true,
+      "presale_datetime": "2026-12-29T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-29T23:59:00+09:00",
+      "presale_url": "https://tkglobal.melon.com/",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://tkglobal.melon.com/",
+      "related_locale_ids": {
+        "ko": "ko-zerobaseone-into-the-v-seoul-20270205"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-taeyong-ty-track-2-pajang-seoul-20270220",
+      "name": "2027 TAEYONG CONCERT <TY TRACK II - PA:JANG> in Seoul",
+      "release_date": "2027-02-20",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Ticketlink Live Arena)"
+      ],
+      "developer": "TAEYONG",
+      "publisher": "SM Entertainment",
+      "description": "NCT's TAEYONG starts his nine-show Asia tour at Ticketlink Live Arena in Olympic Park on February 20, 2027 at 6pm and February 21 at 5pm KST. Ticketlink sells the Seoul dates in three rounds: the Korean-page fan club presale on December 21 at 8pm KST, a separate global-page presale on December 22, and general sale on December 23. KpopStarz, citing the official notice, puts the last two at 8pm KST as well, and says global membership verification stays open until the end of December 22. VIP tickets are 220,000 won and general tickets 165,000, with a limit of two per show.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/20231006_Taeyong_%28NCT%29.jpg/500px-20231006_Taeyong_%28NCT%29.jpg",
+      "source_url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
+      "presale": true,
+      "presale_datetime": "2026-12-21T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-kc-kollective-seoul-20270123",
+      "name": "KOLLECTIVE, SEOUL 2027",
+      "release_date": "2027-01-23",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "KC",
+      "publisher": "KC, CREAMLIVE UNITED",
+      "description": "Hip-hop label KC, home to Sik-K, HAON, JMIN and NOWIMYOUNG, stages its second Seoul label concert at Olympic Hall on January 23 and 24, 2027, both at 5pm KST. The first, at Jangchung Arena in December 2025, sold out in about ten seconds. Tickets open December 21 at 8pm KST, only on Melon Ticket, with no presale listed: standing 140,000 won, reserved seats 120,000, up to four per person per show. The notice includes an English section. You must be at least 14, and underage ticket holders are turned away without a refund.",
+      "genres": [
+        "K-Hip-Hop",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261214163820a762b862-2701-42ee-9230-36ef3d5fe21a.jpg",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-21T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
+      "related_locale_ids": {
+        "ko": "ko-kc-kollective-seoul-20270123"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-lee-chaeyeon-levitate-seoul-20270116",
+      "name": "2027 LEE CHAEYEON 1ST CONCERT <LEVITATE>",
+      "release_date": "2027-01-16",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "YES24 Live Hall, Seoul"
+      ],
+      "developer": "LEE CHAEYEON",
+      "publisher": "DAYONE DREAM, SET THE STAGE",
+      "description": "Former IZ*ONE member LEE CHAEYEON headlines her first solo concert at YES24 Live Hall in Seoul on January 16, 2027 at 6pm and January 17 at 5pm KST. General sale opens December 18 at 8pm KST on YES24 Ticket, after a fan club presale that began December 16. The English YES24 site has its own listing: overseas buyers need passport verification and a Visa, Mastercard or JCB card issued outside Korea, or PayPal. Tickets are mobile only. Prices are VIP 187,000 won, R 154,000 and S 143,000, up to four per show, ages 8 and up.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61587.jpg",
+      "source_url": "https://ticket.yes24.com/English/Perf/61587",
+      "presale": false,
+      "presale_datetime": "2026-12-16T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-17T23:59:00+09:00",
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.yes24.com/English/Perf/61587",
+      "related_locale_ids": {
+        "ko": "ko-leechaeyeon-levitate-seoul-20270116"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-younghoon-not-goodbye-good-night-seoul-20270116",
+      "name": "2027 YOUNGHOON FANMEETING <NOT GOODBYE, GOOD Night> in Seoul",
+      "release_date": "2027-01-16",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "Blue Square, Seoul(Woori WON Banking Hall)"
+      ],
+      "developer": "YOUNGHOON",
+      "publisher": "Namoo Actors",
+      "description": "THE BOYZ member YOUNGHOON meets fans at Blue Square in Seoul's Hannam-dong on January 16, 2027 at 7pm KST. The Seoul date comes last in a three-country run, after Japan on January 6 and China on January 9. The title plays on the Korean word for night, bam: time apart should feel as short as one night's sleep. Tickets open December 18 at 7pm KST on NOL. Announcements name no separate global sale time, so check NOL's international site before the opening.",
+      "genres": [
+        "K-Pop",
+        "Fan Meeting"
+      ],
+      "image_url": null,
+      "source_url": "https://global.topstarnews.net/en/articleView.html?idxno=16298629",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-younghoon-not-goodbye-good-bam-seoul-20270116"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-ahn-hyo-seop-in-orbit-seoul-20270130",
+      "name": "2027 AHN HYO SEOP FANMEETING <In Orbit> in Seoul",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "Sejong University, Seoul(Daeyang Hall)"
+      ],
+      "developer": "Ahn Hyo-seop",
+      "publisher": "THE PRESENT COMPANY",
+      "description": "Actor Ahn Hyo-seop holds his first Seoul fan meeting in more than two years at Sejong University's Daeyang Hall on January 30, 2027 at 6pm KST. He suggested the subtitle himself, 'Different worlds, one orbit,' and plans live songs alongside the talk segments. Tickets open December 23 at 8pm KST on Melon Ticket, at the same moment on the Korean and global pages, and no presale is listed. Every seat costs 99,000 won, with a limit of two per person. The event runs about 100 minutes, for ages 8 and up.",
+      "genres": [
+        "Fan Meeting",
+        "Actor"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261216150857b6201d47-fff7-45b4-a087-dbc6354ac37a.jpg",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13517",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-23T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://tkglobal.melon.com/",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-jeonghan-joshua-journey-into-dreaming-busan-20270130",
+      "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - Busan",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "BEXCO, Busan(Exhibition Center 1)"
+      ],
+      "developer": "JEONGHAN X JOSHUA",
+      "publisher": "PLEDIS Entertainment",
+      "description": "SEVENTEEN duo JEONGHAN X JOSHUA return to Korea for two nights at BEXCO in Busan, January 30, 2027 at 6pm and January 31 at 5pm KST, the second-to-last stop before Hong Kong. NOL sells the tickets and lists three rounds, each at 8pm KST: CARAT membership presale on the Korean page December 18, on the global page December 21, and general sale December 23. All seats are 143,000 won, ages 9 and up. Overseas buyers verify with a passport before booking, names must match ID at the door, and tickets are mobile only with no box office sales.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
+      "source_url": "https://world.nol.com/en/ticket/products/26017337",
+      "presale": true,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": "https://world.nol.com/en/ticket/products/26017337",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://world.nol.com/en/ticket/products/26017337",
+      "related_locale_ids": {
+        "ko": "ko-jeonghan-joshua-journey-into-dreaming-busan-20270130"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-alpha-drive-one-allyz-basecamp-seoul-20270117",
+      "name": "ALPHA DRIVE ONE 1ST ANNIVERSARY <ALLYZ BASECAMP>",
+      "release_date": "2027-01-17",
+      "release_time": "14:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "COEX Artium, Seoul(Woori Bank Hall)"
+      ],
+      "developer": "ALPHA DRIVE ONE",
+      "publisher": "WAKEONE",
+      "description": "ALPHA DRIVE ONE mark one year since their January 2026 debut with a campfire-themed fan event at COEX Artium in Gangnam on January 17, 2027, in two sessions at 2pm and 6pm KST. The agency describes it as a homecoming after the group's first fan concert tour, STAR ROAD. NOL handles the tickets and its schedule shows booking opening December 21 at 7pm KST. The poster reportedly marks the event as membership only, so check your ALLYZ membership status before trying to book. NOL also carries the event on its international site.",
+      "genres": [
+        "K-Pop",
+        "Fan Meeting"
+      ],
+      "image_url": null,
+      "source_url": "https://www.koreaherald.com/article/10963913",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-alphadriveone-allyz-basecamp-seoul-20270117"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-miyeon-this-is-my-scene-fancon-seoul-20270131",
+      "name": "2027 MIYEON FAN-CON [this is MY scene]",
+      "release_date": "2027-01-31",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "YES24 Live Hall, Seoul"
+      ],
+      "developer": "MIYEON",
+      "publisher": "CUBE Entertainment",
+      "description": "MIYEON of i-dle spends her birthday on stage: her first solo fan-con, this is MY scene, takes place at YES24 Live Hall in Seoul on January 31, 2027 at 6pm KST. The concept is a film she stars in and directs, completed with fans, and the poster released December 16 shows her seated in a cinema. Cube Entertainment announced the date on December 17 but had not published ticket dates or prices in the reports checked. Details will follow on i-dle's official social accounts.",
+      "genres": [
+        "K-Pop",
+        "Fan Meeting"
+      ],
+      "image_url": null,
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/idles-miyeon-to-hold-first-solo-fan-concert-on-her-birthday/13027795",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-miyeon-this-is-my-scene-seoul-20270131"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-rapbeat-2027-seoul-20270409",
+      "name": "RAPBEAT 2027",
+      "release_date": "2027-04-09",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "festival",
+      "platforms": [
+        "Oil Tank Culture Park, Seoul"
+      ],
+      "developer": null,
+      "publisher": "CULTURE THINK",
+      "description": "Korean hip-hop festival RAPBEAT grows to three days and three stages at Oil Tank Culture Park in Seoul, April 9 to 11, 2027. Jay Park headlines Friday in a set with Sik-K and Lil Moshpit, label KC leads Saturday, and ZICO closes Sunday. Three-day blind tickets are already gone. One-day passes go on sale December 18 at 6pm KST: VIP 199,000 won and first-round tickets 99,000. NOL Ticket, KREAM and KakaoTalk Gift all sell them, and so does Trip.com, which is likely the simplest route from abroad.",
+      "genres": [
+        "Hip-Hop",
+        "Festival"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202612161106007/",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-18T18:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "festival_days": [
+        {
+          "date": "2027-04-09",
+          "lineup": [
+            "Jay Park",
+            "Sik-K",
+            "Lil Moshpit",
+            "Dynamic Duo",
+            "BewhY",
+            "Coogie",
+            "BOBBY",
+            "JOOHONEY",
+            "pH-1",
+            "lIlBOI",
+            "Woodie Gochild",
+            "ASH ISLAND",
+            "BE'O",
+            "CAMO",
+            "UNEDUCATED KID",
+            "Polodared",
+            "Fleeky Bang",
+            "GEMINI",
+            "SINCE",
+            "D.Ark"
+          ]
+        },
+        {
+          "date": "2027-04-10",
+          "lineup": [
+            "KC (Sik-K, HAON, JMIN, NOWIMYOUNG)",
+            "Kid Milli",
+            "OKASHII",
+            "C JAMM",
+            "Black Nut",
+            "Jimmy Paige",
+            "Potty Monkey",
+            "JEW IAN",
+            "KIMMY GONE"
+          ]
+        },
+        {
+          "date": "2027-04-11",
+          "lineup": [
+            "ZICO",
+            "E SENS",
+            "Hukky Shibaseki",
+            "Simon Dominic",
+            "Loopy",
+            "nafla",
+            "JUSTHIS",
+            "Verbal Jint",
+            "Han Yo Han",
+            "NO:EL",
+            "Swings",
+            "NOCHANG",
+            "ZENE THE ZILLA",
+            "Don Malik",
+            "Hash Swan",
+            "Keem Hyo-eun"
+          ]
+        }
+      ],
+      "related_locale_ids": {
+        "ko": "ko-rapbeat-2027-seoul-20270409"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-seoul-jazz-festival-2027-20270521",
+      "name": "The 19th Seoul Jazz Festival 2027",
+      "release_date": "2027-05-21",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "festival",
+      "platforms": [
+        "Olympic Park, Seoul"
+      ],
+      "developer": null,
+      "publisher": "Private Curve",
+      "description": "Seoul Jazz Festival returns to Olympic Park for its 19th edition from May 21 to 23, 2027, using four venues: the 88 Garden, KSPO Dome, Ticketlink Live Arena and the lakeside stage. The lineup is not out yet. First on sale are blind tickets, discounted three-day passes sold before any artist is named; Melon Ticket's notice lists them for December 23 at noon KST. They usually go almost at once. In 2026, regular three-day passes and both weekend day tickets were sold out two months ahead.",
+      "genres": [
+        "Jazz",
+        "Pop",
+        "Festival"
+      ],
+      "image_url": null,
+      "source_url": "https://www.koreajoongangdaily.com/lifestyle/seoul-jazz-festival-to-return-for-19th-edition-in-may-2027/13023823",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-seoul-jazz-festival-2027-20270521"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-taeyeon-fly-seoul-20270115",
+      "name": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "release_date": "2027-01-15",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "TAEYEON",
+      "publisher": "SM Entertainment",
+      "description": "TAEYEON of Girls' Generation opens her Asia tour for the album Unspecial with three nights at KSPO Dome: January 15, 2027 at 7pm, then January 16 and 17 at 5pm KST. Fan club presales on December 1 and 2 took every seat, restricted-view included. Organizers then released rows held back to check sightlines near the handrails, ending with a general sale on December 17 at 8pm KST on Melon Ticket's Korean and global pages. All seats are 165,000 won. Anyone still looking should watch the global page for cancelled tickets.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/250307_Taeyeon_%40_-The_Tense-_in_Seoul_Day_1_%2854371295597%29_%28cropped%29.jpg/500px-250307_Taeyeon_%40_-The_Tense-_in_Seoul_Day_1_%2854371295597%29_%28cropped%29.jpg",
+      "source_url": "https://www.kpopstarz.com/articles/323579/20261214/taeyeon-additional-seats-january-seoul-concerts.htm",
+      "presale": false,
+      "presale_datetime": "2026-12-02T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-02T23:59:00+09:00",
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-17T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://tkglobal.melon.com/",
+      "related_locale_ids": {
+        "ko": "ko-taeyeon-fly-seoul-20270115"
+      },
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-ateez-zero-to-all-incheon-20270122",
+      "name": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] in Incheon",
+      "release_date": "2027-01-22",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Inspire Arena, Incheon"
+      ],
+      "developer": "ATEEZ",
+      "publisher": "KQ Entertainment",
+      "description": "ATEEZ launch the ZERO TO ALL world tour with three nights near Incheon Airport: January 22, 2027 at 7pm, January 23 at 5pm and January 24 at 4pm KST. The building is now called NAVER Arena at INSPIRE, so tickets and maps may show either name. NOL was the only official seller, and all three dates sold out when general sale opened on December 8 at 8pm KST. General seats cost 165,000 won and Sailor Seats, which include soundcheck, 209,000. Japan, Europe and the Americas come next.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/ATEEZ_in_August_2024_%28cropped%29.jpg/500px-ATEEZ_in_August_2024_%28cropped%29.jpg",
+      "source_url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
+      "presale": false,
+      "presale_datetime": "2026-12-07T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-07T23:59:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-08T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-katseye-wildworld-tour-seoul-20270204",
+      "name": "KATSEYE: THE WILDWORLD TOUR in Seoul",
+      "release_date": "2027-02-04",
+      "release_time": "20:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "KATSEYE",
+      "publisher": "Live Nation Korea",
+      "description": "KATSEYE play their first headline concert in Korea at KSPO Dome on Thursday, February 4, 2027 at 8pm KST, between Hong Kong and Cebu on the tour's Asian leg. Membership and artist-code presales ran on November 10 and 11, and general sale opened November 12 at noon KST on NOL. Mid-November reports still showed plenty of standing and reserved places unsold. Standing is 165,000 won and reserved seats run from 132,000 to 176,000, up to four per person. Ages 12 and up.",
+      "genres": [
+        "Pop",
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/500px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg",
+      "source_url": "https://nol.yanolja.com/ticket/products/26015604",
+      "presale": false,
+      "presale_datetime": "2026-11-10T12:00:00+09:00",
+      "presale_end_datetime": "2026-11-10T15:00:00+09:00",
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-12T12:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26015604",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-babymonster-choom-encore-seoul-20270507",
+      "name": "BABYMONSTER WORLD TOUR [CHOOM] Encore in Seoul",
+      "release_date": "2027-05-07",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "BABYMONSTER",
+      "publisher": "YG Entertainment",
+      "description": "BABYMONSTER finish the CHOOM world tour where it began, with three encore nights in Seoul from May 7 to 9, 2027. This time the venue is KSPO Dome, a step up from Jamsil Indoor Stadium, which hosted the June 2026 opening shows. YG Entertainment announced the dates on December 3 together with new Latin American and European stops, bringing the tour to 43 concerts in 26 cities. Show times, prices and ticket dates for Seoul had not been announced in the reports checked.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/BabyMonster_Promoting_drip_on_2024112.png/500px-BabyMonster_Promoting_drip_on_2024112.png",
+      "source_url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-18"
     }
   ]
 }
