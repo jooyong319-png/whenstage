@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-19",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -6234,7 +6234,7 @@
         "来日公演",
         "アコースティック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dave_Matthews_in_Concert_%2843501212971%29.jpg/500px-Dave_Matthews_in_Concert_%2843501212971%29.jpg",
       "source_url": "https://smash-jpn.com/live/?id=4782",
       "presale": false,
       "general_sale": false,
@@ -6242,7 +6242,7 @@
       "presale_end_datetime": "2026-10-12T23:59:00+09:00",
       "presale_url": "https://eplus.jp/davematthews/",
       "general_sale_datetime": "2026-10-17T10:00:00+09:00",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-19",
       "general_sale_url": "https://w.pia.jp/t/davematthews/"
     },
     {
@@ -6264,7 +6264,7 @@
         "来日公演",
         "アコースティック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dave_Matthews_in_Concert_%2843501212971%29.jpg/500px-Dave_Matthews_in_Concert_%2843501212971%29.jpg",
       "source_url": "https://smash-jpn.com/live/?id=4782",
       "presale": false,
       "general_sale": false,
@@ -6272,7 +6272,7 @@
       "presale_end_datetime": "2026-10-12T23:59:00+09:00",
       "presale_url": "https://eplus.jp/davematthews/",
       "general_sale_datetime": "2026-10-17T10:00:00+09:00",
-      "updated_at": "2026-11-14"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "ja-number-i-no3-nagoya-20270109",
@@ -6321,7 +6321,7 @@
         "来日公演",
         "アコースティック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dave_Matthews_in_Concert_%2843501212971%29.jpg/500px-Dave_Matthews_in_Concert_%2843501212971%29.jpg",
       "source_url": "https://smash-jpn.com/live/?id=4782",
       "presale": false,
       "general_sale": false,
@@ -6329,7 +6329,7 @@
       "presale_end_datetime": "2026-10-12T23:59:00+09:00",
       "presale_url": "https://eplus.jp/davematthews/",
       "general_sale_datetime": "2026-10-17T10:00:00+09:00",
-      "updated_at": "2026-11-14"
+      "updated_at": "2026-12-19"
     },
     {
       "release_time": "17:00",
@@ -6372,7 +6372,7 @@
         "来日公演",
         "アコースティック"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dave_Matthews_in_Concert_%2843501212971%29.jpg/500px-Dave_Matthews_in_Concert_%2843501212971%29.jpg",
       "source_url": "https://smash-jpn.com/live/?id=4782",
       "presale": false,
       "general_sale": false,
@@ -6380,7 +6380,7 @@
       "presale_end_datetime": "2026-10-12T23:59:00+09:00",
       "presale_url": "https://eplus.jp/davematthews/",
       "general_sale_datetime": "2026-10-17T10:00:00+09:00",
-      "updated_at": "2026-11-14"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "ja-jeff-parker-eta-ivtet-bluenote-20270111",
@@ -8086,14 +8086,14 @@
         "インディー",
         "来日公演"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Lemon_Twigs_%E2%80%93_July_2024.png/500px-The_Lemon_Twigs_%E2%80%93_July_2024.png",
       "source_url": "https://www.creativeman.co.jp/event/the-lemon-twigs_2027/",
       "presale": false,
       "presale_datetime": "2026-10-05T15:00:00+09:00",
       "general_sale": true,
       "general_sale_datetime": "2026-10-17T10:00:00+09:00",
       "general_sale_url": "https://w.pia.jp/t/thelemontwigs-t/",
-      "updated_at": "2026-10-17"
+      "updated_at": "2026-12-19"
     },
     {
       "id": "ja-finn-wolfhard-common-side-effects-tokyo-20270209",
@@ -8735,14 +8735,14 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "presale": true,
+      "presale": false,
       "presale_datetime": null,
       "presale_end_datetime": "2026-12-16T23:59:00+09:00",
       "presale_url": "https://eplus.jp/oliviadean/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-19T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/oliviadean/",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-19",
       "id": "ja-olivia-dean-art-of-loving-live-2027-k-arena-20270211",
       "name": "OLIVIA DEAN「The Art of Loving LIVE 2027」Kアリーナ横浜公演",
       "release_date": "2027-02-11",
@@ -9124,10 +9124,10 @@
       "presale_datetime": "2026-12-04T17:00:00+09:00",
       "presale_end_datetime": "2026-12-13T23:59:00+09:00",
       "presale_url": "https://eplus.jp/mogwai/",
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": "2026-12-19T10:00:00+09:00",
       "general_sale_url": "https://eplus.jp/mogwai/",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-19",
       "id": "ja-mogwai-30-tokyo-sgc-hall-ariake-20270326",
       "name": "MOGWAI/30 東京特別公演",
       "release_date": "2027-03-26",
@@ -9615,7 +9615,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-19",
       "developer": "Paul Simon",
       "publisher": "ウドー音楽事務所",
       "genres": [
@@ -9637,15 +9637,15 @@
       ],
       "presale": true,
       "presale_datetime": "2026-12-12T12:00:00+09:00",
-      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-22T18:00:00+09:00",
       "presale_url": "https://www.udo.jp/shows/PaulSimon27",
-      "description": "ソロとしては1991年以来36年ぶりとなるポール・サイモンの来日ツアーが、4月20日（火）・21日（水）の東京国際フォーラム ホールA 2日間で幕を開ける。両日とも開場18:00／開演19:00。S席22,000円・A席21,000円（税込）。ウドー・プレミアムメンバーズ先行（S席・先着、1公演2枚まで）が12月12日12:00から18日18:00まで、ウドー・メンバーズ先行が12月14日12:00から受け付けられ、一般発売は2027年1月23日10:00。主催はJ-WAVE／TOKYO FM、企画・招聘・制作はウドー音楽事務所。未就学児は入場不可。"
+      "description": "ソロとしては1991年以来36年ぶりとなるポール・サイモンの来日ツアーが、4月20日（火）・21日（水）の東京国際フォーラム ホールA 2日間で幕を開ける。両日とも開場18:00／開演19:00。S席22,000円・A席21,000円（税込）。ウドー・プレミアムメンバーズ先行（S席・先着、1公演2枚まで）が12月12日12:00から18日18:00まで、ウドー・メンバーズ先行が12月14日12:00から1月22日18:00まで受け付けられ、一般発売は2027年1月23日10:00。主催はJ-WAVE／TOKYO FM、企画・招聘・制作はウドー音楽事務所。未就学児は入場不可。"
     },
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-19",
       "developer": "Paul Simon",
       "publisher": "ウドー音楽事務所",
       "genres": [
@@ -9656,7 +9656,7 @@
       "image_url": "https://www.udo.jp/media/se2k7TEqxx42fMd3w3LZVNkA7nXrwHHhpXaafBCG.jpg",
       "source_url": "https://www.udo.jp/news/PaulSimon27_announce",
       "general_sale": false,
-      "general_sale_datetime": "2027-01-23T10:00:00+09:00",
+      "general_sale_datetime": null,
       "general_sale_url": "https://www.udo.jp/shows/PaulSimon27",
       "id": "ja-paul-simon-quiet-celebration-japan-2027-hiroshima-20270423",
       "name": "Paul Simon A Quiet Celebration Japan 2027 広島公演",
@@ -9666,13 +9666,13 @@
         "広島上野学園ホール"
       ],
       "presale": false,
-      "description": "ポール・サイモン36年ぶりのソロ来日ツアーで唯一の中国地方公演が、4月23日（金）に広島上野学園ホールで行われる。開場17:45／開演18:30と、東京・大阪より30分早いスタート。料金はS席22,000円・A席21,000円（税込）。ほかの都市と異なり、ウドー・プレミアムメンバーズおよびウドー・メンバーズの先行受付は実施されず、2027年1月23日10:00の一般発売から販売が始まる。問い合わせ先は夢番地。未就学児の入場は不可。"
+      "description": "ポール・サイモン36年ぶりのソロ来日ツアーで唯一の中国地方公演が、4月23日（金）に広島上野学園ホールで行われる。開場17:45／開演18:30と、東京・大阪より30分早いスタート。料金はS席22,000円・A席21,000円（税込）。ほかの都市と異なり、ウドー・プレミアムメンバーズおよびウドー・メンバーズの先行受付は実施されず、一般発売から販売が始まる。発売日は、12月の発表時に全公演共通で1月23日10:00と報じられたが、ウドーの公演ページは広島公演のみ1月30日10:00と案内しているため、購入前に公式ページで確認したい。問い合わせ先は夢番地。未就学児の入場は不可。"
     },
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-19",
       "developer": "Paul Simon",
       "publisher": "ウドー音楽事務所",
       "genres": [
@@ -9694,15 +9694,15 @@
       ],
       "presale": true,
       "presale_datetime": "2026-12-12T12:00:00+09:00",
-      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-22T18:00:00+09:00",
       "presale_url": "https://www.udo.jp/shows/PaulSimon27",
-      "description": "ポール・サイモンの来日ツアー〈A Quiet Celebration Japan 2027〉関西公演は、4月26日（月）に中之島のフェスティバルホールで一夜限り。開場18:00／開演19:00。主催はFM COCOLO／FM802で、問い合わせはウドー音楽事務所大阪。2023年作『七つの詩篇』の全曲演奏に続き、ソロとサイモン＆ガーファンクル時代の楽曲を新アレンジで聴かせる構成。S席先着のウドー・プレミアムメンバーズ先行は12月12日正午開始、一般発売は2027年1月23日10:00。"
+      "description": "ポール・サイモンの来日ツアー〈A Quiet Celebration Japan 2027〉関西公演は、4月26日（月）に中之島のフェスティバルホールで一夜限り。開場18:00／開演19:00。主催はFM COCOLO／FM802で、問い合わせはウドー音楽事務所大阪。2023年作『七つの詩篇』の全曲演奏に続き、ソロとサイモン＆ガーファンクル時代の楽曲を新アレンジで聴かせる構成。ウドー・プレミアムメンバーズ先行は12月18日に終了し、ウドー・メンバーズ先行（先着）が1月22日18:00まで続く。一般発売は2027年1月23日10:00。"
     },
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-19",
       "developer": "Paul Simon",
       "publisher": "ウドー音楽事務所",
       "genres": [
@@ -9724,7 +9724,7 @@
       ],
       "presale": true,
       "presale_datetime": "2026-12-12T12:00:00+09:00",
-      "presale_end_datetime": "2026-12-18T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-22T18:00:00+09:00",
       "presale_url": "https://www.udo.jp/shows/PaulSimon27",
       "description": "36年ぶりとなるポール・サイモンのソロ来日ツアーの最終公演が、4月28日（水）に福岡サンパレス ホテル＆ホールで開かれる。開場17:45／開演18:30。主催はFM FUKUOKA／LOVE FM、問い合わせはBASE CAMP。ウドーの会員先行（12月12日・14日開始）に加え、福岡だけは主催者電話先行（S席・先着、1人4枚まで）が12月21日12:00から2027年1月22日まで実施される。一般発売は1月23日10:00、S席22,000円・A席21,000円（税込）。"
     },
@@ -9867,7 +9867,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-19",
       "id": "ja-underscores-galleria-osaka-20270215",
       "name": "underscores「GALLERIA」来日公演 大阪",
       "release_date": "2027-02-15",
@@ -9884,8 +9884,8 @@
       ],
       "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
       "source_url": "https://www.creativeman.co.jp/event/underscores27/",
-      "presale": true,
-      "general_sale": false,
+      "presale": false,
+      "general_sale": true,
       "presale_datetime": "2026-12-16T10:00:00+09:00",
       "presale_url": "https://www.creativeman.co.jp/event/underscores27/",
       "general_sale_datetime": "2026-12-19T12:00:00+09:00",
@@ -9896,7 +9896,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-19",
       "id": "ja-underscores-galleria-tokyo-20270216",
       "name": "underscores「GALLERIA」来日公演 東京",
       "release_date": "2027-02-16",
@@ -9913,8 +9913,8 @@
       ],
       "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/12/1300-2.jpg",
       "source_url": "https://www.creativeman.co.jp/event/underscores27/",
-      "presale": true,
-      "general_sale": false,
+      "presale": false,
+      "general_sale": true,
       "presale_datetime": "2026-12-16T10:00:00+09:00",
       "presale_url": "https://www.creativeman.co.jp/event/underscores27/",
       "general_sale_datetime": "2026-12-19T12:00:00+09:00",
@@ -9985,7 +9985,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-19",
       "id": "ja-aska-lock-on-plus-in-arena-20270522",
       "name": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
       "release_date": "2027-05-22",
@@ -10003,7 +10003,7 @@
       "source_url": "https://www.fellows.tokyo/news/detail/787",
       "presale": false,
       "general_sale": false,
-      "description": "ASKAがソロ最大規模となる全国44都市52公演のホールツアー“Lock-on”に続いて開催する東名阪アリーナツアー。2027年5月22日（土）・23日（日）の有明アリーナで始まり、6月5日（土）・6日（日）に愛知・IGアリーナ、6月19日（土）・20日（日）に大阪城ホールを回る。音楽ナタリーの12月10日付記事によると、ファンクラブ1次抽選先行は12月22日まで、一般発売は東京・大阪が2月27日、愛知が3月27日に始まる。開演時刻は公式サイトで未発表。"
+      "description": "ASKAがソロ最大規模となる全国44都市52公演のホールツアー“Lock-on”に続いて開催する東名阪アリーナツアー。2027年5月22日（土）・23日（日）の有明アリーナで始まり、6月5日（土）・6日（日）に愛知・IGアリーナ、6月19日（土）・20日（日）に大阪城ホールを回る。音楽ナタリーの12月10日付記事によると、ファンクラブ1次抽選先行は12月22日23:59まで、ローソンチケットの抽選先行は12月23日10:00から1月4日23:59まで受け付けられ、一般発売は東京・大阪が2月27日、愛知が3月27日に始まる。開演時刻は公式サイトで未発表。"
     },
     {
       "release_date_approx": false,
@@ -10232,6 +10232,483 @@
       "general_sale_end_datetime": "2027-05-15T23:59:00+09:00",
       "general_sale_url": "https://www.t-onkyo.co.jp/ticket/kkspriest2027",
       "description": "東京2公演を終えたKK's Priestがツアーの締めくくりに臨む、5月18日（火）のZepp Namba公演。開場18:00／開演19:00。1階はスタンディング（13,000円）、2階は指定席（15,000円）で、入場時にドリンク代600円が別にかかり、当日券は500円増し。K・K・ダウニングがプロデュースする英国のヘヴィメタル・バンド、TAILGUNNERが同行する。プレイガイドでの一般発売は1月23日10:00から5月15日23:59まで。公演の問い合わせはキョードーインフォメーション。"
+    },
+    {
+      "id": "ja-show-music-core-in-japan-20270313",
+      "name": "2027 SHOW! 音楽中心 in JAPAN",
+      "release_date": "2027-03-13",
+      "release_time": "17:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "festival",
+      "platforms": [
+        "ベルーナドーム"
+      ],
+      "developer": null,
+      "publisher": "WHOOP GLOBAL／WHOOP JAPAN／POCKETDOL STUDIO",
+      "genres": [
+        "K-POP",
+        "フェスティバル"
+      ],
+      "image_url": null,
+      "source_url": "https://kstyle.com/article.ksn?articleNo=2287720",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-26T12:00:00+09:00",
+      "presale_end_datetime": "2027-01-03T23:59:00+09:00",
+      "presale_url": "https://show-musiccore-jp.com/",
+      "description": "韓国MBCの音楽番組「SHOW! 音楽中心」の日本公演が、2027年3月13日（土）・14日（日）に2年ぶりにベルーナドームで開かれる。両日とも開場15:30／開演17:30。第1弾として東方神起のユンホ、TWICEのナヨン、ILLIT、NMIXX、NiziU、WayV、TWSなど17組が発表されたが、出演日の割り振りは未公表。1日券22,000円、2日通し券42,000円。オフィシャル1次先行（抽選）は12月26日12:00から1月3日23:59までticket boardで受け付け、一般販売は2月16日に始まる（開始時刻は未発表）。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-the-music-stadium-2027-20270417",
+      "name": "docomo presents THE MUSIC STADIUM 2027",
+      "release_date": "2027-04-17",
+      "release_time": "17:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "festival",
+      "platforms": [
+        "MUFGスタジアム（国立競技場）"
+      ],
+      "developer": null,
+      "publisher": "NTTドコモ",
+      "genres": [
+        "J-POP",
+        "ロック",
+        "スタジアム公演"
+      ],
+      "image_url": null,
+      "source_url": "https://www.docomo.ne.jp/info/news_release/2026/12/10_00.html",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-11T18:00:00+09:00",
+      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+      "festival_days": [
+        {
+          "date": "2027-04-17",
+          "lineup": [
+            "B'z",
+            "ちゃんみな",
+            "HANA"
+          ]
+        },
+        {
+          "date": "2027-04-18",
+          "lineup": [
+            "B'z",
+            "SUPER BEAVER"
+          ]
+        }
+      ],
+      "description": "NTTドコモ主催の大型ライブイベントの第2回。2027年4月17日（土）・18日（日）にMUFGスタジアム（国立競技場）で行われ、B'zが両日のヘッドライナーを務める。17日はちゃんみなとHANA、18日はSUPER BEAVERが共演。両日とも開場15:30／開演17:30の予定。出演4組のファンクラブ会員先行（抽選）は12月11日18:00から20日23:59までd ticketで受け付け、続いて「ドコモ MAX」契約者向け先行が1月8日18:00から24日23:59まで行われる。一般発売と料金はリリースに記載がない。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-harem-scarem-rise-from-the-wreckage-20270408",
+      "name": "HAREM SCAREM JAPAN TOUR 2027「Rise From The Wreckage」",
+      "release_date": "2027-04-08",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "CLUB CITTA'（川崎）"
+      ],
+      "developer": "HAREM SCAREM",
+      "publisher": "CLUB CITTA'",
+      "genres": [
+        "ハードロック",
+        "来日公演"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HS_Photo25.jpg/500px-HS_Photo25.jpg",
+      "source_url": "https://burrn.online/news/20261204S_04.html",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-13T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-24T23:59:00+09:00",
+      "presale_url": "https://w.pia.jp/t/haremscarem2027/",
+      "general_sale_datetime": "2027-01-16T10:00:00+09:00",
+      "general_sale_url": "https://w.pia.jp/t/haremscarem2027/",
+      "description": "カナダのメロディック・ハード・ロック・バンド、ハーレム・スキャーレムが9年ぶりに来日し、2027年4月8日（木）・9日（金）に川崎のCLUB CITTA'で2公演を行う。両日とも開場18:00／開演19:00。4月2日発売の新作『Rise From The Wreckage』を携えたツアーで、全席指定・前売12,500円（ドリンク代別）。ぴあのオフィシャル先行（抽選）は12月13日12:00から24日23:59まで、ぴあ独占先行とプレイガイド先行を挟み、一般発売は2027年1月16日10:00に始まる。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-exile-akira-budokan-octopia-20270610",
+      "name": "EXILE AKIRA LIVE 2027 in BUDOKAN “URBAN SAVAGE” -OCTOPIA-",
+      "release_date": "2027-06-10",
+      "release_time": "18:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "EXILE AKIRA",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "ダンス＆ボーカル"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Akira_2022_%28cropped%29.jpg/500px-Akira_2022_%28cropped%29.jpg",
+      "source_url": "https://www.ldh-liveschedule.jp/sys/tour/48161/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-18T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-27T23:00:00+09:00",
+      "presale_url": "https://www.ldh-liveschedule.jp/sys/tour/48161/",
+      "description": "EXILE加入20周年を迎えたAKIRAが、ソロとして初めて日本武道館に立つ一夜限りの公演。2027年6月10日（木）、開場17:30／開演18:30。EXILE MATSU、ÜSA、ATSUSHI、TAKAHIRO、DOBERMAN INFINITYがスペシャルゲストとして出演する。全席指定14,300円。EXILEなど3つのファンクラブの先行抽選は12月18日15:00から27日23:00まで受け付け、EXILE TRIBE FC先行、ローソンチケット先行などが続く。一般発売は4月17日（時刻は未発表）。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-japan-jam-2027-20270501",
+      "name": "JAPAN JAM 2027",
+      "release_date": "2027-05-01",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "festival",
+      "platforms": [
+        "蘇我スポーツ公園"
+      ],
+      "developer": null,
+      "publisher": "ロッキング・オン・ジャパン",
+      "genres": [
+        "フェスティバル",
+        "邦ロック",
+        "野外"
+      ],
+      "image_url": null,
+      "source_url": "https://japanjam.jp/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-18T15:00:00+09:00",
+      "presale_end_datetime": "2026-12-21T16:00:00+09:00",
+      "presale_url": "https://japanjam.jp/",
+      "festival_days": [
+        {
+          "date": "2027-05-01",
+          "lineup": [
+            "iLiFE!",
+            "CUTIE STREET",
+            "go!go!vanillas",
+            "コレサワ",
+            "MAZZEL",
+            "マルシィ",
+            "MON7A"
+          ]
+        },
+        {
+          "date": "2027-05-02",
+          "lineup": [
+            "SHANK",
+            "10-FEET",
+            "BEY00000NDS",
+            "Fear, and Loathing in Las Vegas",
+            "BLUE ENCOUNT",
+            "ヤバイTシャツ屋さん"
+          ]
+        },
+        {
+          "date": "2027-05-03",
+          "lineup": [
+            "アイナ・ジ・エンド",
+            "[Alexandros]",
+            "キタニタツヤ",
+            "CLAN QUEEN",
+            "Chevon",
+            "緑黄色社会"
+          ]
+        },
+        {
+          "date": "2027-05-04",
+          "lineup": [
+            "Cloudy",
+            "Sunny Girl",
+            "SIX LOUNGE",
+            "バチカン市国に愛されたい",
+            "04 Limited Sazabys",
+            "My Hair is Bad",
+            "ヤングスキニー"
+          ]
+        }
+      ],
+      "description": "ロッキング・オン・ジャパンがゴールデンウィークに開く野外フェス。2027年は5月1日（土）から4日（火・祝）までの4日間、千葉市蘇我スポーツ公園に4つのステージを設ける。12月17日に第1弾として10-FEET、アイナ・ジ・エンド、緑黄色社会、My Hair is Badら26組と出演日が発表された。第1次抽選先行はシステムの緊急メンテナンスで1日延期され、12月18日15:00から21日16:00まで公式アプリ「Jフェス」だけで受け付ける。第2弾の出演者発表は1月下旬の予定。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-dead-pop-festival-2027-20270410",
+      "name": "SiM presents DEAD POP FESTiVAL 2027",
+      "release_date": "2027-04-10",
+      "release_time": "11:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "festival",
+      "platforms": [
+        "川崎市東扇島東公園（特設会場）"
+      ],
+      "developer": null,
+      "publisher": "SiM",
+      "genres": [
+        "フェスティバル",
+        "ラウドロック",
+        "野外"
+      ],
+      "image_url": null,
+      "source_url": "https://deadpopfest.com/en/about/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-04T18:00:00+09:00",
+      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_url": "https://t.pia.jp/en/pia/event/event.do?eventBundleCd=b2667181",
+      "description": "「壁を壊す」を合言葉にSiMが主催する野外フェス。2027年4月10日（土）・11日（日）に川崎市東扇島東公園の特設会場で開かれ、両日とも開場9:00／開演11:30。第1弾として[Alexandros]、THE ORAL CIGARETTES、HEY-SMITH、Kroi、花冷え。、打首獄門同好会などが発表されたが、日割りはまだ出ていない。オフィシャル3次先行（抽選）は12月4日18:00から20日23:59までぴあで受け付けている。雨天決行、荒天時は中止の場合がある。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-zerobaseone-into-the-v-tokyo-20270312",
+      "name": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN TOKYO",
+      "release_date": "2027-03-12",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "有明アリーナ"
+      ],
+      "developer": "ZEROBASEONE",
+      "publisher": null,
+      "genres": [
+        "K-POP",
+        "ワールドツアー"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Zerobaseone%2C_2026.jpg/500px-Zerobaseone%2C_2026.jpg",
+      "source_url": "https://kstyle.com/article.ksn?articleNo=2287184",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-03T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-21T23:59:00+09:00",
+      "presale_url": "https://cf.zerobaseone.jp/feature/2027zwt_intothev",
+      "description": "ソウルを皮切りに10都市を回るZEROBASEONEのワールドツアー、唯一の日本公演。有明アリーナで3日間行われ、2027年3月12日（金）は開場18:00／開演19:00、13日（土）は開場17:00／開演18:00、14日（日）は開場15:00／開演16:00。指定席14,850円、アップグレードシート24,200円。ZEROSE JAPAN会員の1次先行は12月9日に締め切られ、年・月コースとも申し込める2次先行が12月16日12:00から21日23:59まで受け付けられている。一般発売は未発表。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-marcy-arena-tour-2027-20271102",
+      "name": "マルシィ ARENA TOUR 2027（仮）",
+      "release_date": "2027-11-02",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "大阪城ホール（ほか福岡・東京の全国3都市5公演）"
+      ],
+      "developer": "マルシィ",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "ロック",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://natalie.mu/music/news/703417",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-17T21:00:00+09:00",
+      "presale_end_datetime": "2027-01-04T23:59:00+09:00",
+      "presale_url": "https://marcy-official.com/",
+      "description": "福岡発のロックバンド、マルシィがメジャーデビュー5周年の2027年に行う初のアリーナツアー。11月2日（火）・3日（水・祝）の大阪城ホールで始まり、12月12日（日）に地元のマリンメッセ福岡A館、17日（金）・18日（土）に国立代々木競技場 第一体育館を回る全5公演で、約4万6,000人の動員を見込む。全席指定11,500円。ファンクラブ「Marcy House」年額会員の最速先行は12月17日21:00から2027年1月4日23:59まで。開演時刻は未発表。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-natori-arena-tour-2027-20270811",
+      "name": "なとり ARENA TOUR 2027",
+      "release_date": "2027-08-11",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "日本ガイシホール（クロコくんホール）（ほか福岡・大阪・神奈川の全国4都市6公演）"
+      ],
+      "developer": "なとり",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://www.fashion-press.net/news/154329",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-12-05T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-14T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/natori27/",
+      "description": "「Overdose」で知られるシンガーソングライター、なとりにとって初のアリーナツアー。2027年8月11日（水・祝）の愛知・クロコくんホールを初日に、9月4日（土）・5日（日）マリンメッセ福岡B館、10月21日（木）大阪城ホール、11月20日（土）・21日（日）ぴあアリーナMMの4都市6公演を行う。スタンディング・指定席とも一般9,900円、22歳以下は7,900円。イープラスの最速先行（抽選）は12月14日で締め切られ、次の受付と一般発売は未発表。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-rokudenashi-budokan-senya-20271201",
+      "name": "ロクデナシ 4th Oneman Live「千夜」",
+      "release_date": "2027-12-01",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "ロクデナシ",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "ボカロ系"
+      ],
+      "image_url": null,
+      "source_url": "https://rokudenashi-official.com/news/detail/97109",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-11-22T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T23:59:00+09:00",
+      "presale_url": "https://rokudenashi-official.com/news/detail/97109",
+      "description": "ボーカルのにんじんとボカロPらによる音楽プロジェクト、ロクデナシ初の日本武道館公演。2027年12月1日（水）、開場18:00／開演19:00で、自身最大規模のワンマンとなる。2028年にはソウルと台北で「Eternity」と題した公演が続く。料金は特典グッズ付きS席15,000円、S席12,000円、A席9,000円。ファンクラブの1次先行（抽選）は2026年11月22日20:00から12月13日23:59までで終了しており、以降の受付日程は発表されていない。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-kim-young-kwang-glory-on-osaka-20270220",
+      "name": "2026-27 KIM YOUNG KWANG FANMEETING in OSAKA [GLORY ON]",
+      "release_date": "2027-02-20",
+      "release_time": "16:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "fanmeeting",
+      "platforms": [
+        "東京建物 Brillia HALL 箕面"
+      ],
+      "developer": "キム・ヨングァン",
+      "publisher": null,
+      "genres": [
+        "韓国俳優",
+        "ファンミーティング"
+      ],
+      "image_url": null,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000374.000044784.html",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-24T18:00:00+09:00",
+      "presale_end_datetime": "2027-01-05T23:59:00+09:00",
+      "presale_url": "https://prtimes.jp/main/html/rd/p/000000374.000044784.html",
+      "general_sale_datetime": "2027-01-29T18:00:00+09:00",
+      "general_sale_end_datetime": "2027-02-18T23:59:00+09:00",
+      "general_sale_url": "https://prtimes.jp/main/html/rd/p/000000374.000044784.html",
+      "description": "韓国の俳優キム・ヨングァンが、12月19日の東京公演に続いて大阪で開くファンミーティング。2027年2月20日（土）、箕面市の東京建物 Brillia HALL 箕面で開場15:00／開演16:00。一般チケットはお見送り会付きで14,300円、ファンクラブ限定特典付きは21,000円。ファンクラブ1次先行は12月16日に終了し、2次先行（抽選）が12月24日18:00から1月5日23:59まで、プレイガイド先行（先着）が1月13日18:00から行われる。一般販売は1月29日18:00開始。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-special-after-class-in-japan-osaka-20270226",
+      "name": "Special After Class in Japan -Chapter 2 OSAKA- ～Premium Cast Fan Meeting～",
+      "release_date": "2027-02-26",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "fanmeeting",
+      "platforms": [
+        "オリックス劇場"
+      ],
+      "developer": "キム・ムヨル／イ・ソンミン／チン・ギジュ／ピョ・ジフン",
+      "publisher": "フラウ・インターナショナル",
+      "genres": [
+        "韓国俳優",
+        "ファンミーティング"
+      ],
+      "image_url": null,
+      "source_url": "https://www.frau-inter.co.jp/event/2027/specialafterclass_osaka/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-18T17:00:00+09:00",
+      "presale_end_datetime": "2027-01-05T23:59:00+09:00",
+      "presale_url": "https://shop.koari.net/category/FM/",
+      "description": "Netflixシリーズ『鉄槌教師』で共演したキム・ムヨル、イ・ソンミン、チン・ギジュ、ピョ・ジフン（Block BのP.O）の4人が再びそろうファンミーティング。昼夜とも完売した10月の川崎公演に続く第2弾で、2027年2月26日（金）にオリックス劇場で開場17:00／開演18:00の1回のみ行われる。全席指定14,500円で、終演後は出演者全員によるお見送り会がある。KOARI先行（抽選）は12月18日17:00から1月5日23:59まで、無料の会員登録が必要。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-disturbed-the-sickness-pia-arena-20270519",
+      "name": "Disturbed「The Sickness & the Greatest Hits」",
+      "release_date": "2027-05-19",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "ぴあアリーナMM"
+      ],
+      "developer": "Disturbed",
+      "publisher": "LIVE NATION H.I.P.",
+      "genres": [
+        "ヘヴィメタル",
+        "来日公演"
+      ],
+      "image_url": null,
+      "source_url": "https://www.livenationhip.co.jp/all-events/disturbed-tickets-ae180",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-11-02T10:00:00+09:00",
+      "presale_end_datetime": "2026-12-13T23:59:00+09:00",
+      "presale_url": "https://www.livenationhip.co.jp/all-events/disturbed-tickets-ae180",
+      "description": "シカゴ出身のヘヴィメタル・バンド、ディスターブドが24年ぶりに行う単独来日公演。2027年5月19日（水）にぴあアリーナMMで、開場18:00／開演19:00。2000年のデビュー作『The Sickness』を全曲再現するセットと、代表曲を集めたセットの2部で構成される。特典付きのGOLD席は49,800円、SILVER席は32,800円。11月2日のアーティスト先行から続いた受付は、オフィシャル2次抽選先行が12月13日に終了し、一般発売は未定。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-charlie-puth-gmo-arena-saitama-20270417",
+      "name": "Charlie Puth「Whatever's Clever! World Tour」GMOアリーナさいたま公演",
+      "release_date": "2027-04-17",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "GMOアリーナさいたま"
+      ],
+      "developer": "Charlie Puth",
+      "publisher": "LIVE NATION H.I.P.",
+      "genres": [
+        "来日公演",
+        "ポップ"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Charlie_Puth.jpg/250px-Charlie_Puth.jpg",
+      "source_url": "https://www.livenationhip.co.jp/all-events/charlie-puth-tickets-ae809419",
+      "presale": false,
+      "general_sale": false,
+      "presale_datetime": "2026-11-18T12:00:00+09:00",
+      "presale_end_datetime": "2026-12-04T23:59:00+09:00",
+      "presale_url": "https://www.livenationhip.co.jp/all-events/charlie-puth-tickets-ae809419",
+      "description": "即日完売となった前年10月の横浜公演から半年で実現する、チャーリー・プースの再来日。日本での単独ライブとしては最大の会場となるGMOアリーナさいたまで、2027年4月17日（土）に開場16:00／開演18:00で行われる。A席14,800円、S席18,800円、SS席21,800円のほか、特典付きのSILVER席とGOLD席がある。オフィシャル1次先行は12月4日に終了。主催者の公式ページは2次抽選先行を12月26日12:00から1月5日23:59までと案内している。一般発売は未定で、先行で規定枚数に達すれば行われない。",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "ja-fuji-rock-festival-27-20270723",
+      "name": "FUJI ROCK FESTIVAL '27",
+      "release_date": "2027-07-23",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "festival",
+      "platforms": [
+        "苗場スキー場"
+      ],
+      "developer": null,
+      "publisher": "SMASH",
+      "genres": [
+        "フェスティバル",
+        "ロック",
+        "野外"
+      ],
+      "image_url": null,
+      "source_url": "https://fujirockexpress.net/26/p_5625.html",
+      "presale": false,
+      "general_sale": false,
+      "description": "日本を代表する野外ロックフェスの2027年開催。7月23日（金）・24日（土）・25日（日）の3日間、新潟県湯沢町の苗場スキー場で行われ、1997年の初回から30周年の節目にあたる。日程は2026年大会の最終日となった7月26日、会場の入場ゲートで発表され、公式レポートサイト「FUJIROCK EXPRESS」が伝えた。出演者、チケットの料金と発売日、キャンプサイトや駐車場の受付については、12月19日時点で公式の発表を確認できていない。",
+      "updated_at": "2026-12-19"
     }
   ]
 }
