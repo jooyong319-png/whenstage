@@ -1810,6 +1810,78 @@
         "agency": null,
         "members": null,
         "debut": null
+      },
+      "홀로라이브": {
+        "text": "홀로라이브(hololive)는 일본 커버(COVER)가 운영하는 버추얼 유튜버(VTuber) 소속사이자 브랜드다. 2017년 9월 활동을 시작한 토키노 소라에서 출발해 일본어·영어·인도네시아어권 탤런트로 규모를 넓혔다. 개인 방송과 함께 오리지널 곡 발표, 콘서트 등 음악 활동도 활발하다.",
+        "agency": "커버(COVER)",
+        "members": null,
+        "debut": null
+      },
+      "우리들의 발라드2 TOP6": {
+        "text": "우리들의 발라드2 TOP6는 SBS 발라드 오디션 '우리들의 발라드' 시즌2 결승에 오른 김소연, 박예승, 임바다, 박진서, 김수아, 허채민 6명을 가리킨다. 2026년 12월 14일 생방송 결승에서 김소연이 우승했고 박예승이 2위, 임바다가 3위를 차지했다. 방송이 끝난 뒤에는 전국투어로 관객을 만난다.",
+        "agency": null,
+        "members": "6인",
+        "debut": null
+      },
+      "우마무스메 프리티 더비": {
+        "text": "'우마무스메 프리티 더비'는 사이게임즈(Cygames)가 실제 경주마를 의인화한 캐릭터로 선보인 미디어 믹스다. 육성 시뮬레이션 게임이 2021년 2월 일본에서 출시됐고, 한국에는 2022년 6월 카카오게임즈를 통해 들어왔다. 애니메이션과 만화, 성우가 무대에 서는 라이브 이벤트로도 이어진다.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "KC": {
+        "text": "KC는 래퍼 식케이(Sik-K)가 하이어뮤직을 떠난 뒤 2023년 본격적으로 출범시킨 힙합 레이블이다. 이름은 본명 권민식에서 딴 'Kwon Min Sik's Company'의 약자다. 첫 영입 아티스트인 김하온에 이어 2024년 12월 제이민이 합류했고 나우아임영도 소속돼 있으며, 레이블 콘서트 'KOLLECTIVE'를 열고 있다.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "제로베이스원": {
+        "text": "제로베이스원(ZEROBASEONE)은 Mnet '보이즈 플래닛'으로 결성돼 2023년 7월 10일 미니앨범 'YOUTH IN THE SHADE'로 데뷔한 보이그룹이다. 데뷔작으로 200만 장 넘게 팔며 단숨에 주목받았다. 9인조로 출발했으나 2026년 3월 네 멤버가 계약 만료로 떠난 뒤 김지웅·성한빈·석매튜·김태래·박건욱 5인 체제로 활동한다.",
+        "agency": "웨이크원",
+        "members": "5인조",
+        "debut": "2023.07.10"
+      },
+      "영훈": {
+        "text": "영훈은 2017년 데뷔한 그룹 더보이즈의 멤버이자 배우다. 웹드라마 '연애혁명'으로 본격적인 연기를 시작해 SBS '원 더 우먼', tvN '구미호뎐1938' 등에 출연했다. 2026년 8월 나무엑터스와 전속계약을 맺고 배우 활동과 그룹 활동을 병행하고 있다.",
+        "agency": "나무엑터스(개인 활동)",
+        "members": "솔로",
+        "debut": "2017 (더보이즈)"
+      },
+      "알파드라이브원": {
+        "text": "알파드라이브원(ALPHA DRIVE ONE)은 Mnet '보이즈 2 플래닛'을 통해 결성된 다국적 보이그룹으로, 2026년 1월 12일 미니 1집 'EUPHORIA'로 데뷔했다. 리오·준서·아르노·건우·상원·씬롱·안신·상현 8명으로 출발했으며, 2026년 4월 건우가 활동을 중단한 뒤로는 7인 체제로 활동하고 있다.",
+        "agency": "웨이크원",
+        "members": "8인조(7인 활동)",
+        "debut": "2026.01.12"
+      },
+      "이채연": {
+        "text": "이채연은 그룹 아이즈원 출신의 솔로 가수로, Mnet '스트릿 우먼 파이터'에서 원트 멤버로도 활약했다. 2022년 10월 미니앨범 'HUSH RUSH'로 솔로 데뷔했고, 2023년 'KNOCK'가 댄스 챌린지 열풍을 타고 역주행해 멜론 톱100 21위까지 올랐다. 퍼포먼스에 강점을 둔 무대로 알려져 있다.",
+        "agency": "데이원드림",
+        "members": "솔로",
+        "debut": "2022.10 (솔로)"
+      },
+      "태연": {
+        "text": "태연은 2007년 데뷔한 소녀시대의 리더이자 메인보컬이다. 2015년 첫 미니앨범 'I'로 솔로 활동을 시작해 동명 타이틀곡으로 가온 디지털 차트 1위에 올랐다. 태티서, 갓 더 비트 등 여러 유닛과 프로젝트를 거치며 솔로 가수로도 탄탄한 입지를 다졌다.",
+        "agency": "SM엔터테인먼트",
+        "members": "솔로",
+        "debut": "2015 (솔로)"
+      },
+      "미연": {
+        "text": "미연은 2018년 데뷔한 걸그룹 아이들의 메인보컬이다. 게임 '리그 오브 레전드'의 가상 그룹 K/DA에서 아리의 노래를 맡기도 했다. 2022년 4월 첫 솔로 앨범 'MY'를 냈고 2026년 8월에는 싱글 'RUN AWAY'로 일본 솔로 활동을 시작했으며, 배우와 진행자로도 활동한다.",
+        "agency": "큐브엔터테인먼트",
+        "members": "솔로",
+        "debut": "2022.04.27 (솔로)"
+      },
+      "진격의 거인": {
+        "text": "'진격의 거인'은 이사야마 하지메가 2009년부터 2021년까지 연재한 만화로, 거인을 피해 거대한 벽 안에서 살아가는 인류의 싸움을 그린다. 단행본 누계 발행 부수는 2023년 11월 기준 1억 4천만 부를 넘었다. TV 애니메이션은 위트 스튜디오와 마파(MAPPA)가 제작했으며, 사와노 히로유키와 야마모토 코타의 음악이 오케스트라 공연으로도 이어지고 있다.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "카이": {
+        "text": "카이(KAI)는 그룹 엑소의 멤버이자 프로젝트 그룹 SuperM에서도 활동한 가수 겸 배우로, K팝을 대표하는 춤꾼 중 한 명으로 꼽힌다. 2020년 11월 30일 미니앨범 'KAI (开)'와 타이틀곡 '음 (Mmmh)'으로 솔로 데뷔한 뒤 'Peaches', 'Rover', 'Wait On Me'를 차례로 발표했다. 2026년에는 세훈과 유닛 엑소-카이세훈을 결성했다.",
+        "agency": "SM엔터테인먼트",
+        "members": "솔로",
+        "debut": "2020.11.30 (솔로)"
       }
     },
     "en": {
@@ -4154,6 +4226,1002 @@
         "agency": null,
         "members": null,
         "debut": null
+      },
+      "Billy Joel": {
+        "text": "Billy Joel is an American singer, songwriter and pianist, long nicknamed the Piano Man after his 1973 signature song. He wrote and released 12 pop and rock studio albums between 1971 and 1993, followed by a one-off album of classical compositions in 2001, and ranks among the best-selling solo artists in the United States.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Sting": {
+        "text": "Sting is an English singer, bassist and songwriter who fronted the Police before going solo in 1985. His own records fold jazz, reggae, classical and worldbeat into rock songwriting, and his honours include three Brit Awards.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Deftones": {
+        "text": "Deftones are an alternative metal band formed in Sacramento, California in 1988 by singer Chino Moreno, guitarist Stephen Carpenter and drummer Abe Cunningham. They debuted on Maverick Records with Adrenaline in 1995, and the 1997 follow-up Around the Fur went platinum in the US.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "The Mars Volta": {
+        "text": "The Mars Volta are an American progressive rock band formed in 2001 by guitarist Omar Rodríguez-López and singer Cedric Bixler-Zavala after their previous group, At the Drive-In, broke up. The two remain the only constant members of a band known for concept albums and high-energy shows.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "AC/DC": {
+        "text": "AC/DC are the Australian hard rock band founded in Sydney in 1973 by brothers Angus and Malcolm Young. Critics have filed them under hard rock, blues rock and heavy metal, though the band itself prefers plain \"rock and roll\", and their sound helped shape the new wave of British heavy metal.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "The Pretty Reckless": {
+        "text": "The Pretty Reckless are a New York rock band formed in 2009 and fronted by singer and guitarist Taylor Momsen, with Ben Phillips, Mark Damon and Jamie Perkins. Their 2010 debut Light Me Up produced \"Make Me Wanna Die\", and 2014's Going to Hell brought the rock radio hits \"Heaven Knows\" and \"Messed Up World\".",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2010"
+      },
+      "Wilco": {
+        "text": "Wilco formed in Chicago in 1994 from the remaining members of alt-country group Uncle Tupelo. Singer Jeff Tweedy and bassist John Stirratt are the two constants, and the current six-piece, with guitarist Nels Cline and drummer Glenn Kotche, has been unchanged since 2004.",
+        "agency": null,
+        "members": "6 members",
+        "debut": null
+      },
+      "Waxahatchee": {
+        "text": "Waxahatchee is the indie project of Alabama-raised singer-songwriter Katie Crutchfield, started in 2010 and named after a creek near where she grew up. It began as a solo acoustic outlet and grew into full-band records such as Saint Cloud (2020) and Tigers Blood (2024), the latter a Grammy nominee.",
+        "agency": null,
+        "members": "Solo project",
+        "debut": null
+      },
+      "James": {
+        "text": "James are a Manchester rock band formed in 1982 whose best-known singles include \"Sit Down\", \"Come Home\", \"She's a Star\" and \"Laid\". They went quiet after singer Tim Booth left in 2001, then reunited in 2007 and have recorded steadily since, with live shows at the centre of what they do.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Stereophonics": {
+        "text": "Stereophonics are a Welsh rock band formed in 1992 in the village of Cwmaman, led by singer and guitarist Kelly Jones with bassist Richard Jones. Nine of their studio albums have reached number one in the UK.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "The Wombats": {
+        "text": "The Wombats are an indie rock trio formed in Liverpool in 2003: Matthew Murphy, Tord Øverland Knudsen and Dan Haggis. After a Japan-only album in 2006, they broke through with A Guide to Love, Loss & Desperation in 2007.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "The Lathums": {
+        "text": "The Lathums are an indie rock four-piece from Wigan, England, put together in 2018 when a music-school tutor placed them in the same project group. They signed to Island Records within a year, and their 2021 debut How Beautiful Life Can Be entered the UK albums chart at number one.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2021"
+      },
+      "BANKS": {
+        "text": "BANKS is the stage name of American singer-songwriter Jillian Rose Banks. Two EPs in 2013 led to her debut album Goddess the following year, which reached number 12 on the Billboard 200 and included the platinum single \"Beggin for Thread\". The Altar and III followed in 2016 and 2019.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2013"
+      },
+      "Lil Wayne": {
+        "text": "Lil Wayne is a New Orleans rapper who signed to Cash Money Records as a child and became the label's flagship artist. He is widely counted among the most influential hip-hop artists of his generation.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "French Montana": {
+        "text": "French Montana is a Moroccan-American rapper who moved to New York as a teenager and started out as a battle rapper. He first drew attention with the street DVD series Cocaine City, then signed with Bad Boy Records and Maybach Music Group.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Boys Noize": {
+        "text": "Boys Noize is the stage name of German-Iraqi producer and DJ Alexander Ridha, who founded the label Boysnoize Records in 2005. He formed the duo Dog Blood with Skrillex and has worked with artists including Frank Ocean, A$AP Rocky and Nine Inch Nails.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Richard Ashcroft": {
+        "text": "Richard Ashcroft is the English singer and songwriter who formed the Verve in 1990 and wrote the songs behind Urban Hymns, one of the UK's best-selling albums. He went solo in 2000 with Alone with Everybody and has won two Ivor Novello Awards.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2000 (solo)"
+      },
+      "Cast": {
+        "text": "Cast are a Liverpool band formed in 1992 by singer and guitarist John Power. They came up as part of the Britpop wave, with singles such as \"Sandstorm\", and later joined Richard Ashcroft in opening for Oasis on the 2025 reunion tour.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Dropkick Murphys": {
+        "text": "Dropkick Murphys are a Celtic punk band formed in Quincy, Massachusetts in 1996. Singer Ken Casey is the one constant member, and the group built its name on loud, energetic live shows and a run of five albums for Hellcat Records.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Bad Religion": {
+        "text": "Bad Religion are a Los Angeles punk band formed in 1980, known for melodic songs, three-part vocal harmonies and lyrics about religion, politics, society and science. Singer Greg Graffin has been the only constant member through several line-up changes.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Rod Stewart": {
+        "text": "Rod Stewart is a British singer known for his raspy voice, with more than 120 million records sold. He sang with the Jeff Beck Group and Faces before and alongside a solo career that began with his 1969 debut album and has ranged across rock, folk, soul and R&B.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Cheap Trick": {
+        "text": "Cheap Trick formed in Rockford, Illinois in 1973 and became a template for later power pop by joining 1960s guitar pop to hard rock and punk energy. They found early success in Japan, and the 1979 live album At Budokan went triple platinum on the strength of \"I Want You to Want Me\".",
+        "agency": null,
+        "members": null,
+        "debut": "1977"
+      },
+      "blink-182": {
+        "text": "blink-182 are the Southern California pop-punk trio of Mark Hoppus, Tom DeLonge and Travis Barker. The band formed in Poway in 1992 and grew out of the local skate punk scene on fast, catchy songs and irreverent humour.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Blink-182": {
+        "text": "Formed in Poway, California in 1992, Blink-182 blend pop melodies with high-speed punk rock. The best-known line-up of Mark Hoppus, Tom DeLonge and Travis Barker is also the current one, and their songs mostly deal with relationships, teenage frustration and growing up.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Alkaline Trio": {
+        "text": "Alkaline Trio are a Chicago punk band formed in 1996 and led by Matt Skiba and Dan Andriano, who share lead vocals. Their debut album Goddamnit came out in 1998, and drummer Tosh Peterson completes the current line-up.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Beauty School Dropout": {
+        "text": "Beauty School Dropout are a rock band formed in Los Angeles in 2020 by singer Cole Hutzler, bassist Brent Burdett, guitarist and producer Bardo Novotny and drummer Colton Flurry.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Korn": {
+        "text": "Korn are the Bakersfield, California band credited with pioneering and popularising nu metal. They formed in 1993, released their self-titled debut in 1994, and today consist of Jonathan Davis, Munky, Head and Ray Luzier.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "1994"
+      },
+      "Polyphia": {
+        "text": "Polyphia are an instrumental-minded rock band from Plano, Texas, formed in 2010 around guitarists Tim Henson and Scott LePage. They started out close to metal and moved toward a progressive style with electronic and hip-hop elements, heard on New Levels New Devils and Remember That You Will Die (2022).",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Wisp": {
+        "text": "Wisp is an American singer-songwriter whose debut single \"Your Face\" went viral on TikTok in 2023. Often described as shoegaze, she followed it with the 2024 EP Pandora and her first album, If Not Winter, in August 2025.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2023"
+      },
+      "Jean Dawson": {
+        "text": "Jean Dawson is a Mexican-American musician whose music is usually summed up as experimental pop, drawing freely on rock, hip-hop and more. He has released five albums since 2018 through his own label, P+.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "MARINA": {
+        "text": "MARINA is Welsh singer-songwriter Marina Diamandis, who first recorded as Marina and the Diamonds. She placed second in the BBC's Sound of 2010 poll, and her debut album The Family Jewels, a mix of indie pop and new wave, reached the UK top five that year.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2010"
+      },
+      "Coco & Clair Clair": {
+        "text": "Coco & Clair Clair are an alternative hip-hop duo from the Atlanta suburbs, founded by Taylor Nave and Claire Toothill in 2013. Their first mixtape, Posh, arrived in 2017 and their debut album, Sexy, in 2022.",
+        "agency": null,
+        "members": "2 members",
+        "debut": null
+      },
+      "Cage the Elephant": {
+        "text": "Cage the Elephant are a rock band from Bowling Green, Kentucky, formed in 2006 and fronted by Matt Shultz alongside his brother Brad. They relocated to London before releasing their self-titled 2008 debut, which drew on classic rock, blues, punk and 1990s alternative.",
+        "agency": null,
+        "members": "6 members",
+        "debut": "2008"
+      },
+      "Mallrat": {
+        "text": "Mallrat is the stage name of Brisbane singer, rapper and musician Grace Shaw. After the EPs Uninvited, In the Sky and Driving Music, and the Triple J favourites \"Groceries\" and \"Charlie\", she released her debut album Butterfly Blue in 2022 and a second album in 2025.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2016"
+      },
+      "Slayer": {
+        "text": "Slayer are one of thrash metal's \"big four\" alongside Metallica, Megadeth and Anthrax, formed in Huntington Park, California in 1981. Founders Kerry King and Tom Araya now play with drummer Paul Bostaph and guitarist Gary Holt.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Rob Zombie": {
+        "text": "Rob Zombie is an American singer and filmmaker who rose to fame fronting heavy metal band White Zombie. His solo music leans on horror and science-fiction imagery, and his concerts are known for elaborate shock-rock staging.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Avenged Sevenfold": {
+        "text": "Avenged Sevenfold formed in Huntington Beach, California in 1999 and are fronted by M. Shadows with guitarists Zacky Vengeance and Synyster Gates. Their first two albums were metalcore, and the sound broadened from their third record and major-label debut, City of Evil.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Bring Me the Horizon": {
+        "text": "Bring Me the Horizon are a Sheffield rock band formed in 2004 and led by singer Oli Sykes. They began as a deathcore act on 2006's Count Your Blessings, then moved into metalcore with Suicide Season in 2008, the first of several changes of direction.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2006"
+      },
+      "Sleep Token": {
+        "text": "Sleep Token are an anonymous rock band formed in London in 2016 around two members known only as Vessel and II. They perform in masks, robes and body paint and have never revealed their identities. Their first EP, One, was self-released in 2016, and four studio albums have followed.",
+        "agency": null,
+        "members": null,
+        "debut": "2016"
+      },
+      "Green Day": {
+        "text": "Green Day are the California punk trio of Billie Joe Armstrong, Mike Dirnt and Tré Cool. The band formed in 1987 and came out of the Bay Area scene around the 924 Gilman Street club, and their 1994 album Dookie is credited with bringing punk back to the mainstream.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Sex Pistols": {
+        "text": "The Sex Pistols formed in London in 1975 and set off the punk movement in the UK. Their first run lasted only about two and a half years, with Johnny Rotten, Steve Jones, Paul Cook, Glen Matlock and later Sid Vicious, but their music, clothes and attitude had a lasting influence.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Rilo Kiley": {
+        "text": "Rilo Kiley are a Los Angeles indie rock band formed in 1998 by Jenny Lewis, Blake Sennett, Pierre de Reeder and Jason Boesel. They debuted on Barsuk Records with Take-Offs and Landings in 2001 and moved to a major label for Under the Blacklight in 2007.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2001"
+      },
+      "Turnstile": {
+        "text": "Turnstile are a Baltimore band formed in 2010 who started in hardcore punk and grew well beyond it. The 2021 album Glow On was their breakthrough, and 2025's Never Enough charted in the US top 10 and earned five Grammy nominations.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Mannequin Pussy": {
+        "text": "Mannequin Pussy are a Philadelphia punk and indie rock band formed in 2010 and fronted by Marisa \"Missy\" Dabice. They have released four albums, from their self-titled 2014 debut to I Got Heaven in 2024.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2014"
+      },
+      "Speed": {
+        "text": "Speed are a hardcore punk band from Sydney, Australia, formed in 2019. Singer Jem Siow and bassist Aaron Siow are joined by guitarists Joshua Clayton and Dennis Vichidvongsa and drummer Kane Vardon.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Jane Remover": {
+        "text": "Jane Remover is an American rapper, producer and singer-songwriter who emerged in 2021 with the digicore EP Teen Week and the album Frailty. Census Designated (2023) turned to shoegaze and post-rock, and Revengeseekerz followed in 2025.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2021"
+      },
+      "Pierce the Veil": {
+        "text": "Pierce the Veil are a rock band from San Diego, formed in 2006 by brothers Vic and Mike Fuentes after their earlier group Before Today ended. They debuted with A Flair for the Dramatic in 2007 and have released five studio albums.",
+        "agency": null,
+        "members": null,
+        "debut": "2007"
+      },
+      "Cavetown": {
+        "text": "Cavetown is English singer-songwriter and producer Robin Skinner, who built an audience through a YouTube channel started in 2012. His songs sit between indie rock and bedroom pop, often on ukulele or acoustic guitar, and his sixth album, Running with Scissors, came out in January 2026.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Hot Mulligan": {
+        "text": "Hot Mulligan are an emo band from Lansing, Michigan, with Nathan \"Tades\" Sanville on lead vocals, Chris Freeman on guitar and vocals, Ryan Malicsi on lead guitar, Jonah Kramer on bass and Brandon Blakeley on drums.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Crawlers": {
+        "text": "Crawlers are a rock band from Warrington, England, formed in 2018. \"Come Over (Again)\" took off on TikTok in 2021, leading to a deal with Polydor Records, the 2022 EP Loud Without Noise and a debut album, The Mess We Seem to Make, in February 2024.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Suki Waterhouse": {
+        "text": "Suki Waterhouse is an English singer, actress and model. She started modelling at 16, went on to act in films including Love, Rosie and Assassination Nation, and played Karen Sirko in the music drama Daisy Jones & the Six.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "LCD Soundsystem": {
+        "text": "LCD Soundsystem are the New York band led by James Murphy, formed in Brooklyn in 2002. They debuted with the single \"Losing My Edge\" that year, and their self-titled first album in 2005 earned a Grammy nomination.",
+        "agency": null,
+        "members": "6 members",
+        "debut": "2002"
+      },
+      "Ethel Cain": {
+        "text": "Ethel Cain is the stage name of American singer-songwriter and producer Hayden Anhedönia, known for ambient textures and Southern Gothic storytelling. Her 2022 debut album Preacher's Daughter built a cult following and later reached the Billboard 200 top 10 on its 2025 vinyl release.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Thornhill": {
+        "text": "Thornhill are a Melbourne band formed in 2015 who work between alternative metal and metalcore. They have released three studio albums: The Dark Pool (2019), Heroine (2022) and Bodies (2025).",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Alex G": {
+        "text": "Alex G is American musician, producer and songwriter Alexander Giannascoli. He began self-releasing music on Bandcamp as a teenager, moved to labels with DSU in 2014, and signed to Domino the next year, releasing Beach Music, Rocket and House of Sugar.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2010"
+      },
+      "Nilufer Yanya": {
+        "text": "Nilüfer Yanya is a British singer, songwriter and guitarist. Her second album, Painless, came out in 2022, and she moved to Ninja Tune for her third, My Method Actor, in September 2024.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "The Japanese House": {
+        "text": "The Japanese House is the project of English musician Amber Bain, from Buckinghamshire, who sings and plays guitar, samplers and keyboards. The 1975's Matty Healy helped produce her early music for the label Dirty Hit, and her debut EP Pools to Bathe In came out in 2015.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2015"
+      },
+      "Blood Orange": {
+        "text": "Blood Orange is the main recording name of Devonté Hynes, a British songwriter, producer and composer based in New York. He was previously in Test Icicles and recorded as Lightspeed Champion, and has written or produced for artists including Solange, Carly Rae Jepsen, FKA Twigs and Mariah Carey.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Djo": {
+        "text": "Djo, pronounced \"Joe\", is the music project of Joe Keery, the actor known for Stranger Things and a founding member of Post Animal. He has released Twenty Twenty (2019), Decide (2022) and The Crux (2025), and \"End of Beginning\" became a sleeper hit after going viral in 2024.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2019"
+      },
+      "Post Animal": {
+        "text": "Post Animal are a psychedelic rock band formed in Chicago in 2014. All six members contribute to the songwriting and often sing the songs they had the biggest hand in, among them guitarist Joe Keery, who also records as Djo.",
+        "agency": null,
+        "members": "6 members",
+        "debut": null
+      },
+      "Young Miko": {
+        "text": "Young Miko is a Puerto Rican rapper, singer and songwriter who once played football. Her debut EP Trap Kitty introduced her Latin trap sound in 2022, followed by the albums Att. in 2024 and Do Not Disturb in 2025.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2022"
+      },
+      "Pat Benatar & Neil Giraldo": {
+        "text": "Singer Pat Benatar broke through with In the Heat of the Night in 1979 and became one of rock's leading voices of the era, winning four Grammy Awards. She tours with guitarist Neil Giraldo, her husband and longtime musical partner, and entered the Rock and Roll Hall of Fame in 2022.",
+        "agency": null,
+        "members": "Duo",
+        "debut": null
+      },
+      "Ball Park Music": {
+        "text": "Ball Park Music are an indie rock five-piece from Brisbane, Australia, formed in 2008 and fronted by Sam Cromack. They have released eight studio albums since their 2011 debut Happiness and Surrounding Suburbs, including the top-10 follow-up Museum.",
+        "agency": null,
+        "members": "5 members",
+        "debut": "2011"
+      },
+      "Sigur Ros": {
+        "text": "Sigur Rós are an Icelandic post-rock band formed in Reykjavík in 1994, made up of Jónsi, Georg Hólm and Kjartan Sveinsson. Jónsi's falsetto and bowed guitar define their sound, and their second album Ágætis byrjun (1999) brought them international attention.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Tyler, the Creator": {
+        "text": "Tyler, the Creator is an American rapper, producer and fashion designer who co-founded the collective Odd Future in the late 2000s. His albums are known for shifting styles and recurring alter egos, and he has been described as a key influence on alternative hip-hop.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Childish Gambino": {
+        "text": "Childish Gambino is the musical name of Donald Glover, the American actor, comedian and filmmaker. Glover wrote for 30 Rock, starred in Community, and created and led the FX series Atlanta, while making music under this name.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "A$AP Rocky": {
+        "text": "A$AP Rocky is a Harlem-born rapper who came up with the collective A$AP Mob, from which he took his name. The single \"Peso\" spread online in 2011, leading to a record deal and the acclaimed mixtape Live. Love. A$AP later that year.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2011"
+      },
+      "Doechii": {
+        "text": "Doechii is an American rapper and singer who signed with Top Dawg Entertainment and Capitol Records in 2022 after going viral on TikTok. \"What It Is (Block Boy)\" became her first Billboard Hot 100 entry in 2023, and the mixtape Alligator Bites Never Heal followed in 2024.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Kali Uchis": {
+        "text": "Kali Uchis is an American singer-songwriter who records in both English and Spanish. The mixtape Drunken Babble (2012) and EP Por Vida (2015) led to her 2018 debut album Isolation, and she has since won a Grammy Award.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2012"
+      },
+      "Eli Young Band": {
+        "text": "Eli Young Band are a Texas country group made up of Mike Eli, James Young, Jon Jones and Chris Thompson. They released their first album in 2002 and have since scored four number-one singles on the country charts, including \"Crazy Girl\".",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2002"
+      },
+      "Lorna Shore": {
+        "text": "Lorna Shore are a deathcore band formed in New Jersey in 2009, with Will Ramos on vocals. They are best known for the 2021 single \"To the Hellfire\", and their fifth album, I Feel the Everblack Festering Within Me, came out in 2025.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Whitechapel": {
+        "text": "Whitechapel are a deathcore band from Knoxville, Tennessee, founded in 2006 by vocalist Phil Bozeman and guitarist Ben Savage and named after the London district. They play with three guitarists and have released nine studio albums.",
+        "agency": null,
+        "members": "6 members",
+        "debut": null
+      },
+      "Shadow of Intent": {
+        "text": "Shadow of Intent are a Connecticut deathcore band that began in 2013 as a Halo-themed studio project by Ben Duerr and Chris Wiseman. Almost all of their music has been self-released, including their fifth album, Imperium Delirium, in June 2025.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Humanity's Last Breath": {
+        "text": "Humanity's Last Breath are a Swedish band formed in 2009 who mix deathcore, djent, doom and blackened death metal. Their debut EP appeared in 2010, and later albums include Abyssal (2019), Välde (2021) and Ashen (2023).",
+        "agency": null,
+        "members": null,
+        "debut": "2010"
+      },
+      "Lionel Richie": {
+        "text": "Lionel Richie is an American singer, songwriter and television personality who first found fame with the Motown group Commodores, writing hits such as \"Easy\" and \"Three Times a Lady\". He moved into solo work in the early 1980s, around the time of his Diana Ross duet \"Endless Love\".",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "The War and Treaty": {
+        "text": "The War and Treaty are the husband-and-wife duo of Michael Trotter Jr. and Tanya Trotter. They debuted with Healing Tide in 2018, made their major-label debut with Lover's Game in 2023, and sang with Zach Bryan on the hit \"Hey Driver\".",
+        "agency": null,
+        "members": "2 members",
+        "debut": "2018"
+      },
+      "Brian Vander Ark": {
+        "text": "Brian Vander Ark is an American singer-songwriter best known as the lead singer of the Verve Pipe, the Michigan rock band he helped form in 1992 and whose songs include \"The Freshmen\" and \"Photograph\".",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Blossoms": {
+        "text": "Blossoms are an indie band from Stockport, England, formed in 2013 and fronted by Tom Ogden. They placed fourth in the BBC's Sound of 2016, and their self-titled debut album was shortlisted for the Mercury Prize. They have released six studio albums.",
+        "agency": null,
+        "members": "5 members",
+        "debut": "2016"
+      },
+      "Kaiser Chiefs": {
+        "text": "Kaiser Chiefs are an indie rock band from Leeds fronted by Ricky Wilson. The group had earlier played as Runston Parva and Parva before taking its current name in 2003, and its sound draws on late-1970s punk and new wave.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "DMA's": {
+        "text": "DMA's are a rock band formed in Sydney in 2012 by Tommy O'Dell, Matt Mason and Johnny Took. They broke through with their 2014 debut single \"Delete\", and all four of their studio albums have reached the Australian top 10.",
+        "agency": null,
+        "members": "3 members",
+        "debut": "2014"
+      },
+      "PinkPantheress": {
+        "text": "PinkPantheress is a British singer-songwriter and producer who began releasing music in 2021 while at university in London. She mixes drum and bass, UK garage and pop, often sampling music from the 1990s and 2000s, and is the first woman to win the Brit Award for Producer of the Year.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2021"
+      },
+      "St. Vincent": {
+        "text": "St. Vincent is the stage name of American guitarist and singer-songwriter Annie Clark. She played with the Polyphonic Spree and Sufjan Stevens before her solo debut Marry Me in 2007, and Rolling Stone ranked her 26th on its 2023 list of the greatest guitarists.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2007"
+      },
+      "New York Philharmonic": {
+        "text": "The New York Philharmonic was founded in 1842 and is the oldest of America's \"Big Five\" orchestras. Its home is David Geffen Hall at Lincoln Center, and it gave its 14,000th concert in December 2004.",
+        "agency": null,
+        "members": "Orchestra",
+        "debut": null
+      },
+      "Diana Krall": {
+        "text": "Diana Krall is a Canadian jazz pianist and singer known for her low contralto voice. She has sold more than 15 million albums, won two Grammys and eight Juno Awards, and is the only jazz singer to debut eight albums at the top of Billboard's jazz chart.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Pat Metheny": {
+        "text": "Pat Metheny is an American jazz guitarist and composer who led the Pat Metheny Group from 1977 to 2010. His music moves between contemporary and Latin jazz and fusion, and he has won 20 Grammys across 10 categories.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Marcus Miller": {
+        "text": "Marcus Miller is an American musician, songwriter and producer best known for his work with Miles Davis, writing and producing most of Tutu and Amandla. He was also a close collaborator of Luther Vandross, producing and arranging most of the singer's albums.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Samara Joy": {
+        "text": "Samara Joy is an American jazz singer who released her self-titled debut in 2021. Her second album, Linger Awhile, topped the Billboard jazz chart, and she was named Best New Artist at the 2023 Grammys.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2021"
+      },
+      "Nils Petter Molvaer": {
+        "text": "Nils Petter Molvær is a Norwegian jazz trumpeter, composer and producer regarded as a pioneer of \"future jazz\", which fuses jazz with electronic music. Khmer is his most commercially successful album.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "The Black Keys": {
+        "text": "The Black Keys are the duo of singer-guitarist Dan Auerbach and drummer Patrick Carney, childhood friends from Akron, Ohio who formed the band in 2001. They started by recording in basements and became one of the biggest names of the 2000s garage rock revival.",
+        "agency": null,
+        "members": "2 members",
+        "debut": null
+      },
+      "Pond": {
+        "text": "Pond are a psychedelic rock band from Perth, Australia, formed in 2008. They started with a rotating cast and settled in 2016 into a five-piece with Nick Allbrook and Jay Watson, and are closely tied to fellow Perth act Tame Impala, with whom they share members.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Good Charlotte": {
+        "text": "Good Charlotte are a rock band formed in Waldorf, Maryland in 1996 and led by brothers Joel and Benji Madden. Their second album, The Young and the Hopeless (2002), went triple platinum in the US with \"Lifestyles of the Rich and Famous\" and \"The Anthem\".",
+        "agency": null,
+        "members": null,
+        "debut": "2000"
+      },
+      "Jamie xx": {
+        "text": "Jamie xx is an English producer and DJ who is also a member of the xx. His solo album In Colour was nominated for the Mercury Prize in 2015 and for a Grammy the following year.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Erykah Badu": {
+        "text": "Erykah Badu is an American singer, songwriter and producer often called the \"Queen of Neo Soul\". Her 1997 debut Baduizm, with the single \"On & On\", put her at the forefront of the movement by blending R&B, soul and hip-hop.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "1997"
+      },
+      "The Alchemist": {
+        "text": "The Alchemist is an American producer, DJ and rapper raised in Beverly Hills, known for sample-heavy beats. He began as a rapper in the duo the Whooliganz, then turned to production and has worked closely with Mobb Deep, Curren$y, Freddie Gibbs and Boldy James.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Guns N' Roses": {
+        "text": "Guns N' Roses formed in Los Angeles in 1985 and became one of hard rock's biggest bands with their 1987 debut Appetite for Destruction. The album has sold more than 30 million copies worldwide and includes \"Welcome to the Jungle\", \"Paradise City\" and \"Sweet Child o' Mine\".",
+        "agency": null,
+        "members": null,
+        "debut": "1987"
+      },
+      "Ice Cube": {
+        "text": "Ice Cube is a Los Angeles rapper, actor and film producer who helped define West Coast rap with N.W.A's Straight Outta Compton. His solo albums include AmeriKKKa's Most Wanted, Death Certificate and The Predator, and he joined the Rock and Roll Hall of Fame with N.W.A in 2016.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Lupe Fiasco": {
+        "text": "Lupe Fiasco is a Chicago rapper, producer and music educator. He reached a mainstream audience in 2006 with a guest verse on Kanye West's \"Touch the Sky\", and also fronts the rock band Japanese Cartoon.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Gym Class Heroes": {
+        "text": "Gym Class Heroes are a rap rock band from Geneva, New York, started in 1997 after Travie McCoy and drummer Matt McGinley met in high school gym class. The Papercut Chronicles (2005), their first album for Decaydance, built a strong following for their mix of hip-hop, rock and funk.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "B.o.B": {
+        "text": "B.o.B is a rapper, singer and producer raised in Decatur, Georgia, who signed to T.I.'s Grand Hustle label. His breakthrough, \"Nothin' on You\" featuring Bruno Mars, reached number one on the Billboard Hot 100 and received three Grammy nominations.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "De La Soul": {
+        "text": "De La Soul are a hip-hop group formed on Long Island in 1988 by high school friends Posdnuos, Trugoy the Dove and Maseo. Their debut 3 Feet High and Rising (1989) is a landmark of alternative hip-hop, known for eclectic sampling and offbeat humour.",
+        "agency": null,
+        "members": null,
+        "debut": "1989"
+      },
+      "Tool": {
+        "text": "Tool are a Los Angeles rock band formed in 1990: Maynard James Keenan, Adam Jones, Danny Carey and Justin Chancellor. Starting from a heavy metal sound on Undertow (1993), they became a leading name in alternative and progressive metal and have won four Grammys.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "1993"
+      },
+      "Twenty One Pilots": {
+        "text": "Twenty One Pilots are the Columbus, Ohio duo of singer Tyler Joseph and drummer Josh Dun. They are known for mixing genres, for theatrical and acrobatic live shows, and for a fictional storyline that runs across several concept albums.",
+        "agency": null,
+        "members": "2 members",
+        "debut": "2009"
+      },
+      "Alanis Morissette": {
+        "text": "Alanis Morissette is a Canadian-American singer-songwriter whose confessional songs and emotive voice made her a defining artist of the 1990s. She has sold more than 60 million records, won seven Grammys, and entered the Songwriters Hall of Fame in 2026.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Iggy Pop": {
+        "text": "Iggy Pop is an American singer known as the \"Godfather of Punk\", first as frontman of the Stooges and then as a solo artist. Famous for unpredictable stage performances and a long creative friendship with David Bowie, he received a Grammy Lifetime Achievement Award in 2020.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Morrissey": {
+        "text": "Morrissey is an English singer and songwriter who fronted the Smiths from 1982 to 1987 before starting a successful solo career. His baritone voice and darkly humorous lyrics on isolation and longing are his trademarks.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Neil Young & The Chrome Hearts": {
+        "text": "Neil Young is the Canadian-American songwriter behind Harvest and After the Gold Rush, known for his high tenor and distorted guitar. The Chrome Hearts are his recent backing band, with whom he released Talkin to the Trees in June 2025.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Willie Nelson & Family": {
+        "text": "Willie Nelson is an American country singer, guitarist and songwriter and a central figure in the outlaw country movement of the 1970s. Red Headed Stranger (1975) and Stardust (1978) are among his best-known albums, and Family is the name he gives his touring band.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Ty Myers": {
+        "text": "Ty Myers is an American singer-songwriter and guitarist who blends country with blues, rock and soul. \"Thought It Was Love\" and \"Ends of the Earth\" went viral in 2024, and his first album, The Select, came out in 2025.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Queens of the Stone Age": {
+        "text": "Queens of the Stone Age are a rock band formed in 1996 in Palm Desert, California by Josh Homme, the only constant member. The line-up with Troy Van Leeuwen, Michael Shuman, Dean Fertita and Jon Theodore has been in place since 2013.",
+        "agency": null,
+        "members": "5 members",
+        "debut": null
+      },
+      "Mumford & Sons": {
+        "text": "Mumford & Sons are an English folk rock band made up of Marcus Mumford, Ben Lovett and Ted Dwane. Sigh No More (2009) made them an international success, Babel followed in 2012, and their sixth album, Prizefighter, came out in 2026.",
+        "agency": null,
+        "members": "3 members",
+        "debut": "2009"
+      },
+      "Kacey Musgraves": {
+        "text": "Kacey Musgraves is an American country singer-songwriter who signed with Mercury Nashville in 2012 and broke through with \"Merry Go 'Round\". Her major-label debut Same Trailer Different Park won the Grammy for Best Country Album.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Chris Stapleton": {
+        "text": "Chris Stapleton is a Kentucky-born singer, songwriter and guitarist who spent years writing for other Nashville artists. He co-wrote six country number ones for others, including Josh Turner's \"Your Man\" and Luke Bryan's \"Drink a Beer\", alongside building his own recording career.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Slothrust": {
+        "text": "Slothrust, pronounced \"sloth-rust\", are an American alternative rock band formed in Boston in 2010.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "The Velveteers": {
+        "text": "The Velveteers are a rock band from Boulder, Colorado with an unusual set-up: two drummers who play at the same time. They have worked with producer Dan Auerbach of the Black Keys and opened for Guns N' Roses and Greta Van Fleet.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "The Killers": {
+        "text": "The Killers formed in Las Vegas in 2001 around singer Brandon Flowers and guitarist Dave Keuning, with Mark Stoermer and Ronnie Vannucci Jr. joining the next year. All seven of their studio albums, starting with Hot Fuss in 2004, have topped the UK chart.",
+        "agency": null,
+        "members": null,
+        "debut": "2004"
+      },
+      "Khruangbin": {
+        "text": "Khruangbin are a Houston trio of bassist Laura Lee Ochoa, guitarist Mark Speer and drummer DJ Johnson, named after the Thai word for airplane. Their mostly mellow grooves draw on Thai rock, Iranian pop, dub and American soul, and they were up for Best New Artist at the Grammys in 2024.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Sublime": {
+        "text": "Sublime formed in Long Beach, California in 1988 with Bradley Nowell, Eric Wilson and Bud Gaugh. The original band ended in 1996 with Nowell's death, but songs such as \"What I Got\" and \"Santeria\" became radio staples the following year.",
+        "agency": null,
+        "members": null,
+        "debut": "1992"
+      },
+      "Smino": {
+        "text": "Smino is an American rapper and singer who founded the collective Zero Fatigue and is part of the trio Ghetto Sage with Saba and Noname. His debut album blkswn was released to acclaim in March 2017.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Magnus Ferrell": {
+        "text": "Magnus Ferrell is an American singer-songwriter who released music independently while at the University of Southern California before signing with Visva and Republic Records. \"Asleep Talking\" gave him his first Billboard chart entry in 2026, and he was nominated for Best New Artist at that year's MTV VMAs.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "ALT BLK ERA": {
+        "text": "ALT BLK ERA are a rock duo from Nottingham, England, made up of sisters Nyrobi and Chaya Becket-Messam. They followed the 2023 EP Freak Show with a debut album, Rave Immortal, on Earache Records in 2025.",
+        "agency": null,
+        "members": "2 members",
+        "debut": "2022"
+      },
+      "Oso Oso": {
+        "text": "Oso Oso is the rock project of Jade Lilitri from Long Beach, New York, formerly of State Lines and the only permanent member. Basking in the Glow (2019) and Sore Thumb (2022) were both named Best New Music by Pitchfork.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Creepy Nuts": {
+        "text": "Creepy Nuts are the Japanese hip-hop duo of rapper R-Shitei and DJ Matsunaga. They became known worldwide in 2024 with \"Bling-Bang-Bang-Born\", an opening theme for the anime Mashle that was Japan's top song of the year.",
+        "agency": null,
+        "members": "2 members",
+        "debut": null
+      },
+      "ZZ Top": {
+        "text": "ZZ Top formed in Houston in 1969 and spent five decades as the trio of Billy Gibbons, Dusty Hill and Frank Beard. Their sound rests on Gibbons' blues guitar over a tight rhythm section, matched by sly lyrics and the long beards and sunglasses that became their image.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Orbit Culture": {
+        "text": "Orbit Culture are a melodic death metal band from Eksjö, Sweden, formed in 2013 and led by singer and guitarist Niklas Karlsson. They have released five studio albums and four EPs.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "Soilwork": {
+        "text": "Soilwork are a Swedish melodic death metal band from Helsingborg, formed in 1995 by Björn Strid and Peter Wichers. They took their current name in 1996 and have released twelve studio albums.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Godsmack": {
+        "text": "Godsmack are a rock band from Lawrence, Massachusetts, formed in 1995 and fronted by Sully Erna with bassist Robbie Merrill. They have released nine studio albums, most recently Lighting Up the Sky in 2023.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Dorothy": {
+        "text": "Dorothy are a Los Angeles rock band named after singer and songwriter Dorothy Martin, who formed the group in 2014. Rolling Stone included them in its list of the 50 best new artists that year.",
+        "agency": null,
+        "members": "4 members",
+        "debut": "2014"
+      },
+      "The Pussycat Dolls": {
+        "text": "The Pussycat Dolls began in 1995 as a burlesque troupe created by choreographer Robin Antin in Los Angeles and became a pop group in the early 2000s. They reunited in 2026 as a trio of Nicole Scherzinger, Ashley Roberts and Kimberly Wyatt.",
+        "agency": null,
+        "members": "3 members",
+        "debut": null
+      },
+      "Deja Vu": {
+        "text": "Deja Vu are a British-Venezuelan girl group made up of Elle Botterill, Carolina Diaz and Tyrece Lewis. Formed in 2020, they reached the semi-finals of The Voice UK in 2023 and released their first single, \"Hot\", in 2025.",
+        "agency": null,
+        "members": "3 members",
+        "debut": "2025"
+      },
+      "Chris Brown": {
+        "text": "Chris Brown is an American R&B singer, songwriter and dancer who signed with Jive Records in 2004. His debut single \"Run It!\" topped the Billboard Hot 100 in 2005, and his first album went double platinum.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2005"
+      },
+      "Mario": {
+        "text": "Mario is an R&B singer from Baltimore who signed to J Records at 14. \"Just a Friend 2002\" introduced him, and \"Let Me Love You\", from his second album Turning Point, reached number one on the Billboard Hot 100.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2002"
+      },
+      "Eric Bellinger": {
+        "text": "Eric Bellinger is an American R&B singer and songwriter who has co-written songs for Usher, Chris Brown and Justin Bieber. His work on Brown's F.A.M.E. earned him his first Grammy, and he released his own debut album, The Rebirth, in 2014.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Tank": {
+        "text": "Tank is the stage name of American R&B singer, songwriter and producer Durrell Babbs. He started as a backing vocalist for Ginuwine and Aaliyah, then broke through with \"Maybe I Deserve\" and the album Force of Nature in 2001.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2001"
+      },
+      "Nice as Fuck": {
+        "text": "Nice as Fuck are an indie supergroup of Jenny Lewis of Rilo Kiley, Erika Forster of Au Revoir Simone and Tennessee Thomas of the Like. They released one self-titled album in June 2016 and announced a tenth-anniversary reunion tour in September 2026.",
+        "agency": null,
+        "members": "3 members",
+        "debut": "2016"
+      },
+      "Cordae": {
+        "text": "Cordae is an American rapper who started out in the collective YBN. His 2019 debut album The Lost Boy earned two Grammy nominations, and From a Birds Eye View followed in 2022.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Ninajirachi": {
+        "text": "Ninajirachi is an Australian electronic producer and DJ from the Central Coast of New South Wales, whose name joins her own with the Pokémon Jirachi. Her 2025 debut album I Love My Computer won her three ARIA Awards and the Australian Music Prize.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Quadeca": {
+        "text": "Quadeca is an American singer, rapper and producer who first gained an audience on YouTube in the 2010s. He later concentrated on music, with I Didn't Mean to Haunt You (2022) and the mixtape Scrapyard (2024) among his acclaimed releases.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Jimmy Eat World": {
+        "text": "Jimmy Eat World are a rock band formed in Mesa, Arizona in 1993 and fronted by Jim Adkins. Their commercial breakthrough was Bleed American (2001) with the number-one alternative hit \"The Middle\", and Futures followed in 2004.",
+        "agency": null,
+        "members": "4 members",
+        "debut": null
+      },
+      "The Format": {
+        "text": "The Format are the indie rock duo of singer Nate Ruess and multi-instrumentalist Sam Means, formed in 2002. They made two albums before going on hiatus in 2008, and reunited in 2025.",
+        "agency": null,
+        "members": "2 members",
+        "debut": null
+      },
+      "Devon Again": {
+        "text": "Devon Again is an American singer-songwriter who found her first listeners on SoundCloud and TikTok. She has released the EPs Pee (2022) and In Order (2025), and has toured with Chappell Roan and opened for Olivia Rodrigo.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Bruce Springsteen": {
+        "text": "Bruce Springsteen, \"the Boss\", is an American singer and songwriter who has released 21 studio albums, most of them with the E Street Band. Born to Run (1975) made him famous, and The River, Nebraska and Born in the U.S.A. followed in the next decade.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "1973"
+      },
+      "Jon Stewart": {
+        "text": "Jon Stewart is an American comedian, writer and television host. He hosted the satirical news program The Daily Show from 1999 to 2015 and returned part-time in 2024, and received the Mark Twain Prize for American Humor in 2022.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Hasan Minhaj": {
+        "text": "Hasan Minhaj is an American comedian and actor who was senior correspondent on The Daily Show from 2014 to 2018. He went on to host the Netflix series Patriot Act, which won an Emmy and a Peabody Award.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Josh Johnson": {
+        "text": "Josh Johnson is an American stand-up comedian and writer who joined The Daily Show as a writer in 2017 and became one of its rotating hosts in 2025. He is also known for the stand-up sets he regularly posts on YouTube.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Alex Warren": {
+        "text": "Alex Warren is an American singer-songwriter who co-founded the TikTok collective the Hype House before moving into music in 2021. His 2025 single \"Ordinary\" reached number one in the US, the UK, Canada and Australia.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2021"
+      },
+      "Future": {
+        "text": "Future is an Atlanta rapper and singer credited with helping bring AutoTuned melody into trap music. He released his first two studio albums, Pluto and Honest, in 2012 and 2014, and is regarded as one of the most influential rappers of his generation.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Don Toliver": {
+        "text": "Don Toliver is a singer and rapper from Houston who signed to Travis Scott's Cactus Jack label in 2018, right after appearing on Scott's Astroworld. \"No Idea\" and \"After Party\" both went triple platinum.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2018"
+      },
+      "Liquid Mike": {
+        "text": "Liquid Mike are a rock band from Marquette, Michigan, formed in 2020 by songwriter Mike Maple. S/T (2023) and Paul Bunyan's Slingshot (2024) brought them wider notice, and Hell Is an Airport followed in September 2025.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Lindsey Stirling": {
+        "text": "Lindsey Stirling is an American violinist who combines playing with choreography, in concert and in the videos on the YouTube channel she launched in 2007. Her \"Crystallize\" was among YouTube's ten most-watched videos of 2012.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Nia Archives": {
+        "text": "Nia Archives is an English producer, DJ and singer from Bradford whose music is rooted in jungle. She first drew attention with self-released EPs including Headz Gone West and Forbidden Feelingz, and later released the album Emotional Junglist.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2021"
+      },
+      "Cannelle": {
+        "text": "Cannelle is a French singer, songwriter, producer and model who records in both French and English. Her music has been described as electropop with an EDM edge.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Avery Anna": {
+        "text": "Avery Anna is a singer-songwriter from Flagstaff, Arizona whose confessional songs mix country, rock and acoustic pop. She has released Breakup Over Breakfast (2024) and Let Go Letters (2025), and co-wrote and sang on Sam Barber's hit \"Indigo\".",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Yuri": {
+        "text": "Yuri is a Mexican singer, actress and television presenter who released her first album in 1978. After placing third for Mexico at the 1984 OTI Festival, she became one of Latin America's most popular pop singers of the 1980s and early 1990s.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "1978"
+      },
+      "Madra Salach": {
+        "text": "Madra Salach are a six-piece contemporary folk band from Dublin, formed in 2023 by Paul Banks, Adam Cullen and Dara Duffy. They played festivals including Electric Picnic before releasing their debut EP, It's a Hell of an Age, in January 2026.",
+        "agency": null,
+        "members": "6 members",
+        "debut": "2026"
+      },
+      "hololive": {
+        "text": "hololive is the VTuber agency run by Japan's COVER Corporation, home to virtual performers who stream and sing in Japanese, English and Indonesian. Its history goes back to Tokino Sora, who began streaming in September 2017, and the company also handles music production and concerts for its talents.",
+        "agency": "COVER Corporation",
+        "members": null,
+        "debut": null
+      },
+      "Attack on Titan": {
+        "text": "Attack on Titan is Hajime Isayama's manga about humanity living behind giant walls to survive man-eating Titans, serialized from 2009 to 2021 and collected in 34 volumes. The TV anime was produced by Wit Studio and later MAPPA, and its score by Hiroyuki Sawano and Kohta Yamamoto is now performed in an officially licensed orchestral concert.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "ZEROBASEONE": {
+        "text": "ZEROBASEONE, or ZB1, are a South Korean boy group formed through Mnet's survival show Boys Planet. They debuted in July 2023 with the EP Youth in the Shade, which sold over two million copies. Originally nine members, they have continued since 2026 as five: Kim Ji-woong, Sung Han-bin, Seok Matthew, Kim Tae-rae and Park Gun-wook.",
+        "agency": "WAKEONE",
+        "members": "5 members",
+        "debut": "2023.07.10"
+      },
+      "TAEYONG": {
+        "text": "TAEYONG is a South Korean rapper, singer and songwriter who leads NCT 127. He debuted with NCT U in 2016 and has helped write more than 70 songs across NCT's units. In June 2023 he became the first NCT member to debut solo, with the EP SHALALA.",
+        "agency": "SM Entertainment",
+        "members": "Solo",
+        "debut": "2023.06.05 (solo)"
+      },
+      "KC": {
+        "text": "KC is a South Korean hip-hop label founded by rapper Sik-K, with its name taken from \"Kwon Min-sik's Company\". It launched in earnest in 2023 with HAON as its first signing, and JMIN joined in December 2024. The roster also includes NOWIMYOUNG, and the label stages its own KOLLECTIVE concerts.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "LEE CHAEYEON": {
+        "text": "LEE CHAEYEON is a South Korean singer and dancer who first became known as a member of IZ*ONE. She went solo in October 2022 with the EP HUSH RUSH, and her 2023 single 'KNOCK' climbed back up the charts after its dance spread on social media.",
+        "agency": "DAYONE DREAM",
+        "members": "Solo",
+        "debut": "2022.10 (solo)"
+      },
+      "YOUNGHOON": {
+        "text": "YOUNGHOON is a member of the boy group THE BOYZ, who debuted in December 2017. He is also an actor, with credits including the web drama Love Revolution and the SBS series One the Woman. In August 2026 he signed with actors' agency Namoo Actors while continuing with the group.",
+        "agency": "Namoo Actors (solo activities)",
+        "members": "Solo",
+        "debut": "2017 (THE BOYZ)"
+      },
+      "Ahn Hyo-seop": {
+        "text": "Ahn Hyo-seop is a Canadian actor and singer based in South Korea. He first appeared in 2015 with the group One O One, then made his name in the dramas Dr. Romantic, Lovers of the Red Sky and Business Proposal. He is also the speaking voice of Jinu in the 2025 animated film KPop Demon Hunters.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2015"
+      },
+      "ALPHA DRIVE ONE": {
+        "text": "ALPHA DRIVE ONE, or ALD1, are a boy group formed through Mnet's survival show Boys II Planet. They debuted on January 12, 2026 with the EP EUPHORIA as an eight-piece. Since member Geonwoo paused activities in April 2026, the group has promoted as seven.",
+        "agency": "WAKEONE",
+        "members": "8 members (7 active)",
+        "debut": "2026.01.12"
+      },
+      "MIYEON": {
+        "text": "MIYEON is a vocalist in the girl group i-dle, who debuted in 2018, and the singing voice of Ahri in the virtual group K/DA. She released her first solo EP, MY, in April 2022 and followed it with MY, Lover. In August 2026 she made her Japanese solo debut with the single 'RUN AWAY'.",
+        "agency": "Cube Entertainment",
+        "members": "Solo",
+        "debut": "2022.04.27 (solo)"
+      },
+      "TAEYEON": {
+        "text": "TAEYEON is the leader and main vocalist of Girls' Generation, with whom she debuted in August 2007. She launched her solo career in 2015 with the EP I, whose title track topped Korea's Gaon Digital Chart, and has since become one of K-pop's most established solo singers.",
+        "agency": "SM Entertainment",
+        "members": "Solo",
+        "debut": "2015 (solo)"
+      },
+      "BABYMONSTER": {
+        "text": "BABYMONSTER are a seven-member girl group from YG Entertainment: Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita. They debuted as a full group on April 1, 2024 with the EP BABYMONS7ER and its single 'SHEESH'. Their first studio album, DRIP, followed that November and gave them their first Billboard 200 entry.",
+        "agency": "YG Entertainment",
+        "members": "7 members",
+        "debut": "2024.04.01"
       }
     },
     "ja": {
@@ -5801,6 +6869,90 @@
         "agency": null,
         "members": null,
         "debut": "2001"
+      },
+      "underscores": {
+        "text": "underscoresは、サンフランシスコ出身のエイプリル・ハーパー・グレイによるソロプロジェクト。13歳でSoundCloudにダブステップを投稿し始め、ハイパーポップとロックを掛け合わせた2021年のデビューアルバム『fishmonger』で注目を集めた。2023年には、より幅広い音楽性を取り入れた2作目『Wallsocket』を発表している。",
+        "agency": null,
+        "members": "ソロ",
+        "debut": "2021（1stアルバム）"
+      },
+      "ルカ・スーリッチ": {
+        "text": "ルカ・スーリッチは、クロアチアとスロベニアにルーツを持つ1987年生まれのチェリスト。ステファン・ハウザーとのデュオ2CELLOSとして2011年にソニー・マスターワークスと契約し、ロックやポップスの名曲をチェロ2本で奏でるスタイルで世界的に知られるようになった。現在はソロで活動し、自作曲にも取り組んでいる。",
+        "agency": null,
+        "members": "ソロ",
+        "debut": null
+      },
+      "ASKA": {
+        "text": "ASKAは福岡県大野城市出身のシンガーソングライター。CHAGE and ASKAの元メンバーで、多くの楽曲のボーカルと作詞・作曲を担った。現在は自身のDADAレーベルを拠点にソロで活動し、2026年には玉置浩二との共作シングル「音銀河」も発表している。",
+        "agency": "Burnish Stone",
+        "members": "ソロ",
+        "debut": null
+      },
+      "サニーデイ・サービス": {
+        "text": "サニーデイ・サービスは、ボーカル／ギターの曽我部恵一を中心に1992年に結成されたロックバンド。1994年にミニアルバム『星空のドライブep』でメジャーデビューし、『愛と笑いの夜』『サニーデイ・サービス』などを発表した。2000年に一度解散したが、2008年に再結成し活動を続けている。",
+        "agency": null,
+        "members": null,
+        "debut": "1994"
+      },
+      "チェ・ジニョク": {
+        "text": "チェ・ジニョクは1986年生まれ、全羅南道木浦市出身の韓国の俳優。2013年の『九家の書』『相続者たち』で注目を集め、その後は『応急男女』『トンネル』『皇后の品格』『ルガル』などで主演を務めてきた。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "チ・チャンウク": {
+        "text": "チ・チャンウクは1987年生まれ、京畿道安養市出身の韓国の俳優。『笑ってトンヘ』で主演して広く知られるようになり、『奇皇后』『ヒーラー』『THE K2』『サムダルリへようこそ』など話題作への出演を重ねてきた。近年は『メリーベリーラブ』で日本の地上波連続ドラマにも主演している。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "KK's Priest": {
+        "text": "KK's Priestは、元ジューダス・プリーストのギタリスト、K・K・ダウニングが2019年に結成した英国のヘヴィメタル・バンド。同じく元ジューダス・プリーストのティム・“リッパー”・オーウェンズがボーカルを務める。ツインギターを軸にした正統派メタルを鳴らし、ライブではジューダス・プリーストの楽曲も披露している。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "HAREM SCAREM": {
+        "text": "HAREM SCAREMは、カナダ・トロント出身のメロディック・ハードロック・バンド。1987年に活動を始め、90年代初頭から本国と日本で人気を得た。2008年に解散したものの2013年に再始動し、同年には代表作『Mood Swings』を再録した『Mood Swings II』を発表している。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "EXILE AKIRA": {
+        "text": "EXILE AKIRAは、EXILEとEXILE THE SECONDのメンバーとして活動するダンサー、俳優。神奈川県大和市生まれ、静岡県磐田市育ち。パフォーマーとしてグループのステージを支える一方、俳優としても活動の幅を広げ、2027年にはソロとして初の日本武道館公演を控える。",
+        "agency": "LDH JAPAN",
+        "members": "ソロ",
+        "debut": null
+      },
+      "ZEROBASEONE": {
+        "text": "ZEROBASEONE（ゼロベースワン）は、Mnetのオーディション番組『BOYS PLANET』から誕生した韓国のボーイズグループ。略称はZB1（ゼベワン）。2023年7月にミニアルバム『YOUTH IN THE SHADE』でデビューし、200万枚を超えるヒットを記録した。9人組として出発し、2026年3月に4人が契約満了で離れて以降は5人で活動している。",
+        "agency": "WAKEONE",
+        "members": "5人組",
+        "debut": "2023.07.10"
+      },
+      "なとり": {
+        "text": "なとりは2003年生まれのシンガーソングライター。2021年5月からTikTokにオリジナル曲を投稿し始め、2022年9月に初の配信リリースとなった「Overdose」が大ヒットし、Billboard JAPANの2023年年間総合ソング・チャートで9位に入った。作詞・作曲・編曲を自ら手がけ、アルバム『劇場』『深海』を発表している。",
+        "agency": "Sony Music Labels",
+        "members": "ソロ",
+        "debut": "2022.09.07（「Overdose」）"
+      },
+      "ロクデナシ": {
+        "text": "ロクデナシは、ボーカルのにんじんと、ボカロPをはじめとする作曲家たちによる音楽プロジェクト。2021年に「三時のキス」で活動を始め、MIMIが手がけた「ただ声一つ」が日本やアジア各地でバイラルヒットした。2025年にはソウルや台北、マカオ、上海でもワンマンライブを行い、2ndアルバム『六花』を発表している。",
+        "agency": null,
+        "members": null,
+        "debut": "2021"
+      },
+      "キム・ヨングァン": {
+        "text": "キム・ヨングァンは1987年生まれ、仁川出身の韓国の俳優。モデルとしてキャリアを始め、2008年にはアジア人モデルとして初めてディオール・オムのショーに立った。その後俳優に転じ、ドラマ『ピノキオ』『初対面だけど愛してます』『愛だと言って』、映画『君の結婚式』などに出演している。",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "Disturbed": {
+        "text": "Disturbedは、1994年にシカゴで結成されたアメリカのヘヴィメタル・バンド。デイヴィッド・ドレイマンの力強くメロディアスなボーカルを武器に、2000年のデビューアルバム『The Sickness』を大ヒットさせ、続く『Believe』以降の4作も全米1位を獲得した。2011年から活動を休止したが、2015年に再始動している。",
+        "agency": null,
+        "members": "4人組",
+        "debut": "2000"
       }
     }
   }
