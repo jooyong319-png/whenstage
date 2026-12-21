@@ -3,8 +3,33 @@
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
 | ko | 2026-12-18 | |
-| en | 2026-12-14 | ← |
-| ja | 2026-12-16 | |
+| en | 2026-12-21 | |
+| ja | 2026-12-16 | ← |
+
+---
+
+## 2026-12-21 · en
+
+로테이션상 en이 가장 오래된 점검일(2026-12-14)이라 선택. 대상 창: 2026-10-22 ~ 2027-02-19(오늘 ±60일), 창 안 항목 174건(끝난 것 120 / 예정 54). 코드는 손대지 않았고 `data/concerts.en.json`만 수정(파일 상단 `last_updated` 2026-12-21). push 전 `validate-data.mjs` 통과("데이터 이상 없음"). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-21`.
+
+**트랙 A (졸업 처리) — 11건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 예매 URL·datetime null) + A-4 description 과거형(새 사실 추가 없음 — 공연 개최 여부는 확인 안 했으므로 "were scheduled to / was set to" 형태): en-the-darkness-brighton-20261215, en-syd-beard-tour-los-angeles-20261216, en-the-darkness-london-20261216, en-lord-huron-broken-bottle-brooklyn-20261218(12/19 종료), en-amorphis-insomnium-new-york-20261219, en-jonas-brothers-burning-up-all-over-again-belmont-park-20261219(이번엔 `updated_at` 갱신됨, 설명 복사 경고도 사라짐), en-trans-siberian-orchestra-pittsburgh-20261219, en-trans-siberian-orchestra-philadelphia-20261220, en-kyuhyun-continue-asia-tour-seoul-20261218(12/20 종료), en-day6-the-present-seoul-20261218(12/20 종료)
+- A-4만: en-wave-to-earth-the-pieces-tour-seoul-20261218(12/20 종료, 예매 필드는 이미 정리돼 있었음)
+- A-3: 끝난 항목 중 approx=true 없음. 11/12~12/13 종료 항목의 "scheduled to" 매치는 이미 과거형("were scheduled to")이라 오탐
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순 — 없음 3건 먼저). 취소·연기 공지는 8건 모두 발견되지 않음
+- en-ride-here-and-now-london-20270213 — Official Charts·Stereoboard·ents24: 2/13 O2 Academy Brixton 19:00 유지. 변경 없음
+- en-basement-wired-tour-london-20270218 — NME·Live Nation·Distorted Sound: 2/18 Roundhouse 유지. 변경 없음(`release_time` 확인 못 함)
+- en-billy-strings-winter-2027-nashville-20270219 — JamBase·Ryman·SeatGeek: 2/19·20 Bridgestone Arena, 2/21 Ryman 유지. B-4로 `release_time` 19:30(SeatGeek) 보강
+- en-epik-high-2027-concert-seoul-20270122 — iMBC·TV리포트·Herald: 1/22 20:00·1/23·1/24 KSPO DOME 유지. B-4로 `publisher` "OURS, Shownote"(Herald: 소속사 Ours·제작 Shownote) 보강
+- en-hanroro-question-mark-incheon-20270102 — NOL 26015537·iMBC: 1/2 18:00·1/3 17:00 유지(공연장은 '네이버 아레나 앳 인스파이어'로 개칭 보도). 티켓 오픈 시제 교정
+- en-simon-dominic-simon-says-seoul-20270109 — NOL 26015319(검색 본문): 1/9 18:00·1/10 17:00, 가격 일치. 변경 없음
+- en-touched-highlight-v-seoul-20270123 — NOL 26016043·스포츠경향·톱스타뉴스: 1/23 18:00·1/24 17:00 유지. 티켓 오픈 시제 교정(멜론+NOL). 참고: 보컬 윤민 입원으로 히어로 락 페스티벌 출연은 취소됐으나 HIGHLIGHT V는 개최 예정으로 보도됨 — 다음 회차 재확인 권장
+- en-jeff-bernat-luv-language-tour-seoul-20270218 — 한국 쪽 신규 공지는 못 찾았으나 타이베이 2/16(marie claire TW)·도쿄 2/19(Kyodo 보도자료)가 "타이베이와 도쿄 사이 서울" 설명과 일치, 취소 공지 없음. 티켓 오픈 시제 교정
+- B-3 링크: 20개 중 17개 200. jambase 403·NOL 26015319 403은 검색 결과 본문으로 생존 확인 — 봇 차단으로 보고 유지. ticket.yes24.com/Perf/61043은 200이지만 본문이 "비정상적인 접근" 차단 페이지(IP 제한) — 링크 자체는 유효로 보고 유지
+
+**남은 것**: 트랙 B 다음 순번 — en-super-junior-83z-1983-fancon-busan-20270123(11/24), en-super-junior-de-destival-incheon-20270109(12/01), 12/04 묶음(EXO-KAI·NCT WISH·HYUKOH), 12/07 묶음(Backstreet Boys NYE, 70000 Tons, David Byrne 맨체스터). 트랙 A — 이번 주 종료 공연(12/21~)은 다음 회차
+**리서처 참고(추가 안 함)**: Billy Strings 2/20 Bridgestone·2/21 Ryman 공연은 별도 항목 없음(2/19 항목 설명에만 언급) — 필요 시 리서처가 판단. 그 외 신규 미등록 공연 발견 없음
 
 ---
 
