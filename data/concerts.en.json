@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -8313,7 +8313,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness play the Brighton Centre on December 15, 2026, the penultimate night of their Best Of The Darkness tour. The show is part of a seven-date December arena run promoted by AEG Presents that celebrates more than twenty years of the band's catalogue. Feeder join as special guests alongside A, and tickets are available through AXS, Ticketmaster and See Tickets.",
+      "description": "The Darkness were scheduled to play the Brighton Centre on December 15, 2026, the penultimate night of their Best Of The Darkness tour. The show was part of a seven-date December arena run promoted by AEG Presents that celebrated more than twenty years of the band's catalogue. Feeder were billed as special guests alongside A, and tickets were sold through AXS, Ticketmaster and See Tickets.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8321,9 +8321,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/the-darkness-brighton-15-12-2026/event/3E006373B0A36C74",
-      "updated_at": "2026-12-07"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21",
+      "presale": false
     },
     {
       "id": "en-syd-beard-tour-los-angeles-20261216",
@@ -8338,7 +8339,7 @@
       ],
       "developer": "Syd",
       "publisher": "Live Nation",
-      "description": "Syd closes the Beard Tour at The Wiltern in Los Angeles on December 16, 2026. The 23-show North American run began in Vancouver on November 7 and covered the West Coast, Texas, the Southeast, the Northeast and the Midwest before returning to her hometown. Live Nation promotes the tour, and VIP packages on offer include premium seating, early entry and access to an exclusive pre-show soundcheck.",
+      "description": "Syd was scheduled to close the Beard Tour at The Wiltern in Los Angeles on December 16, 2026. The 23-show North American run began in Vancouver on November 7 and covered the West Coast, Texas, the Southeast, the Northeast and the Midwest before returning to her hometown. Live Nation promoted the tour, and VIP packages on offer included premium seating, early entry and access to an exclusive pre-show soundcheck.",
       "genres": [
         "R&B",
         "Soul",
@@ -8346,12 +8347,12 @@
       ],
       "image_url": null,
       "source_url": "https://news.pollstar.com/2026/09/15/syd-announces-north-american-2026-beard-tour/",
-      "presale": true,
-      "presale_datetime": "2026-09-16T10:00:00-08:00",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-18T10:00:00-08:00",
-      "general_sale_url": "https://www.ticketmaster.com/syd-beard-tour-los-angeles-california-12-16-2026/event/0900652E9BE25BF8",
-      "updated_at": "2026-12-07"
+      "presale": false,
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-the-darkness-london-20261216",
@@ -8366,7 +8367,7 @@
       ],
       "developer": "The Darkness",
       "publisher": "AEG Presents",
-      "description": "The Darkness close their Best Of The Darkness arena tour at The O2 in London on December 16, 2026, the band's first headline performance at the venue. The finale caps a seven-city December run promoted by AEG Presents and follows the November release of their greatest hits album Crock Of Hits. Feeder join as special guests alongside A.",
+      "description": "The Darkness were scheduled to close their Best Of The Darkness arena tour at The O2 in London on December 16, 2026, the band's first headline performance at the venue. The finale capped a seven-city December run promoted by AEG Presents and followed the November release of their greatest hits album Crock Of Hits. Feeder were billed as special guests alongside A.",
       "genres": [
         "Rock",
         "Glam Rock",
@@ -8374,9 +8375,10 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HollywoodVampsSSe200618-69_(42513700740).jpg/960px-HollywoodVampsSSe200618-69_(42513700740).jpg",
       "source_url": "https://www.aegpresents.co.uk/event/the-darkness-3/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.co.uk/the-darkness-london-16-12-2026/event/35006372BA9F663E",
-      "updated_at": "2026-12-07"
+      "general_sale": false,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21",
+      "presale": false
     },
     {
       "id": "en-lord-huron-broken-bottle-brooklyn-20261218",
@@ -8391,7 +8393,7 @@
       ],
       "developer": "Lord Huron",
       "publisher": null,
-      "description": "Brooklyn's Kings Theatre hosts the 13th and 14th nights of Lord Huron's residency tour on December 18 and 19, 2026, the last shows of the December leg and its only New York City stop. The band arrive from two nights at MTELUS in Montreal, then break for the holidays before the West Coast swing. Tickets are sold through Ticketmaster and the band's website.",
+      "description": "Brooklyn's Kings Theatre was set to host the 13th and 14th nights of Lord Huron's residency tour on December 18 and 19, 2026, the last shows of the December leg and its only New York City stop. The band were due in from two nights at MTELUS in Montreal, with a holiday break to follow before the West Coast swing. Tickets were sold through Ticketmaster and the band's website.",
       "genres": [
         "Indie Folk",
         "Indie Rock",
@@ -8400,10 +8402,10 @@
       "image_url": null,
       "source_url": "https://consequence.net/2026/08/lord-huron-announce-23-nights-at-the-broken-bottle-traveling-residency-tour/",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-07T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/lord-huron-tickets/artist/1486841",
-      "updated_at": "2026-10-23"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-wave-to-earth-the-pieces-tour-seoul-20261218",
@@ -8418,7 +8420,7 @@
       ],
       "developer": "wave to earth",
       "publisher": "wavy",
-      "description": "Korean indie trio wave to earth wrap the ( ) pieces tour with three hometown nights at Korea University's Hwajung Gymnasium in Seoul from December 18 to 20, 2026. The shows are the Korean leg of the world tour behind their second full-length album Bad Pieces and give the band their first chance to play the record live. All seats sold out when booking opened, and the December 18 date was added afterwards to meet demand before selling out as well.",
+      "description": "Korean indie trio wave to earth were set to wrap the ( ) pieces tour with three hometown nights at Korea University's Hwajung Gymnasium in Seoul from December 18 to 20, 2026. The shows were the Korean leg of the world tour behind their second full-length album Bad Pieces and gave the band their first chance to play the record live. All seats sold out when booking opened, and the December 18 date was added afterwards to meet demand before selling out as well.",
       "genres": [
         "Indie",
         "Jazz",
@@ -8426,7 +8428,7 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Korean_band_wave_to_earth_at_Irving_Plaza_in_New_York_City_in_2023.jpg/500px-Korean_band_wave_to_earth_at_Irving_Plaza_in_New_York_City_in_2023.jpg",
       "source_url": "https://www.allkpop.com/article/2026/09/wave-to-earth-to-close-the-pieces-tour-with-two-seoul-concerts-in-december",
-      "updated_at": "2026-12-18",
+      "updated_at": "2026-12-21",
       "presale": false,
       "general_sale": false,
       "related_locale_ids": {
@@ -8446,7 +8448,7 @@
       ],
       "developer": "Amorphis, Insomnium",
       "publisher": null,
-      "description": "Irving Plaza in Manhattan closes the Amorphis and Insomnium co-headline tour on December 19, 2026, the 25th and final date of a run that began in Boston on November 17. The New York show comes the night after a stop at Reverb in Reading, Pennsylvania, capping an East Coast stretch that also takes in Richmond's Canal Club and Baltimore Soundstage. Texas band Hinayana open.",
+      "description": "Irving Plaza in Manhattan was scheduled to close the Amorphis and Insomnium co-headline tour on December 19, 2026, the 25th and final date of a run that began in Boston on November 17. The New York show came the night after a stop at Reverb in Reading, Pennsylvania, capping an East Coast stretch that also took in Richmond's Canal Club and Baltimore Soundstage. Texas band Hinayana were billed to open.",
       "genres": [
         "Melodic Death Metal",
         "Metal",
@@ -8454,8 +8456,9 @@
       ],
       "image_url": null,
       "source_url": "https://consequence.net/2026/09/amorphis-insomnium-fall-2026-tour/",
-      "general_sale": true,
-      "updated_at": "2026-10-20"
+      "general_sale": false,
+      "updated_at": "2026-12-21",
+      "presale": false
     },
     {
       "release_time": null,
@@ -8471,7 +8474,7 @@
         "UBS Arena, Belmont Park, NY"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "Four months after opening The Burning Up Tour All Over Again with three nights at Madison Square Garden, the Jonas Brothers return to the New York area on Saturday, December 19, 2026, at UBS Arena in Elmont, next to Belmont Park on the Queens-Long Island border. The arena holds close to 19,000. Magnus Ferrell and Deleasa open. It is the last stop before the tour's Newark finale two days later.",
+      "description": "Four months after opening The Burning Up Tour All Over Again with three nights at Madison Square Garden, the Jonas Brothers were scheduled to return to the New York area on Saturday, December 19, 2026, at UBS Arena in Elmont, next to Belmont Park on the Queens-Long Island border. The arena holds close to 19,000. Magnus Ferrell and Deleasa were billed to open. It was the last stop before the tour's Newark finale two days later.",
       "genres": [
         "Pop",
         "Pop Rock",
@@ -8479,10 +8482,10 @@
       ],
       "source_url": "https://www.songkick.com/concerts/43372597-jonas-brothers-at-ubs-arena",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-21T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1052712",
-      "updated_at": "2026-12-15"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-trans-siberian-orchestra-pittsburgh-20261219",
@@ -8497,7 +8500,7 @@
       ],
       "developer": "Trans-Siberian Orchestra",
       "publisher": null,
-      "description": "PPG Paints Arena in Pittsburgh hosts Trans-Siberian Orchestra twice on Saturday, December 19, 2026, with a 2:30 p.m. matinee and a 7:30 p.m. evening show. It falls on one of the last weekends of the winter run, which ends December 30 in St. Louis. Fan club presales were held September 10 and 11, ahead of the general on-sale on September 18.",
+      "description": "PPG Paints Arena in Pittsburgh was set to host Trans-Siberian Orchestra twice on Saturday, December 19, 2026, with a 2:30 p.m. matinee and a 7:30 p.m. evening show. It fell on one of the last weekends of the winter run, which ends December 30 in St. Louis. Fan club presales were held September 10 and 11, ahead of the general on-sale on September 18.",
       "genres": [
         "Symphonic Rock",
         "Holiday",
@@ -8506,10 +8509,10 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Trans-Siberian_Orchestra_4.jpg/960px-Trans-Siberian_Orchestra_4.jpg",
       "source_url": "https://www.ticketnews.com/2026/09/trans-siberian-orchestra-unveils-30th-anniversary-the-ghosts-of-christmas-eve-winter-tour/",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-18T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/transsiberian-orchestra-tickets/artist/780815",
-      "updated_at": "2026-10-19"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-trans-siberian-orchestra-philadelphia-20261220",
@@ -8524,7 +8527,7 @@
       ],
       "developer": "Trans-Siberian Orchestra",
       "publisher": null,
-      "description": "Xfinity Mobile Arena in Philadelphia has the Sunday, December 20, 2026 stop, a 3 p.m. matinee and a 7:30 p.m. evening performance, the day after the Pittsburgh shows. Tickets went on general sale September 18 at 10 a.m. local time, following a Live Nation presale for select dates on September 17. The program pairs the 30th-anniversary staging of The Ghosts of Christmas Eve with a set of holiday songs.",
+      "description": "Xfinity Mobile Arena in Philadelphia was set to host the Sunday, December 20, 2026 stop, a 3 p.m. matinee and a 7:30 p.m. evening performance, the day after the Pittsburgh shows. Tickets went on general sale September 18 at 10 a.m. local time, following a Live Nation presale for select dates on September 17. The program paired the 30th-anniversary staging of The Ghosts of Christmas Eve with a set of holiday songs.",
       "genres": [
         "Symphonic Rock",
         "Holiday",
@@ -8533,10 +8536,10 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Trans-Siberian_Orchestra_4.jpg/960px-Trans-Siberian_Orchestra_4.jpg",
       "source_url": "https://www.ticketnews.com/2026/09/trans-siberian-orchestra-unveils-30th-anniversary-the-ghosts-of-christmas-eve-winter-tour/",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-18T10:00:00-04:00",
-      "general_sale_url": "https://www.ticketmaster.com/transsiberian-orchestra-tickets/artist/780815",
-      "updated_at": "2026-10-19"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "release_time": null,
@@ -9004,7 +9007,8 @@
       "general_sale": true,
       "general_sale_datetime": "2026-07-31T10:00:00+01:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://www.ticketmaster.co.uk/ride-tickets/artist/2062264"
+      "general_sale_url": "https://www.ticketmaster.co.uk/ride-tickets/artist/2062264",
+      "updated_at": "2026-12-21"
     },
     {
       "release_time": null,
@@ -9029,13 +9033,14 @@
       "source_url": "https://www.nme.com/news/music/basement-announce-2027-uk-and-european-tour-3964375",
       "presale": false,
       "general_sale": true,
-      "general_sale_datetime": "2026-08-28T10:00:00+01:00"
+      "general_sale_datetime": "2026-08-28T10:00:00+01:00",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-billy-strings-winter-2027-nashville-20270219",
       "name": "Billy Strings: Winter Tour 2027 - Nashville",
       "release_date": "2027-02-19",
-      "release_time": null,
+      "release_time": "19:30",
       "release_date_approx": false,
       "timezone": "America/Chicago",
       "category": "concert_tour",
@@ -9054,7 +9059,8 @@
       "source_url": "https://www.jambase.com/article/billy-strings-tour-dates-2027-winter",
       "presale": false,
       "general_sale": true,
-      "general_sale_datetime": "2026-09-11T10:00:00-05:00"
+      "general_sale_datetime": "2026-09-11T10:00:00-05:00",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-billy-strings-winter-2027-ryman-20270221",
@@ -10136,7 +10142,7 @@
         "KSPO Dome, Seoul(Olympic Park)"
       ],
       "developer": "EPIK HIGH",
-      "publisher": null,
+      "publisher": "OURS, Shownote",
       "description": "Tablo, Mithra Jin and Tukutz headline KSPO Dome for the first time in Epik High's two-decade career, with three shows on January 22, 2027 at 8pm, January 23 at 6pm and January 24 at 4pm KST. Tickets are sold on Melon Ticket: the STAGE PASS membership presale opened October 2 and the general sale followed on October 7, both at 8pm KST. The Seoul run comes after the trio's 13-city EPIK HIGH 3.0 tour of North America.",
       "genres": [
         "K-Hip-Hop",
@@ -10148,7 +10154,7 @@
       "presale_datetime": "2026-10-02T20:00:00+09:00",
       "general_sale": true,
       "general_sale_datetime": "2026-10-07T20:00:00+09:00",
-      "updated_at": "2026-10-23",
+      "updated_at": "2026-12-21",
       "related_locale_ids": {
         "ko": "ko-epikhigh-2027-concert-seoul-20270122"
       }
@@ -10565,7 +10571,7 @@
       ],
       "developer": "HANRORO",
       "publisher": "Authentic, Wonderlock",
-      "description": "Singer-songwriter HANRORO, known for guitar-driven songs about youthful restlessness since her 2022 debut single, plays her first arena shows with her fifth solo concert, titled Question Mark (물음표). It runs at Inspire Arena near Incheon Airport on January 2, 2027 at 6 p.m. KST and January 3 at 5 p.m. KST, with a standing floor and reserved seats on the second and third levels. Tickets go on sale November 13, 2026 at 6 p.m. KST on both NOL Ticket and Melon Ticket; floor and second-level seats cost 143,000 won and third-level seats 132,000 won. The show runs about two hours and is open to all ages.",
+      "description": "Singer-songwriter HANRORO, known for guitar-driven songs about youthful restlessness since her 2022 debut single, plays her first arena shows with her fifth solo concert, titled Question Mark (물음표). It runs at Inspire Arena near Incheon Airport on January 2, 2027 at 6 p.m. KST and January 3 at 5 p.m. KST, with a standing floor and reserved seats on the second and third levels. Tickets went on sale November 13, 2026 at 6 p.m. KST on both NOL Ticket and Melon Ticket; floor and second-level seats cost 143,000 won and third-level seats 132,000 won. The show runs about two hours and is open to all ages.",
       "genres": [
         "Indie",
         "Rock",
@@ -10582,7 +10588,7 @@
       "related_locale_ids": {
         "ko": "ko-hanroro-question-mark-incheon-20270102"
       },
-      "updated_at": "2026-10-27"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-park-jinyoung-code-seoul-20261107",
@@ -10661,7 +10667,7 @@
       ],
       "developer": "KYUHYUN",
       "publisher": "Antenna, NOL Universe",
-      "description": "Super Junior's Kyuhyun launches his CONTINUE Asia tour at Jangchung Arena in Seoul, named after the EP he releases on November 11 at 6 p.m. KST. The three Seoul shows run December 18 at 8 p.m., December 19 at 6 p.m. and December 20 at 5 p.m. KST, about two hours each, for ages 8 and up. NOL Ticket held the fan club presale from October 26 at 7 p.m. KST and opened general sale October 29 at 8 p.m. KST. Later tour cities have not been announced.",
+      "description": "Super Junior's Kyuhyun was set to launch his CONTINUE Asia tour at Jangchung Arena in Seoul, named after the EP he released on November 11 at 6 p.m. KST. The three Seoul shows were scheduled for December 18 at 8 p.m., December 19 at 6 p.m. and December 20 at 5 p.m. KST, about two hours each, for ages 8 and up. NOL Ticket held the fan club presale from October 26 at 7 p.m. KST and opened general sale October 29 at 8 p.m. KST. Later tour cities had not been announced when the Seoul shows went on sale.",
       "genres": [
         "K-Pop",
         "Ballad",
@@ -10670,15 +10676,15 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014833_p.gif",
       "source_url": "https://otakukart.com/kyuhyun-announces-continue-asia-tour-set-to-begin-in-seoul-this-december/",
       "presale": false,
-      "presale_datetime": "2026-10-26T19:00:00+09:00",
-      "presale_url": "https://nol.yanolja.com/ticket/products/26014833",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-29T20:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014833",
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-kyuhyun-continue-seoul-20261218"
       },
-      "updated_at": "2026-10-30"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-simon-dominic-simon-says-seoul-20270109",
@@ -10709,7 +10715,7 @@
       "related_locale_ids": {
         "ko": "ko-simondominic-simon-says-seoul-20270109"
       },
-      "updated_at": "2026-10-30"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-chenle-leles-show-2-seoul-20261124",
@@ -10882,7 +10888,7 @@
       ],
       "developer": "TOUCHED",
       "publisher": "MPMG Music",
-      "description": "Rock band TOUCHED brings the fifth edition of its winter brand show HIGHLIGHT to Korea University's Hwajung Gymnasium on January 23 (6 p.m.) and January 24 (5 p.m.) KST, a date the band revealed at the end of its Grand Mint Festival 2026 set. The floor is standing and the second level is reserved, with R, S and A seats at 143,000, 132,000 and 121,000 won. Every attendee gets a light-up cheering bracelet, the show runs about 130 minutes, and Melon Ticket opens sales on November 10 at 7 p.m. KST.",
+      "description": "Rock band TOUCHED brings the fifth edition of its winter brand show HIGHLIGHT to Korea University's Hwajung Gymnasium on January 23 (6 p.m.) and January 24 (5 p.m.) KST, a date the band revealed at the end of its Grand Mint Festival 2026 set. The floor is standing and the second level is reserved, with R, S and A seats at 143,000, 132,000 and 121,000 won. Every attendee gets a light-up cheering bracelet, the show runs about 130 minutes, and sales opened on Melon Ticket and NOL Ticket on November 10 at 7 p.m. KST.",
       "genres": [
         "Rock",
         "Band",
@@ -10900,7 +10906,7 @@
       "related_locale_ids": {
         "ko": "ko-touched-highlight-v-seoul-20270123"
       },
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "en-flare-u-where-ure-seoul-20261226",
@@ -10979,7 +10985,7 @@
       "general_sale_datetime": "2026-11-10T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.yes24.com/Perf/61043",
-      "updated_at": "2026-11-10",
+      "updated_at": "2026-12-21",
       "id": "en-jeff-bernat-luv-language-tour-seoul-20270218",
       "name": "Jeff Bernat Live: Luv Language Tour 2027 in Seoul",
       "release_date": "2027-02-18",
@@ -10989,7 +10995,7 @@
       ],
       "developer": "Jeff Bernat",
       "publisher": "Eventim Live Korea",
-      "description": "Filipino-American R&B singer-songwriter Jeff Bernat returns to Korea for the first time in three years with a single show at YES24 Wanderloch Hall in Seodaemun, Seoul, on Thursday, February 18, 2027, at 8 p.m. KST. Seoul sits between Taipei and Tokyo on his Luv Language Asia-Pacific run, and fans can expect 'Call You Mine', 'Cruel' and newer material. Tickets go on sale exclusively through YES24 Ticket on November 10 at noon KST.",
+      "description": "Filipino-American R&B singer-songwriter Jeff Bernat returns to Korea for the first time in three years with a single show at YES24 Wanderloch Hall in Seodaemun, Seoul, on Thursday, February 18, 2027, at 8 p.m. KST. Seoul sits between Taipei and Tokyo on his Luv Language Asia-Pacific run, and fans can expect 'Call You Mine', 'Cruel' and newer material. Tickets went on sale exclusively through YES24 Ticket on November 10 at noon KST.",
       "genres": [
         "R&B",
         "Pop",
@@ -11555,7 +11561,7 @@
       ],
       "developer": "DAY6",
       "publisher": "JYP Entertainment",
-      "description": "DAY6 close out 2026 with their year-end special concert The Present at KSPO Dome, playing December 18 at 7pm, December 19 at 6pm and December 20 at 5pm KST with the arena opened up to 360-degree seating. Every seat costs 154,000 won. NOL sold the shows, with My Day 6th-term fan club presale on November 19 and general sale on November 20 at 8pm KST, plus a separate global booking page. Tickets can only be used by the original buyer.",
+      "description": "DAY6 were set to close out 2026 with their year-end special concert The Present at KSPO Dome, playing December 18 at 7pm, December 19 at 6pm and December 20 at 5pm KST with the arena opened up to 360-degree seating. Every seat cost 154,000 won. NOL sold the shows, with My Day 6th-term fan club presale on November 19 and general sale on November 20 at 8pm KST, plus a separate global booking page. Tickets could only be used by the original buyer.",
       "genres": [
         "K-Rock",
         "Band",
@@ -11564,11 +11570,11 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016335_p.gif",
       "source_url": "https://sports.khan.co.kr/en/article/202611192222007",
       "presale": false,
-      "presale_datetime": "2026-11-19T20:00:00+09:00",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016335",
-      "updated_at": "2026-12-15",
+      "presale_datetime": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21",
       "related_locale_ids": {
         "ko": "ko-day6-the-present-seoul-20261218"
       }
