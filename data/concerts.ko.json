@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -10304,7 +10304,7 @@
         "K-pop",
         "팬콘서트"
       ],
-      "image_url": null,
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261219/20261219-61661.jpg",
       "source_url": "https://www.mydaily.co.kr/page/view/2026121708221759334",
       "presale": false,
       "presale_datetime": null,
@@ -10313,8 +10313,8 @@
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
-      "updated_at": "2026-12-17"
+      "general_sale_url": "https://ticket.yes24.com/Perf/61661",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "ko-attack-on-titan-symphony-from-paradis-seoul-20270312",
@@ -10378,6 +10378,217 @@
       "general_sale_end_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-17"
+    },
+    {
+      "id": "ko-chevon-yoshinani-gaiden-seoul-20270220",
+      "name": "Chevon pre. Yoshinani ~ GAIDEN ~ 2027 in Seoul",
+      "release_date": "2027-02-20",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "예스24 라이브홀"
+      ],
+      "developer": "셰본(Chevon)",
+      "publisher": "엠피엠지",
+      "description": "일본 3인조 록밴드 셰본이 직접 꾸리는 공연 시리즈 'Yoshinani'의 외전을 서울에서 연다. 2027년 2월 20일(토) 오후 6시 예스24 라이브홀 단 하루 공연이며, 한국 얼터너티브 록밴드 쏜애플이 게스트로 같은 무대에 선다. 2026년 4월 첫 내한 단독 공연 이후 다시 찾는 서울 무대다. 1층 스탠딩·2층 지정석 모두 9만9000원이고 1인 2매까지 살 수 있으며, 예스24 티켓 단독 판매로 12월 22일(화) 오후 6시에 예매가 열린다.",
+      "genres": [
+        "J-pop",
+        "록",
+        "내한"
+      ],
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261215/20261215-61610.jpg",
+      "source_url": "https://sports.khan.co.kr/en/article/202612090619007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-22T18:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.yes24.com/Perf/61610",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-minami-timesick-traveler-seoul-20270327",
+      "name": "Minami(美波) Timesick Traveler 2027 in Seoul",
+      "release_date": "2027-03-27",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "예스24 라이브홀"
+      ],
+      "developer": "미나미(Minami)",
+      "publisher": "엠피엠지",
+      "description": "일본 싱어송라이터 미나미가 2027년 투어 'Timesick Traveler 2027'의 서울 공연을 연다. 3월 27일(토)과 28일(일) 이틀 모두 오후 6시 예스24 라이브홀에서 시작한다. 일본 나고야·오사카·도쿄 공연에 이어지는 일정이며 신곡 'The Lost Seasons'를 내건 투어다. 티켓은 1층 스탠딩과 2층 지정석 모두 11만원으로 회차별 1인 2매 제한이 있고, 예스24 티켓 단독으로 12월 16일 오후 6시부터 판매 중이다. 초등학생 이상 관람할 수 있다.",
+      "genres": [
+        "J-pop",
+        "내한"
+      ],
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61530.jpg",
+      "source_url": "https://sports.khan.co.kr/en/article/202612090619007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-16T18:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.yes24.com/Perf/61530",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-kimyongbin-donghaeng-busan-20270227",
+      "name": "김용빈 전국투어 콘서트 '동행' in 부산",
+      "release_date": "2027-02-27",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "부산 벡스코(오디토리움)"
+      ],
+      "developer": "김용빈",
+      "publisher": "티엠이그룹·오네스타컴퍼니",
+      "description": "'미스터트롯3' 진 김용빈의 첫 전국투어 '동행'이 부산을 찾는다. 2027년 2월 27일(토) 오후 5시와 28일(일) 오후 3시, 벡스코 오디토리움에서 두 차례 공연하며 러닝타임은 120분이다. 대구·성남·대전·전주에 이어 발표된 지역으로, 좌석은 SR석 16만5000원·R석 14만3000원·S석 13만2000원이다. 예스24 티켓 단독 판매이며 일반 예매는 12월 22일(화) 오후 8시에 열린다. 8세 이상 관람 가능하다.",
+      "genres": [
+        "트로트",
+        "콘서트"
+      ],
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61579.jpg",
+      "source_url": "https://www.jemin.com/news/articleView.html?idxno=852243",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-22T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.yes24.com/Perf/61579",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-kimyongbin-donghaeng-jeonju-20270213",
+      "name": "김용빈 전국투어 콘서트 '동행' in 전주",
+      "release_date": "2027-02-13",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "한국소리문화의전당(모악당)"
+      ],
+      "developer": "김용빈",
+      "publisher": "티엠이그룹·오네스타컴퍼니",
+      "description": "김용빈 전국투어 '동행'의 전주 공연은 2027년 2월 13일(토) 오후 5시, 14일(일) 오후 3시 한국소리문화의전당 모악당에서 열린다. 투어 네 번째 도시로, 주관은 대박기획이 맡고 제작은 밝은누리가 한다. 예스24 티켓에서 12월 15일 오후 8시 단독 판매를 시작했으며 가격은 SR석 16만5000원, R석 14만3000원, S석 13만2000원이다. 공연 시간은 약 120분이다.",
+      "genres": [
+        "트로트",
+        "콘서트"
+      ],
+      "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-61493.jpg",
+      "source_url": "https://topstarnews.net/news/articleView.html?idxno=16297913",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-15T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://ticket.yes24.com/Perf/61493",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-kimyongbin-donghaeng-daegu-20261225",
+      "name": "김용빈 전국투어 콘서트 '동행' in 대구",
+      "release_date": "2026-12-25",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "대구 엑스코(컨벤션홀)"
+      ],
+      "developer": "김용빈",
+      "publisher": "티엠이그룹·오네스타컴퍼니",
+      "description": "김용빈의 첫 전국투어 '동행'은 크리스마스 대구에서 막을 올린다. 12월 25일(금) 오후 5시와 26일(토) 오후 3시 엑스코 5층 컨벤션홀 공연으로, 11월 20일 오후 8시 예스24 티켓 예매가 열리자 두 회차가 곧바로 매진됐다. 같은 건물 지하 2층 특별전시장에서는 12월 18일부터 이듬해 1월 17일까지 사진전 'Belle Epoque'가 따로 열려 공연 당일 함께 둘러볼 수 있다. 9월 서울 단독 콘서트가 취소된 뒤 새로 꾸린 투어다.",
+      "genres": [
+        "트로트",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16280721",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-kimyongbin-donghaeng-seongnam-20270109",
+      "name": "김용빈 전국투어 콘서트 '동행' in 성남",
+      "release_date": "2027-01-09",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "성남아트센터(오페라하우스)"
+      ],
+      "developer": "김용빈",
+      "publisher": "티엠이그룹·오네스타컴퍼니",
+      "description": "김용빈 '동행' 투어의 두 번째 공연지는 성남아트센터 오페라하우스다. 2027년 1월 9일(토) 오후 5시, 10일(일) 오후 3시 두 회차로 진행되며, 대구와 달리 NOL 티켓에서 판매해 12월 2일 오후 8시에 예매가 열렸다. 티켓은 12월 17~18일 일괄 배송됐고 공연은 약 120분, 8세 이상 관람할 수 있다. 장애 1~3급(동반 1인)과 4~6급(본인) 10% 할인이 있다.",
+      "genres": [
+        "트로트",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://nol.yanolja.com/ticket/products/26017205",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-02T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017205",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "ko-alien-stage-3d-live-museum-seoul-20270130",
+      "name": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL-",
+      "release_date": "2027-01-30",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "이화여자대학교(대강당)"
+      ],
+      "developer": "에일리언 스테이지(ALIEN STAGE)",
+      "publisher": "Frontier Works",
+      "description": "한국 웹애니메이션 '에일리언 스테이지'의 첫 3D 라이브 월드투어가 서울에서 시작한다. 2027년 1월 30일(토)과 31일(일) 이화여자대학교 대강당에서 열리며, 이후 4월 로스앤젤레스, 5월 도쿄로 이어진다. 미지·틸·현아·수아·이반·루카 등 캐릭터가 3DCG로 무대에 서는 공연으로 성우나 출연진은 직접 오르지 않는다. 전석 지정 13만원, 12세 이상 관람가, 120분 동안 인터미션 없이 진행되며 멜론티켓에서 판매한다.",
+      "genres": [
+        "애니메이션",
+        "3D 라이브"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121616232795a4ea07-f9aa-4382-a753-dad9d4bc3d2c.jpg",
+      "source_url": "https://kai-you.net/article/97039",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-21"
     }
   ]
 }
