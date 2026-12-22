@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -12245,6 +12245,246 @@
       "general_sale_end_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-18"
+    },
+    {
+      "id": "en-kickflip-kick-off-the-wall-seoul-20270129",
+      "name": "2027 KickFlip the 1st Tour <KICK OFF THE WALL> in Seoul",
+      "release_date": "2027-01-29",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS Arena, Seoul"
+      ],
+      "developer": "KickFlip",
+      "publisher": "JYP Entertainment",
+      "description": "JYP Entertainment's seven-member boy group KickFlip start their first headlining tour with three nights at KBS Arena in Gangseo District, Seoul, from January 29 to 31, 2027, just after the group's second debut anniversary on January 20. The poster went up on December 14, and Seoul is the opening leg before Hong Kong, Taipei, Jakarta, Bangkok and Singapore, eight shows in six cities. Show times, prices and the ticketing schedule had not been announced in the reports checked.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202612141610007/",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-lee-changsub-onknown-seoul-20270130",
+      "name": "2027 LEE CHANG SUB Solo Concert <Onknown>",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Jangchung Arena, Seoul"
+      ],
+      "developer": "LEE CHANG SUB",
+      "publisher": "Fantagio",
+      "description": "BTOB vocalist Lee Changsub returns to Jangchung Arena for two solo shows titled Onknown: January 30, 2027 at 6pm and January 31 at 5pm KST, following his theater-style Unknown tour of seven Korean cities in late 2026. Tickets are sold on NOL Ticket. The fromm membership presale ran December 14 from 8pm, and general sale opened December 15 at 8pm KST. Seats with soundcheck cost 187,000 won, second-floor reserved seats 154,000 won, and preschool children are not admitted.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://nol.yanolja.com/ticket/products/26017268",
+      "presale": false,
+      "presale_datetime": "2026-12-14T20:00:00+09:00",
+      "presale_end_datetime": "2026-12-15T16:59:00+09:00",
+      "presale_url": "https://nol.yanolja.com/ticket/products/26017268",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-15T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017268",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-kim-sungkyu-lv5-legacy-of-vows-seoul-20270129",
+      "name": "KIM SUNG KYU LIVE [LV5 : LEGACY OF VOWS] in Seoul",
+      "release_date": "2027-01-29",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "Kim Sung Kyu",
+      "publisher": "Billions",
+      "description": "INFINITE's Kim Sungkyu marks the 15th anniversary of his solo debut with LV5 : LEGACY OF VOWS, the fifth edition of his LV concert series. The Asia tour, announced at midnight KST on December 14, opens with three consecutive nights at Olympic Hall in Seoul's Olympic Park from January 29 to 31, 2027, before moving to Kuala Lumpur, Tokyo, Hong Kong, Kaohsiung, Osaka, Taipei and Macau through April. Seoul start times and ticket dates had not been confirmed in the reports checked.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://technosports.co.in/kim-sungkyu-asia-tour/",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-boynextdoor-knock-on-vol2-final-incheon-20270529",
+      "name": "BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' FINAL in Incheon",
+      "release_date": "2027-05-29",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Incheon Munhak Stadium, Incheon"
+      ],
+      "developer": "BOYNEXTDOOR",
+      "publisher": "KOZ Entertainment",
+      "description": "BOYNEXTDOOR will close their first world tour, KNOCK ON Vol.2, with two stadium shows at the main stadium of Incheon Munhak Stadium on May 29 and 30, 2027, the group's first stadium concerts and timed around their May 30 debut anniversary. KOZ Entertainment announced the finale on Weverse on December 9, alongside a Japan encore at ZOZO Marine Stadium on April 17 and 18. Ticket details for Incheon will be posted on the group's Weverse later.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202612091827017",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-seo-eunkwang-lights-on-seoul-20270102",
+      "name": "2027 SEO EUNKWANG CONCERT <LIGHTS ON> in Seoul",
+      "release_date": "2027-01-02",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "Seo Eun Kwang",
+      "publisher": null,
+      "description": "BTOB leader Seo Eunkwang opens 2027 with his solo concert LIGHTS ON at Olympic Hall in Olympic Park: Saturday, January 2 at 6pm and Sunday, January 3 at 5pm KST, about 120 minutes each. NOL Ticket ran the fan club presale from December 9 at 7pm and general sale from December 11 at 7pm KST. VIP seats with soundcheck are 187,000 won and regular seats 154,000 won, with a four-ticket limit per show. He takes the show to Taipei on January 16.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://nol.yanolja.com/ticket/products/26017443",
+      "presale": false,
+      "presale_datetime": "2026-12-09T19:00:00+09:00",
+      "presale_end_datetime": "2026-12-10T23:59:00+09:00",
+      "presale_url": "https://nol.yanolja.com/ticket/products/26017443",
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-11T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26017443",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-onf-city-of-onf-day-and-night-seoul-20270109",
+      "name": "2027 ONF CONCERT [CITY OF ONF : DAY and NIGHT]",
+      "release_date": "2027-01-09",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS Arena, Seoul"
+      ],
+      "developer": "ONF",
+      "publisher": "KI Entertainment, BIGC",
+      "description": "ONF begin their eleventh year with CITY OF ONF : DAY and NIGHT, two nights at KBS Arena in Seoul on January 9, 2027 at 6pm and January 10 at 4pm KST. It is their first solo concert since THE MAP: BEYOND THE HORIZON at Olympic Hall in January 2026. Tickets are on Ticketlink: the FUSE fan club presale opened November 27 at 8pm and general sale November 30 at 8pm KST.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202611200701007",
+      "presale": false,
+      "presale_datetime": "2026-11-27T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-kim-jaejoong-j-party-real-seoul-20270123",
+      "name": "2027 KIM JAE JOONG J-Party Asia Tour Concert \"RE:AL\" in Seoul",
+      "release_date": "2027-01-23",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS Arena, Seoul"
+      ],
+      "developer": "Kim Jae Joong",
+      "publisher": "iNKODE Entertainment",
+      "description": "Kim Jaejoong's annual birthday-season J-Party comes to KBS Arena in Seoul on January 23 and 24, 2027 under the title RE:AL, a show about memories and the many versions of himself across time. It follows his JX 2026 TOUR CONCERT CORE encore shows at BEXCO in Busan on January 1 to 3. Tickets are handled by Ticketlink; start times were not included in the announcement made on December 10.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202612101449007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-lee-junho-twilight-fancon-seoul-20270115",
+      "name": "2027 LEE JUNHO FAN-CON [Twilight]",
+      "release_date": "2027-01-15",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "Olympic Park, Seoul(Ticketlink Live Arena)"
+      ],
+      "developer": "LEE JUNHO",
+      "publisher": "O3 Collective",
+      "description": "2PM's Lee Junho, also known for his acting, holds his fan concert Twilight at Ticketlink Live Arena in Seoul's Olympic Park over three days from January 15 to 17, 2027. It is his first solo fan concert in about two years, since Midnight Sun in January 2025. Tickets went on sale on Ticketlink on the afternoon of December 3, and O3 Collective said the next day that every show had sold out.",
+      "genres": [
+        "K-Pop",
+        "Fan Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://sports.khan.co.kr/en/article/202612040831007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-22"
     }
   ]
 }
