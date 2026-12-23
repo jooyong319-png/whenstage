@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-23",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -4194,9 +4194,10 @@
       ],
       "image_url": null,
       "source_url": "https://tvfan.kyodo.co.jp/music/news-music/1513392",
-      "presale": true,
+      "presale": false,
       "presale_datetime": null,
-      "presale_url": "https://smam.jp/s/sma01/ticket/detail/2512_ticket_26052201?ima=2922"
+      "presale_url": "https://smam.jp/s/sma01/ticket/detail/2512_ticket_26052201?ima=2922",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bimi-live-galley-tour-2026-tokyo-20261103",
@@ -5924,11 +5925,11 @@
       "presale_datetime": "2026-08-05T19:00:00+09:00",
       "presale_end_datetime": "2026-08-16T23:59:00+09:00",
       "presale_url": "https://eplus.jp/megashinnosuke/",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-15T10:00:00+09:00",
       "general_sale_end_datetime": "2026-12-14T18:00:00+09:00",
       "general_sale_url": "https://eplus.jp/megashinnosuke/",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-city-garden-machida-20261219",
@@ -6016,10 +6017,10 @@
       "image_url": "https://portal-media-org.avexnet.jp/wp-content/news/uploads/Chevon_260314.jpg",
       "source_url": "https://avexnet.jp/news/1031810",
       "presale": false,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-06-20T10:00:00+09:00",
       "general_sale_url": "https://w.pia.jp/t/chevon-tour2026/",
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-mwam-firestarter-tour-osaka-20261221",
@@ -7012,11 +7013,11 @@
       "timezone": "Asia/Tokyo",
       "publisher": null,
       "image_url": null,
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-12T15:00:00+09:00",
       "presale_end_datetime": "2026-12-20T23:59:00+09:00",
       "presale_url": "https://l-tike.com/st1/wasuta-official-lastlive",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-23"
     },
     {
       "release_date_approx": false,
@@ -8320,10 +8321,10 @@
       "presale_datetime": "2026-09-15T13:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2641922",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-21T13:00:00+09:00",
       "general_sale_url": null,
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-12-23",
       "id": "ja-txt-steal-the-wind-fukuoka-20261219",
       "name": "TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN（福岡公演）",
       "release_date": "2026-12-19",
@@ -8556,10 +8557,10 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-21T10:00:00+09:00",
       "general_sale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2641995",
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-12-23",
       "id": "ja-kinniku-shojo-tai-2026-live-final-20261220",
       "name": "筋肉少女帯 2026 ライブファイナル",
       "release_date": "2026-12-20",
@@ -8613,10 +8614,10 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-07T10:00:00+09:00",
       "general_sale_url": "https://w.pia.jp/t/lesserafim2026/",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-23",
       "id": "ja-le-sserafim-pureflow-kyocera-dome-20261219",
       "name": "2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA",
       "release_date": "2026-12-19",
@@ -8978,10 +8979,10 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-06-13T10:00:00+09:00",
       "general_sale_url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/",
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-12-23",
       "id": "ja-a-perfect-circle-puscifer-osaka-20261217",
       "name": "A Perfect Circle plus Special Guest PUSCIFER 大阪公演",
       "release_date": "2026-12-17",
@@ -9925,7 +9926,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-23",
       "id": "ja-luka-sulic-road-to-joy-osaka-20270325",
       "name": "LUKA SULIC「ROAD TO JOY TOUR」大阪公演",
       "release_date": "2027-03-25",
@@ -9942,7 +9943,7 @@
       ],
       "image_url": "https://www.udo.jp/media/L4zzBDEiD68ur0MOjGZYwl8CoAthGQ5WkAKP962c.jpg",
       "source_url": "https://www.udo.jp/shows/LukaSulic27",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-15T12:00:00+09:00",
       "presale_end_datetime": "2026-12-20T23:59:00+09:00",
@@ -9955,7 +9956,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-23",
       "id": "ja-luka-sulic-road-to-joy-tokyo-20270326",
       "name": "LUKA SULIC「ROAD TO JOY TOUR」東京公演",
       "release_date": "2027-03-26",
@@ -9972,7 +9973,7 @@
       ],
       "image_url": "https://www.udo.jp/media/L4zzBDEiD68ur0MOjGZYwl8CoAthGQ5WkAKP962c.jpg",
       "source_url": "https://www.udo.jp/shows/LukaSulic27",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-15T12:00:00+09:00",
       "presale_end_datetime": "2026-12-20T23:59:00+09:00",
@@ -10009,7 +10010,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-23",
       "id": "ja-sunny-day-service-1997-30th-nhk-hall-20270404",
       "name": "サニーデイ・サービス 1997〜「愛と笑いの夜」「サニーデイ・サービス」30周年記念再演コンサート〜",
       "release_date": "2027-04-04",
@@ -10026,7 +10027,7 @@
       ],
       "image_url": "https://cdn.fujirockfestival.com/smash/tour/olU3M3dtR53pNdhCgLrtYcDzUS1rKN8Jzig2HQVE.jpg",
       "source_url": "https://smash-jpn.com/live/?id=4829",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-08T19:00:00+09:00",
       "presale_end_datetime": "2026-12-21T23:59:00+09:00",
@@ -10039,7 +10040,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "fanmeeting",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-23",
       "id": "ja-choi-jin-hyuk-happy-jin-hyuk-day-20270211",
       "name": "2027 CHOI JIN HYUK Fanmeeting in JAPAN [HAPPY JIN HYUK DAY]",
       "release_date": "2027-02-11",
@@ -10055,7 +10056,7 @@
       ],
       "image_url": "https://prcdn.freetls.fastly.net/release_image/44784/389/44784-389-db818b0a714b8e7e4a9383f01570a704-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "source_url": "https://prtimes.jp/main/html/rd/p/000000389.000044784.html",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-12T18:00:00+09:00",
       "presale_end_datetime": "2026-12-22T23:59:00+09:00",
@@ -10282,8 +10283,8 @@
       "source_url": "https://www.docomo.ne.jp/info/news_release/2026/12/10_00.html",
       "presale": true,
       "general_sale": false,
-      "presale_datetime": "2026-12-11T18:00:00+09:00",
-      "presale_end_datetime": "2026-12-20T23:59:00+09:00",
+      "presale_datetime": "2027-01-08T18:00:00+09:00",
+      "presale_end_datetime": null,
       "presale_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
       "festival_days": [
         {
@@ -10303,7 +10304,7 @@
         }
       ],
       "description": "NTTドコモ主催の大型ライブイベントの第2回。2027年4月17日（土）・18日（日）にMUFGスタジアム（国立競技場）で行われ、B'zが両日のヘッドライナーを務める。17日はちゃんみなとHANA、18日はSUPER BEAVERが共演。両日とも開場15:30／開演17:30の予定。出演4組のファンクラブ会員先行（抽選）は12月11日18:00から20日23:59までd ticketで受け付け、続いて「ドコモ MAX」契約者向け先行が1月8日18:00から24日23:59まで行われる。一般発売と料金はリリースに記載がない。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-harem-scarem-rise-from-the-wreckage-20270408",
@@ -10381,7 +10382,7 @@
       ],
       "image_url": null,
       "source_url": "https://japanjam.jp/",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-18T15:00:00+09:00",
       "presale_end_datetime": "2026-12-21T16:00:00+09:00",
@@ -10435,7 +10436,7 @@
         }
       ],
       "description": "ロッキング・オン・ジャパンがゴールデンウィークに開く野外フェス。2027年は5月1日（土）から4日（火・祝）までの4日間、千葉市蘇我スポーツ公園に4つのステージを設ける。12月17日に第1弾として10-FEET、アイナ・ジ・エンド、緑黄色社会、My Hair is Badら26組と出演日が発表された。第1次抽選先行はシステムの緊急メンテナンスで1日延期され、12月18日15:00から21日16:00まで公式アプリ「Jフェス」だけで受け付ける。第2弾の出演者発表は1月下旬の予定。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-dead-pop-festival-2027-20270410",
@@ -10457,13 +10458,13 @@
       ],
       "image_url": null,
       "source_url": "https://deadpopfest.com/en/about/",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-04T18:00:00+09:00",
       "presale_end_datetime": "2026-12-20T23:59:00+09:00",
       "presale_url": "https://t.pia.jp/en/pia/event/event.do?eventBundleCd=b2667181",
       "description": "「壁を壊す」を合言葉にSiMが主催する野外フェス。2027年4月10日（土）・11日（日）に川崎市東扇島東公園の特設会場で開かれ、両日とも開場9:00／開演11:30。第1弾として[Alexandros]、THE ORAL CIGARETTES、HEY-SMITH、Kroi、花冷え。、打首獄門同好会などが発表されたが、日割りはまだ出ていない。オフィシャル3次先行（抽選）は12月4日18:00から20日23:59までぴあで受け付けている。雨天決行、荒天時は中止の場合がある。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-zerobaseone-into-the-v-tokyo-20270312",
@@ -10484,13 +10485,13 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Zerobaseone%2C_2026.jpg/500px-Zerobaseone%2C_2026.jpg",
       "source_url": "https://kstyle.com/article.ksn?articleNo=2287184",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-03T20:00:00+09:00",
       "presale_end_datetime": "2026-12-21T23:59:00+09:00",
       "presale_url": "https://cf.zerobaseone.jp/feature/2027zwt_intothev",
       "description": "ソウルを皮切りに10都市を回るZEROBASEONEのワールドツアー、唯一の日本公演。有明アリーナで3日間行われ、2027年3月12日（金）は開場18:00／開演19:00、13日（土）は開場17:00／開演18:00、14日（日）は開場15:00／開演16:00。指定席14,850円、アップグレードシート24,200円。ZEROSE JAPAN会員の1次先行は12月9日に締め切られ、年・月コースとも申し込める2次先行が12月16日12:00から21日23:59まで受け付けられている。一般発売は未発表。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-marcy-arena-tour-2027-20271102",
@@ -10709,6 +10710,289 @@
       "general_sale": false,
       "description": "日本を代表する野外ロックフェスの2027年開催。7月23日（金）・24日（土）・25日（日）の3日間、新潟県湯沢町の苗場スキー場で行われ、1997年の初回から30周年の節目にあたる。日程は2026年大会の最終日となった7月26日、会場の入場ゲートで発表され、公式レポートサイト「FUJIROCK EXPRESS」が伝えた。出演者、チケットの料金と発売日、キャンプサイトや駐車場の受付については、12月19日時点で公式の発表を確認できていない。",
       "updated_at": "2026-12-19"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": null,
+      "publisher": null,
+      "id": "ja-boa-the-live-finale-tokyo-garden-theater-20270108",
+      "name": "2026 BoA the LIVE FINALE",
+      "release_date": "2027-01-08",
+      "category": "concert_tour",
+      "platforms": [
+        "東京ガーデンシアター"
+      ],
+      "developer": "BoA",
+      "genres": [
+        "K-POP",
+        "J-POP"
+      ],
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000183864.html",
+      "description": "日本デビュー25周年と、バンドの生演奏で歌を聴かせるライブシリーズ「BoA the LIVE」20周年が重なった記念イヤーを締めくくる特別公演。2027年1月8日（金）に東京ガーデンシアターで1日限り開催される。2026年9月に福岡国際会議場、Zepp Namba、パシフィコ横浜を回った「BoA the LIVE 2026」では訪れなかった東京でのフィナーレとなる。11月には8年ぶりの日本オリジナルミニアルバム『歩幅』を配信リリースしている。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "18:30",
+      "publisher": null,
+      "id": "ja-tnt-supernova-budokan-20270204",
+      "name": "T.N.T SPECIAL ONEMAN LIVE at 日本武道館「SUPERNOVA」",
+      "release_date": "2027-02-04",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "T.N.T",
+      "genres": [
+        "ロック",
+        "J-ROCK"
+      ],
+      "source_url": "https://lp.p.pia.jp/article/news/528608/index.html",
+      "description": "手越祐也、Furutatsu、kyohey、Ryu.の4人によるロックバンドT.N.T（The Next Trigger）の初の日本武道館単独公演。2027年2月4日（木）17時30分開場、18時30分開演予定で、全席指定11,000円（税込）。2026年の全国ツアー東京公演の千秋楽で発表された。当日はWOWOWライブでの生中継とLeminoでの配信も予定されており、ボーカルの手越にとっても初の武道館の舞台となる。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "19:00",
+      "publisher": null,
+      "id": "ja-tendouji-easypunk-budokan-20270219",
+      "name": "TENDOUJI \"日本武道館\"単独公演『EASYPUNK』",
+      "release_date": "2027-02-19",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "TENDOUJI",
+      "genres": [
+        "ロック",
+        "パンク"
+      ],
+      "source_url": "https://eplus.jp/tendouji/",
+      "description": "「EASYPUNK」を掲げる4人組ロックバンドTENDOUJIの初の日本武道館ワンマン。2027年2月19日（金）18時開場、19時開演。前方シートで観覧できる記念品付きの「天童児VIP」15,000円のほか、一般8,800円、Under22は5,000円、Under18は2,500円と若い世代向けの料金が用意されている。2026年はゲストバンドを迎えた全国対バンツアー「EASY PUNK PARK」で各地を回り、この公演に向けて走ってきた。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "17:30",
+      "publisher": null,
+      "id": "ja-himehina-live-2027-budokan-20270713",
+      "name": "HIMEHINA LIVE 2027「BUDOKAN（仮）」",
+      "release_date": "2027-07-13",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "HIMEHINA",
+      "genres": [
+        "VTuber",
+        "J-POP"
+      ],
+      "source_url": "https://kai-you.net/article/96745",
+      "description": "田中ヒメと鈴木ヒナによるバーチャルアーティストユニットHIMEHINAの初の日本武道館ワンマンライブ。2027年7月13日（火）16時30分開場、17時30分開演予定で、一般指定席は11,000円（税込）。2023年に掲げた「5年以内の武道館ワンマン」という目標を約4年で実現する公演で、2026年10月4日、SGC HALL ARIAKEでのワールドツアー最終日に発表された。最速先行の抽選受付は10月18日で締め切られている。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": null,
+      "publisher": "クリエイティブマンプロダクション",
+      "id": "ja-gmo-sonic-2027-20270403",
+      "name": "GMO SONIC 2027",
+      "release_date": "2027-04-03",
+      "category": "festival",
+      "platforms": [
+        "GMOアリーナさいたま"
+      ],
+      "developer": null,
+      "genres": [
+        "フェスティバル",
+        "EDM",
+        "ダンス"
+      ],
+      "source_url": "https://thatfestivalsite.com/article/GMO%20SONIC%202027%20Announced%20with%20New%20April%20Dates",
+      "description": "2023年に始まったダンスミュージックの大型フェスGMO SONICの2027年開催。4月3日（土）・4日（日）の2日間、改修を終えてさいたまスーパーアリーナから改称したGMOアリーナさいたまで行われ、同アリーナのグランドオープンを飾るイベントと位置付けられている。これまでの1月開催から初めて春に移る。制作はサマーソニックも手がけるクリエイティブマンプロダクション。出演者とチケットの詳細は12月23日時点で未発表。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": true,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "12:30",
+      "publisher": "CENTRAL実行委員会",
+      "id": "ja-central-27-the-first-take-yokohama-20270403",
+      "name": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+      "release_date": "2027-04-03",
+      "category": "festival",
+      "platforms": [
+        "Kアリーナ横浜"
+      ],
+      "developer": null,
+      "genres": [
+        "フェスティバル",
+        "J-POP",
+        "複数アーティスト"
+      ],
+      "source_url": "https://realsound.jp/2026/12/post-2614154.html",
+      "presale_datetime": "2026-12-15T10:00:00+09:00",
+      "presale_end_datetime": "2027-01-11T23:59:00+09:00",
+      "presale_url": "https://eplus.jp/central27/",
+      "festival_days": [
+        {
+          "date": "2027-04-03",
+          "lineup": [
+            "Ayumu Imazu",
+            "幾田りら",
+            "オーイシマサヨシ",
+            "Kvi Baba",
+            "SIX LOUNGE",
+            "ZICO",
+            "SWEET STEADY",
+            "tuki.",
+            "電気グルーヴ",
+            "乃木坂46",
+            "日向坂46",
+            "LANA"
+          ]
+        },
+        {
+          "date": "2027-04-04",
+          "lineup": [
+            "Aooo",
+            "サンボマスター",
+            "Juice=Juice",
+            "CHiCO with HoneyWorks",
+            "TOMORROW X TOGETHER",
+            "ナナヲアカリ",
+            "NOMELON NOLEMON",
+            "Hump Back",
+            "BEYOOOOONDS",
+            "MAZZEL",
+            "ゆず"
+          ]
+        }
+      ],
+      "description": "横浜みなとみらいの複数会場を舞台にした都市型音楽フェスの3回目。2027年4月3日（土）・4日（日）、Kアリーナ横浜、ぴあアリーナMM、赤レンガパーク特設会場、KT Zepp Yokohamaと無料エリアの臨港パークで開かれ、今回は全会場を行き来できる周遊型になる。YouTubeチャンネル「THE FIRST TAKE」が初めてキュレーションを担当。第1弾で乃木坂46、ゆず、TOMORROW X TOGETHERら23組が発表され、オフィシャル先行抽選は1月11日まで。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "19:00",
+      "publisher": "SMASH",
+      "id": "ja-vulfpeck-budokan-20270524",
+      "name": "Vulfpeck 日本武道館公演",
+      "release_date": "2027-05-24",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "Vulfpeck",
+      "genres": [
+        "ファンク",
+        "洋楽",
+        "来日公演"
+      ],
+      "source_url": "https://metropolisjapan.com/events/vulfpeck-tokyo-2027/",
+      "description": "米ミシガン出身のファンクバンドVulfpeckが、日本で初めて行う単独公演。会場は日本武道館で、2027年5月24日（月）18時開場、19時開演。バンドは2025年のFUJI ROCK FESTIVALでヘッドライナーとして日本初ステージを踏んでおり、それ以来の来日となる。招聘はSMASHとHOT STUFF PROMOTION。ジャック・ストラットン、ジョー・ダートらコアメンバーによるミニマルなリズム隊の演奏が持ち味だ。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "19:00",
+      "publisher": "SMASH",
+      "id": "ja-the-hu-warrior-chant-tokyo-20270323",
+      "name": "THE HU WARRIOR CHANT TOUR JAPAN 2027（東京）",
+      "release_date": "2027-03-23",
+      "category": "concert_tour",
+      "platforms": [
+        "YEBISU THE GARDEN HALL"
+      ],
+      "developer": "THE HU",
+      "genres": [
+        "ロック",
+        "メタル",
+        "来日公演"
+      ],
+      "source_url": "https://metropolisjapan.com/events/the-hu-tokyo-2027/",
+      "description": "モンゴルの伝統的な喉歌と馬頭琴をヘヴィメタルに融合させたバンドTHE HUの、初の日本ヘッドライン・ツアー初日。2027年3月23日（火）、恵比寿のYEBISU THE GARDEN HALLで18時開場、19時開演。2022年のフジロック出演以来の来日で、9月に出した新作『HUN』を携えた公演となる。日本公演は東京と翌日の大阪の2本のみ。ローソンチケットでは一般発売前の表示となっている。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": null,
+      "publisher": "SMASH",
+      "id": "ja-the-hu-warrior-chant-osaka-20270324",
+      "name": "THE HU WARRIOR CHANT TOUR JAPAN 2027（大阪）",
+      "release_date": "2027-03-24",
+      "category": "concert_tour",
+      "platforms": [
+        "UMEDA CLUB QUATTRO（大阪・梅田）"
+      ],
+      "developer": "THE HU",
+      "genres": [
+        "ロック",
+        "メタル",
+        "来日公演"
+      ],
+      "source_url": "https://l-tike.com/thehu/",
+      "description": "モンゴル発のロックバンドTHE HUによる日本ツアー2本のうち、最終日となる大阪公演。2027年3月24日（水）、梅田CLUB QUATTROで行われる。前日の恵比寿YEBISU THE GARDEN HALLに比べて小さなライブハウスで、近い距離で喉歌とヘヴィなバンドサウンドを体感できる一夜になる。開場・開演時刻と一般発売日は12月23日時点で確認できておらず、ローソンチケットでは発売前と表示されている。"
+    },
+    {
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "image_url": null,
+      "presale": false,
+      "general_sale": false,
+      "updated_at": "2026-12-23",
+      "release_time": "17:30",
+      "publisher": null,
+      "id": "ja-milk-arena-tour-2027-dx-yoyogi-20270508",
+      "name": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」（東京）",
+      "release_date": "2027-05-08",
+      "category": "concert_tour",
+      "platforms": [
+        "国立代々木競技場（第一体育館）"
+      ],
+      "developer": "M!LK",
+      "genres": [
+        "J-POP",
+        "ボーイズグループ"
+      ],
+      "source_url": "https://live-events.a-jp.org/soko/pickup/e/12432.html",
+      "description": "5人組ボーカルダンスグループM!LKのアリーナツアー「シャカリキレボリューションDX」の東京公演で、国立代々木競技場第一体育館での3日間。5月8日（土）17時30分、9日（日）17時30分、10日（月）17時開演。ツアーは4月10日の北海道・真駒内から7月25日の広島まで7都市19公演で、結成12周年の11月24日の生配信で発表された。チケットは全席12,500円（税込）。ファンクラブ先行は12月6日に締め切られ、一般発売は未発表。"
     }
   ]
 }
