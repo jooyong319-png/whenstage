@@ -4187,7 +4187,7 @@
       ],
       "developer": "jo0ji",
       "publisher": "ソニーミュージック",
-      "description": "シンガーソングライターのjo0jiが、自身最大規模となる全国ツアー「jo0ji one-man tour 2026『いかり』」を開催する。11月1日の神奈川・KT Zepp Yokohamaを皮切りに、金沢・大阪・高松・広島・北海道・福岡・愛知・東京・宮城を巡り、12月19日のSENDAI GIGSまで全10公演を行う。全国6か所のZeppを含む会場で、チケットはスタンディング6,000円、2階指定席7,000円。ファンクラブ「潮風交流センター」での最速先行が実施されている。",
+      "description": "シンガーソングライターのjo0jiが、自身最大規模となる全国ツアー「jo0ji one-man tour 2026『いかり』」を予定していた。11月1日の神奈川・KT Zepp Yokohamaを皮切りに、金沢・大阪・高松・広島・北海道・福岡・愛知・東京・宮城を巡り、12月19日のSENDAI GIGSまで全10公演が組まれていた。全国6か所のZeppを含む会場で、チケットはスタンディング6,000円、2階指定席7,000円。ファンクラブ「潮風交流センター」での最速先行が実施されていた。",
       "genres": [
         "J-POP",
         "ツアー"
@@ -4196,7 +4196,7 @@
       "source_url": "https://tvfan.kyodo.co.jp/music/news-music/1513392",
       "presale": false,
       "presale_datetime": null,
-      "presale_url": "https://smam.jp/s/sma01/ticket/detail/2512_ticket_26052201?ima=2922",
+      "presale_url": null,
       "updated_at": "2026-12-23"
     },
     {
@@ -4315,13 +4315,13 @@
       "platforms": [
         "長野ビッグハット（長野ほか全国6都市14公演）"
       ],
-      "description": "米津玄師が全国6都市・計14公演のアリーナツアーを開催する。11月6日・7日の長野ビッグハットで幕を開け、Kアリーナ横浜、大阪城ホール、マリンメッセ福岡A館、宮城のセキスイハイムスーパーアリーナ、ポートメッセなごや第1展示館を回り、12月16日・17日のKアリーナ横浜で全日程を終える。チケットは指定席・立見とも9900円で、一般販売（抽選）の受付は7月7日18時から7月26日23時59分まで行われ、当選発表は8月12日正午とされていた。",
+      "description": "米津玄師が全国6都市・計14公演のアリーナツアーを予定していた。11月6日・7日の長野ビッグハットで幕を開ける日程で、Kアリーナ横浜、大阪城ホール、マリンメッセ福岡A館、宮城のセキスイハイムスーパーアリーナ、ポートメッセなごや第1展示館を回り、12月16日・17日のKアリーナ横浜で全日程を終える予定とされていた。チケットは指定席・立見とも9900円で、一般販売（抽選）の受付は7月7日18時から7月26日23時59分まで行われ、当選発表は8月12日正午とされていた。",
       "presale": false,
       "general_sale": false,
-      "general_sale_datetime": "2026-07-07T18:00:00+09:00",
-      "general_sale_end_datetime": "2026-07-26T23:59:00+09:00",
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-flumpool-kokokaranouta-shibuya-20261107",
@@ -5457,7 +5457,7 @@
         "サントリーホール"
       ],
       "developer": "マルタ・アルゲリッチ",
-      "description": "アルゲリッチ来日公演の2日目は、赤坂サントリーホールで12月1日に開催された昼公演。開場13:30・開演14:00で、ショパンを起点にアジアのピアニストが対等に共演する企画として組まれた。マズルカや幻想曲、バラード第1番・第2番、幻想ポロネーズに加え、ジュンヒョン・リーと中瀬絢音の新作が世界初演される。モーツァルトの2台のためのソナタ、ラヴェル「ラ・ヴァルス」、シューベルトの幻想曲ではアルゲリッチが酒井茜、イム・ドンヒョク、五十嵐薫子と共演する。11月16日に主催者から曲順変更と曲目・出演者追加が発表され、現行プログラムではチェロの趙静とアルゲリッチによるショパン「序奏と華麗なるポロネーズ」も組まれている。主催はKAJIMOTO。",
+      "description": "アルゲリッチ来日公演の2日目は、赤坂サントリーホールで12月1日に開催された昼公演。開場13:30・開演14:00で、ショパンを起点にアジアのピアニストが対等に共演する企画として組まれた。マズルカや幻想曲、バラード第1番・第2番、幻想ポロネーズに加え、ジュンヒョン・リーと中瀬絢音の新作が世界初演されるプログラムだった。モーツァルトの2台のためのソナタ、ラヴェル「ラ・ヴァルス」、シューベルトの幻想曲ではアルゲリッチが酒井茜、イム・ドンヒョク、五十嵐薫子と共演すると告知されていた。11月16日に主催者から曲順変更と曲目・出演者追加が発表され、現行プログラムではチェロの趙静とアルゲリッチによるショパン「序奏と華麗なるポロネーズ」も組まれていた。主催はKAJIMOTO。",
       "genres": [
         "クラシック",
         "ピアノ",
@@ -5470,7 +5470,7 @@
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-moonriders-winter-super-moon-20261201",
@@ -5914,7 +5914,7 @@
       ],
       "developer": "Mega Shinnosuke",
       "publisher": null,
-      "description": "福岡出身のシンガー・ソングライター、Mega Shinnosukeが2026年を締めくくるワンマン・ライヴを東京・恵比寿 The Garden Hallで開催する。12月18日の金曜日、開場18時・開演19時という進行で、前方指定席・後方スタンディングともに6,900円（ドリンク代別）の均一料金となっている。公式アプリ「MEGA CLUB」プレミアム会員先行とオフィシャル最速先行は8月5日19時から8月16日23時59分まで受け付けられ、受付窓口はイープラス。一般発売（先着）は11月15日10時から12月14日18時までイープラスで受け付けられている。年明けからの全国ワンマン・ツアーに先立つ東京単独公演にあたる。",
+      "description": "福岡出身のシンガー・ソングライター、Mega Shinnosukeが2026年を締めくくるワンマン・ライヴを東京・恵比寿 The Garden Hallで予定していた。12月18日の金曜日、開場18時・開演19時という進行が告知され、前方指定席・後方スタンディングともに6,900円（ドリンク代別）の均一料金だった。公式アプリ「MEGA CLUB」プレミアム会員先行とオフィシャル最速先行は8月5日19時から8月16日23時59分まで受け付けられ、受付窓口はイープラス。一般発売（先着）は11月15日10時から12月14日18時までイープラスで受け付けられていた。年明けからの全国ワンマン・ツアーに先立つ東京単独公演にあたる位置づけだった。",
       "genres": [
         "J-POP",
         "オルタナティヴ"
@@ -5922,13 +5922,13 @@
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/mega-shinnosuke/128629",
       "presale": false,
-      "presale_datetime": "2026-08-05T19:00:00+09:00",
-      "presale_end_datetime": "2026-08-16T23:59:00+09:00",
-      "presale_url": "https://eplus.jp/megashinnosuke/",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-11-15T10:00:00+09:00",
-      "general_sale_end_datetime": "2026-12-14T18:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/megashinnosuke/",
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
       "updated_at": "2026-12-23"
     },
     {
@@ -5944,7 +5944,7 @@
       ],
       "developer": null,
       "publisher": "DREAM BOY",
-      "description": "KEN THE 390が主宰するヒップホップ・フェスが、初めて東京・町田で開催される。会場は町田市民ホールで開場14:00・開演15:00、終演は20:00の予定。8月1日発表の第二弾出演者として般若とOCTPATHが加わり、RHYMESTER・梅田サイファー・KEN THE 390と合わせた5組が出演する。町田市とのコラボレーションにより町田市役所1・2階がフリーエリアとして開放される。一般発売は8月4日10:00に始まり、イープラスでは予定枚数終了となっている。料金はA席8,800円からプレミアム指定席19,800円まで。",
+      "description": "KEN THE 390が主宰するヒップホップ・フェスが、初めて東京・町田で開催される予定だった。会場は町田市民ホールで開場14:00・開演15:00、終演は20:00の予定とされていた。8月1日発表の第二弾出演者として般若とOCTPATHが加わり、RHYMESTER・梅田サイファー・KEN THE 390と合わせた5組が出演予定と告知されていた。町田市とのコラボレーションにより町田市役所1・2階がフリーエリアとして開放されると案内されていた。一般発売は8月4日10:00に始まり、イープラスでは予定枚数終了となっていた。料金はA席8,800円からプレミアム指定席19,800円まで。",
       "genres": [
         "ヒップホップ",
         "フェス"
@@ -5964,9 +5964,9 @@
         }
       ],
       "general_sale": false,
-      "general_sale_datetime": "2026-08-04T10:00:00+09:00",
-      "general_sale_url": "https://eplus.jp/citygarden-machida/",
-      "updated_at": "2026-11-30"
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-murasaki-50th-anniversary-20261219",
@@ -5981,7 +5981,7 @@
       ],
       "developer": "紫（MURASAKI）",
       "publisher": "HOT STUFF PROMOTION",
-      "description": "沖縄が生んだ伝説的ハード・ロック・バンド、紫がメジャー・デビュー50周年を記念する単独公演を東京・恵比寿 The Garden Hallで行う。12月19日の土曜日、開場16時・開演17時という進行。ゲストには聖飢魔IIのデーモン閣下と、元LAZYで数々のアニメ主題歌を歌ってきた影山ヒロノブが名を連ねる。プレミアムシートやVIP指定席も用意され、オフィシャル先着先行は8月5日12時から8月30日23時59分まで受け付けられた。2023年1月にはバンドを追ったドキュメンタリー映画『紫 MURASAKI 伝説のロック・スピリッツ』が公開されている。",
+      "description": "沖縄が生んだ伝説的ハード・ロック・バンド、紫がメジャー・デビュー50周年を記念する単独公演を東京・恵比寿 The Garden Hallで予定していた。12月19日の土曜日、開場16時・開演17時という進行が告知されていた。ゲストには聖飢魔IIのデーモン閣下と、元LAZYで数々のアニメ主題歌を歌ってきた影山ヒロノブが名を連ねていた。プレミアムシートやVIP指定席も用意され、オフィシャル先着先行は8月5日12時から8月30日23時59分まで受け付けられた。2023年1月にはバンドを追ったドキュメンタリー映画『紫 MURASAKI 伝説のロック・スピリッツ』が公開されている。",
       "genres": [
         "ハードロック",
         "沖縄",
@@ -5990,10 +5990,10 @@
       "image_url": null,
       "source_url": "https://www.cdjournal.com/news/murasaki/128598",
       "presale": false,
-      "presale_datetime": "2026-08-05T12:00:00+09:00",
-      "presale_end_datetime": "2026-08-30T23:59:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
       "general_sale": false,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-chevon-sanshasanyou-budokan-20261220",
@@ -6008,7 +6008,7 @@
       ],
       "developer": "Chevon",
       "publisher": null,
-      "description": "札幌発の3人組ロックバンドChevonが、2026年12月20日・21日の2日間、東京・日本武道館で〈Chevon ONE MAN TOUR 2026『三者山羊 -日本武道館-』〉を開催する。横浜アリーナを含むバンド史上最大規模の全国ツアーが一般発売直後に全公演ソールドアウトとなったことを受けて決定した追加公演で、初の武道館単独公演となる。開場17時30分・開演18時30分、全席指定8,800円。一般発売は6月20日10時に始まっている。",
+      "description": "札幌発の3人組ロックバンドChevonが、2026年12月20日・21日の2日間、東京・日本武道館で〈Chevon ONE MAN TOUR 2026『三者山羊 -日本武道館-』〉の開催を予定していた。横浜アリーナを含むバンド史上最大規模の全国ツアーが一般発売直後に全公演ソールドアウトとなったことを受けて決定した追加公演で、初の武道館単独公演となる予定だった。開場17時30分・開演18時30分、全席指定8,800円。一般発売は6月20日10時に始まっていた。",
       "genres": [
         "J-ROCK",
         "邦ロック",
@@ -6018,8 +6018,8 @@
       "source_url": "https://avexnet.jp/news/1031810",
       "presale": false,
       "general_sale": false,
-      "general_sale_datetime": "2026-06-20T10:00:00+09:00",
-      "general_sale_url": "https://w.pia.jp/t/chevon-tour2026/",
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "updated_at": "2026-12-23"
     },
     {
@@ -6035,7 +6035,7 @@
       ],
       "developer": "MAN WITH A MISSION",
       "publisher": null,
-      "description": "約5年ぶりのフィジカル・シングル発売に合わせた計4公演の限定ツアーで、後半にあたる大阪・Zepp Osaka Baysideでの2日間。日程は12月21日（月）と22日（火）の平日連続で、いずれも18時開場・19時開演となる。ツアー開催はサマーソニック東京初日のステージ上で発表された。イープラスでの一般販売は21日分が12月18日18時まで、22日分が19日18時までの設定だったが、すでに予定枚数に達している。",
+      "description": "約5年ぶりのフィジカル・シングル発売に合わせた計4公演の限定ツアーで、後半にあたる大阪・Zepp Osaka Baysideでの2日間。日程は12月21日（月）と22日（火）の平日連続で、いずれも18時開場・19時開演と告知されていた。ツアー開催はサマーソニック東京初日のステージ上で発表された。イープラスでの一般販売は21日分が12月18日18時まで、22日分が19日18時までの設定だったが、いずれも予定枚数に達していた。",
       "genres": [
         "ロック",
         "ワンマン公演"
@@ -6043,11 +6043,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Japan_Expo_13_-_MAN_WITH_A_MISSION_-_2012-0705-_P1400914.jpg/500px-Japan_Expo_13_-_MAN_WITH_A_MISSION_-_2012-0705-_P1400914.jpg",
       "source_url": "https://prtimes.jp/main/html/rd/p/000004965.000013546.html",
       "presale": false,
-      "presale_datetime": "2026-08-14T21:30:00+09:00",
-      "presale_url": "https://eplus.jp/mwam2026",
+      "presale_datetime": null,
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_url": "https://eplus.jp/mwam2026/",
-      "updated_at": "2026-12-16"
+      "general_sale_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "release_time": null,
@@ -7038,7 +7038,8 @@
       "genres": [
         "J-ROCK",
         "アリーナツアー"
-      ]
+      ],
+      "updated_at": "2026-12-23"
     },
     {
       "release_time": "17:00",
@@ -7060,7 +7061,7 @@
       "release_date": "2027-02-21",
       "category": "concert_tour",
       "description": "『Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・』の東京公演で、ツアーの締めくくりとなる3日間。2027年2月21日（日）17:00開演、22日（月）18:00開演、23日（火・祝）17:00開演の日程で東京ドームにて開催される。2026年12月の京セラドーム大阪2公演に続く後半戦で、デビュー15周年イヤーの集大成となるステージが予定されている。",
-      "updated_at": "2026-09-23"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-tokyo-ska-paradise-orchestra-arena-tour-2027-20270223",
@@ -7792,7 +7793,7 @@
       "id": "ja-bruno-mars-romantic-tour-nagoya-20270104",
       "name": "Bruno Mars – The Romantic Tour in Japan 名古屋公演",
       "release_date": "2027-01-04",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -7801,7 +7802,7 @@
       ],
       "developer": "Bruno Mars",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "ブルーノ・マーズの来日ドームツアー「Bruno Mars – The Romantic Tour in Japan」は、2027年1月4日（月）・5日（火）のバンテリンドーム ナゴヤで幕を開ける。最新アルバム『The Romantic』を携えた6都市12公演の初日の会場で、公式サイトによると5日は開場16:00・開演18:00、18:00からDJ Pee .Wee（アンダーソン・パーク）がオープニングを務め、ブルーノ・マーズは18:45頃に登場する。4日は完売、5日は残りわずか。料金はVIP GOLD 149,800円からB席11,800円まで6段階。",
+      "description": "ブルーノ・マーズの来日ドームツアー「Bruno Mars – The Romantic Tour in Japan」は、2027年1月4日（月）・5日（火）のバンテリンドーム ナゴヤで幕を開ける。最新アルバム『The Romantic』を携えた6都市12公演の初日の会場で、公式サイトによると5日は開場16:00・開演18:00、18:00からDJ Pee .Wee（アンダーソン・パーク）がオープニングを務め、ブルーノ・マーズは18:45頃に登場する。両日とも完売。料金はVIP GOLD 149,800円からB席11,800円まで6段階。",
       "genres": [
         "来日公演",
         "ポップ",
@@ -7814,13 +7815,13 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bruno-mars-romantic-tour-sapporo-20270110",
       "name": "Bruno Mars – The Romantic Tour in Japan 札幌公演",
       "release_date": "2027-01-10",
-      "release_time": null,
+      "release_time": "16:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -7842,7 +7843,7 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bruno-mars-romantic-tour-saitama-20270115",
@@ -7857,7 +7858,7 @@
       ],
       "developer": "Bruno Mars",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "埼玉・ベルーナドームでの2日間は、ブルーノ・マーズ来日ツアーの3都市目。1月15日（金）は開場15:30・開演17:30、16日（土）は開場15:00・開演17:00で、いずれもDJ Pee .Wee（アンダーソン・パーク）が先に登場する。この会場だけの席種として、6〜8名で申し込むPARTY BOX（1名128,000円）やPARTY TERRACE（1名52,800円）、エグゼクティブシート・エグゼクティブBOX（各42,800円）が設けられ、16日の来場者全員には当日会場で限定ブランケットが配られる。15日は残りわずか、16日は完売。",
+      "description": "埼玉・ベルーナドームでの2日間は、ブルーノ・マーズ来日ツアーの3都市目。1月15日（金）は開場15:30・開演17:30、16日（土）は開場15:00・開演17:00で、いずれもDJ Pee .Wee（アンダーソン・パーク）が先に登場する。この会場だけの席種として、6〜8名で申し込むPARTY BOX（1名128,000円）やPARTY TERRACE（1名52,800円）、エグゼクティブシート・エグゼクティブBOX（各42,800円）が設けられ、16日の来場者全員には当日会場で限定ブランケットが配られる。両日とも完売。",
       "genres": [
         "来日公演",
         "ポップ",
@@ -7870,13 +7871,13 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bruno-mars-romantic-tour-osaka-20270119",
       "name": "Bruno Mars – The Romantic Tour in Japan 大阪公演",
       "release_date": "2027-01-19",
-      "release_time": null,
+      "release_time": "18:30",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -7898,7 +7899,7 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bruno-mars-romantic-tour-fukuoka-20270123",
@@ -7913,7 +7914,7 @@
       ],
       "developer": "Bruno Mars",
       "publisher": "LIVE NATION H.I.P.",
-      "description": "九州で唯一の開催となるのが、1月23日（土）・24日（日）のみずほPayPayドーム福岡公演で、ツアー5都市目にあたる。23日は開場15:00・開演17:00、24日は開場14:30・開演16:30と、日曜は30分早い進行。どちらもDJ Pee .Wee（アンダーソン・パーク）のオープニングの後にブルーノ・マーズが登場する。福岡限定の席種として5名1組のBOX 5（1名32,800円）が用意された。23日は完売、24日は残りわずかとなっている。",
+      "description": "九州で唯一の開催となるのが、1月23日（土）・24日（日）のみずほPayPayドーム福岡公演で、ツアー5都市目にあたる。23日は開場15:00・開演17:00、24日は開場14:30・開演16:30と、日曜は30分早い進行。どちらもDJ Pee .Wee（アンダーソン・パーク）のオープニングの後にブルーノ・マーズが登場する。福岡限定の席種として5名1組のBOX 5（1名32,800円）が用意された。両日とも完売となっている。",
       "genres": [
         "来日公演",
         "ポップ",
@@ -7926,13 +7927,13 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-bruno-mars-romantic-tour-tokyo-20270127",
       "name": "Bruno Mars – The Romantic Tour in Japan 東京公演",
       "release_date": "2027-01-27",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
@@ -7954,7 +7955,7 @@
       "presale_end_datetime": "2026-06-28T23:59:00+09:00",
       "presale_url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
       "general_sale": false,
-      "updated_at": "2026-10-14"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "ja-megadeth-farewell-japan-tour-budokan-20270224",
@@ -8318,11 +8319,11 @@
       "publisher": null,
       "image_url": "https://s3-ap-northeast-1.amazonaws.com/pf-web/fanclubs/222/assets/340/statics/txt_steal_the_wind_in_japan/images/ogp.png",
       "presale": false,
-      "presale_datetime": "2026-09-15T13:00:00+09:00",
+      "presale_datetime": null,
       "presale_end_datetime": null,
-      "presale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2641922",
+      "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-11-21T13:00:00+09:00",
+      "general_sale_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-23",
       "id": "ja-txt-steal-the-wind-fukuoka-20261219",
@@ -8332,7 +8333,7 @@
       "platforms": [
         "みずほPayPayドーム福岡"
       ],
-      "description": "TOMORROW X TOGETHERにとって3度目となる日本ドームツアーの初日を飾る福岡公演。12月19日（土）は開場15:00／開演17:00、20日（日）は開場14:00／開演16:00で、みずほPayPayドーム福岡で2日間行われる。20日の公演は全国の映画館でライブビューイングとして生中継されることも決まった。11月7日（土）13:00から16日（月）23:59まで各プレイガイドで特別先着受付があり、ローソンチケットの一般発売は11月21日（土）13:00から。",
+      "description": "TOMORROW X TOGETHERにとって3度目となる日本ドームツアーの初日を飾る福岡公演。12月19日（土）は開場15:00／開演17:00、20日（日）は開場14:00／開演16:00で、みずほPayPayドーム福岡で2日間行われる予定だった。20日の公演は全国の映画館でライブビューイングとして生中継されることも告知されていた。11月7日（土）13:00から16日（月）23:59まで各プレイガイドで特別先着受付があり、ローソンチケットの一般発売は11月21日（土）13:00から。",
       "category": "concert_tour",
       "developer": "TOMORROW X TOGETHER",
       "genres": [
@@ -8558,8 +8559,8 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-11-21T10:00:00+09:00",
-      "general_sale_url": "https://ticket.pia.jp/pia/event.do?eventCd=2641995",
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "updated_at": "2026-12-23",
       "id": "ja-kinniku-shojo-tai-2026-live-final-20261220",
       "name": "筋肉少女帯 2026 ライブファイナル",
@@ -8573,7 +8574,7 @@
       "genres": [
         "ロック"
       ],
-      "description": "筋肉少女帯がその年の活動を締めくくる恒例の年末公演で、2026年は12月20日（日）に恵比寿LIQUIDROOMで開催する。開場17:00／開演18:00、サポートにピアノの三柴理とドラムの長谷川浩二が加わる。オールスタンディング8,800円（税込・ドリンク代別）で未就学児は入場不可。ぴあのプレリザーブ（抽選）は11月15日23:59まで受付中で、一般発売は11月21日（土）10:00から。翌2027年2月18日にはえんそくとの共演公演もZepp Shinjukuで控える。",
+      "description": "筋肉少女帯がその年の活動を締めくくる恒例の年末公演で、2026年は12月20日（日）に恵比寿LIQUIDROOMで開催する予定だった。開場17:00／開演18:00、サポートにピアノの三柴理とドラムの長谷川浩二が加わると告知されていた。オールスタンディング8,800円（税込・ドリンク代別）で未就学児は入場不可。ぴあのプレリザーブ（抽選）は11月15日23:59まで受け付けられ、一般発売は11月21日（土）10:00からだった。翌2027年2月18日にはえんそくとの共演公演もZepp Shinjukuで控える。",
       "source_url": "https://king-show.net/"
     },
     {
@@ -8615,8 +8616,8 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-11-07T10:00:00+09:00",
-      "general_sale_url": "https://w.pia.jp/t/lesserafim2026/",
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "updated_at": "2026-12-23",
       "id": "ja-le-sserafim-pureflow-kyocera-dome-20261219",
       "name": "2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA",
@@ -8630,7 +8631,7 @@
       "genres": [
         "K-POP"
       ],
-      "description": "LE SSERAFIMの2度目のワールドツアー〈PUREFLOW〉の日本追加公演で、グループ初となる京セラドーム大阪での2日間。12月19日（土）は開場15:00／開演17:00、20日（日）は開場14:00／開演16:00。指定席16,500円（税込）、FEARNOT Membership会員限定でVIP席へのアップグレード（+11,000円）も用意された。一般販売は11月7日10:00からローチケ・チケットぴあ・イープラスほかで先着順に行われている。新曲「AEIOU」のステージ初披露も予告されている。",
+      "description": "LE SSERAFIMの2度目のワールドツアー〈PUREFLOW〉の日本追加公演で、グループ初となる京セラドーム大阪での2日間。12月19日（土）は開場15:00／開演17:00、20日（日）は開場14:00／開演16:00。指定席16,500円（税込）、FEARNOT Membership会員限定でVIP席へのアップグレード（+11,000円）も用意された。一般販売は11月7日10:00からローチケ・チケットぴあ・イープラスほかで先着順に行われていた。新曲「AEIOU」のステージ初披露も予告されていた。",
       "source_url": "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka"
     },
     {
@@ -8980,8 +8981,8 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-06-13T10:00:00+09:00",
-      "general_sale_url": "https://www.creativeman.co.jp/event/a-perfect-circle-puscifer/",
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "updated_at": "2026-12-23",
       "id": "ja-a-perfect-circle-puscifer-osaka-20261217",
       "name": "A Perfect Circle plus Special Guest PUSCIFER 大阪公演",
@@ -8999,7 +9000,7 @@
         "来日公演"
       ],
       "image_url": "https://www.creativeman.co.jp/wp-content/uploads/2026/07/a-perfect-circle-puscifer1300.jpg",
-      "description": "オーストラリア・ニュージーランドを回る「Pacific Ring of Fire Tour」の日本2公演目で、2026年12月17日（木）にZepp Osaka Baysideで開催。開場18:00／開演19:00。完売した東京とは異なり大阪はチケット発売中で、1Fスタンディング14,000円、2F指定席15,000円（いずれも1ドリンク別）。プシファーとデイヴ・ヒルも東京と同様に出演する。問い合わせはキョードーインフォメーション。",
+      "description": "オーストラリア・ニュージーランドを回る「Pacific Ring of Fire Tour」の日本2公演目で、2026年12月17日（木）にZepp Osaka Baysideで予定されていた公演。開場18:00／開演19:00。完売した東京とは異なり大阪は告知時点でチケット発売中で、1Fスタンディング14,000円、2F指定席15,000円（いずれも1ドリンク別）。プシファーとデイヴ・ヒルも東京と同様に出演すると告知されていた。問い合わせはキョードーインフォメーション。",
       "source_url": "https://www.thatericalper.com/?p=235549"
     },
     {
