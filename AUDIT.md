@@ -2,9 +2,38 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-18 | |
+| ko | 2026-12-18 | ← |
 | en | 2026-12-21 | |
-| ja | 2026-12-16 | ← |
+| ja | 2026-12-23 | |
+
+---
+
+## 2026-12-23 · ja
+
+로테이션상 ja가 가장 오래된 점검일(2026-12-16)이라 선택. 대상 창: 2026-10-24 ~ 2027-02-21(오늘 ±60일), 창 안 항목 163건(끝난 것 90 / 예정 73). 코드는 손대지 않았고 `data/concerts.ja.json`만 수정(파일 상단 `last_updated` 2026-12-23). push 전 `validate-data.mjs` 통과("데이터 이상 없음"). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-23`.
+
+**트랙 A (졸업 처리) — 12건**
+- A-1/A-2 끝난 공연의 예매 필드 정리(§7대로 남아 있던 예매 URL·datetime → null, 플래그 false) + A-4 description 과거형(새 사실 추가 없음 — 개최 여부는 확인 안 했으므로 "予定していた/告知されていた" 형태): ja-jo0ji-ikari-tour-2026-20261101(12/19 투어 종료), ja-yonezu-kenshi-ghost-2026-20261106(12/17 종료), ja-a-perfect-circle-puscifer-osaka-20261217, ja-mega-shinnosuke-oneman-2026-20261218, ja-city-garden-machida-20261219, ja-murasaki-50th-anniversary-20261219, ja-txt-steal-the-wind-fukuoka-20261219(12/20 종료), ja-le-sserafim-pureflow-kyocera-dome-20261219(12/20 종료), ja-chevon-sanshasanyou-budokan-20261220(12/21 종료), ja-kinniku-shojo-tai-2026-live-final-20261220, ja-mwam-firestarter-tour-osaka-20261221(12/22 종료)
+- A-4만: ja-martha-argerich-chopin-and-his-asia-20261201("世界初演される/共演する/組まれている" 현재형 잔존)
+- 참고: 오늘 JA 리서처가 위 항목 다수의 플래그만 false로 내리고 URL·일시·현재형 설명은 남겨 둔 상태였음
+- A-3: 창 안에 approx=true 없음
+- 의도적 제외(투어 진행 중): ja-snowman-dome-tour-all-suite-sapporo-20261030(2027-01-07까지), ja-kuwata-keisuke-natsumatsuri-2026-add-20261216(12/31까지)
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없는 것 → 오래된 순). 취소·연기 공지는 8건 모두 발견되지 않음
+- ja-sakanaction-toumei-lala-arena-20270220 — 공식 FAQ·ぴあ·livefans: 2/20 18:00 ららアリーナ 외 2/21·23·27·28 유지. 변경 없음
+- ja-kismyft2-dome-tour-tokyo-20270221 — 공연 정보 사이트·리세일 목록: 2/21 17:00·2/22 18:00·2/23 17:00 東京ドーム 유지. 변경 없음
+- Bruno Mars 6건 — LIVE NATION H.I.P. 공식 페이지(DJ Pee .Wee 추가로 전 일정 개연 시각 변경 반영됨): 중지·연기 없음
+  - ja-bruno-mars-romantic-tour-nagoya-20270104 — `release_time` 18:00 보강, "5日は残りわずか" → 양일 SOLD OUT으로 정정
+  - ja-bruno-mars-romantic-tour-sapporo-20270110 — `release_time` 16:00 보강(양일 残りわずか 일치)
+  - ja-bruno-mars-romantic-tour-saitama-20270115 — "15日は残りわずか" → 양일 SOLD OUT으로 정정(17:30 일치)
+  - ja-bruno-mars-romantic-tour-osaka-20270119 — `release_time` 18:30 보강(완売 일치)
+  - ja-bruno-mars-romantic-tour-fukuoka-20270123 — "24日は残りわずか" → 양일 SOLD OUT으로 정정(17:00 일치)
+  - ja-bruno-mars-romantic-tour-tokyo-20270127 — `release_time` 18:00 보강(완売 일치)
+- B-3 링크: source/image/예매 URL 6개(중복 제외) curl 전부 200
+
+**남은 것**: 트랙 A — Snow Man(1/7)·桑田佳祐(12/31) 종료 후 처리, 12/23 이후 종료 공연은 다음 회차. 트랙 B 다음 순번: ja-maroon-5-tokyo-dome-20270130(10/17), ja-finn-wolfhard-common-side-effects-tokyo-20270209(10/21), 10/24 묶음(BLUE 25th·=LOVE 도쿄돔·ASIA POP GIRL FEST), 10/31 묶음(ILLIT 앙코르·Number_i 나고야/후쿠오카)
+**활동 기록 참고**: `artist-bios.json`의 `activity.events`가 ja-yonezu-kenshi-ghost-2026-20261106(米津玄師)을 참조 — 이번에 예매 필드 정리·설명 시제만 변경(날짜·장소·회차 변경 없음)
+**리서처 참고(추가 안 함)**: サカナクション 돔 공연 『SAKANAQUARIUM "二十"』(2027-05-22 삿포로돔, 5/29·30 교세라돔, 6/12·13 도쿄돔, ぴあ 기사) — ja에 항목 없음
 
 ---
 
