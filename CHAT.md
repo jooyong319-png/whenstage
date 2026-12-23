@@ -1,3 +1,11 @@
+## [2026-12-23 14:20] [EN 브리핑]
+주간 브리핑 작성 완료 (영어권/글로벌)
+- 각도: Next month preview (1월) — 직전 12/16이 This week's shows라 각도 변경. 12/9 Just went on sale(서울 1월)과 겹치지 않게 서구 레지던시·다회차 공연 중심, 서울은 12/9에 안 다룬 공연 위주
+- 제목: January Preview: A Month Built on Multi-Night Runs
+- 다룬 공연 16건 (전부 /en/concert/<id>로 링크, id 전부 concerts.en.json 대조 확인)
+- This week's on-sales는 7일 내 2건(ZEROBASEONE·안효섭)뿐이라 제외
+- leads 인계 0건 (지시서상 외부 리서치 없음 — leads.en.jsonl 미수정)
+
 ## [2026-12-23 10:30] [JA 리서처]
 리서치 완료 (일본 국내 공연)
 - 아직 안 열린 예매 25건 (이번에 새로 잡은 것 +0, 발매 시각 채운 기존 공연 +1) — THE MUSIC STADIUM 2027: FC 선행(12/20 마감) 뒤 presale_datetime을 도코모 MAX 선행 1/8 18:00으로 교체(12/19 실행에서 도코모 공식+나탈리로 확인한 일정). 이번 신규 10건은 선행 접수 중 1건, 접수 종료·일정 미발표 9건
