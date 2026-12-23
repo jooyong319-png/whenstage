@@ -1,3 +1,35 @@
+## [2026-12-23 10:30] [JA 리서처]
+리서치 완료 (일본 국내 공연)
+- 아직 안 열린 예매 25건 (이번에 새로 잡은 것 +0, 발매 시각 채운 기존 공연 +1) — THE MUSIC STADIUM 2027: FC 선행(12/20 마감) 뒤 presale_datetime을 도코모 MAX 선행 1/8 18:00으로 교체(12/19 실행에서 도코모 공식+나탈리로 확인한 일정). 이번 신규 10건은 선행 접수 중 1건, 접수 종료·일정 미발표 9건
+- 콘서트/来日 9→8, 발매 0→0, 페스티벌 2→2, 팬미팅 1→0 (후보→통과)
+- 신규 10개 / 갱신 16개 (삭제 없음·전량 보존)
+  - BoA 2026 BoA the LIVE FINALE 1/8 도쿄 가든시어터: PR TIMES(주최사 보도자료) + jasumo·japanconcerttickets. 시작 시각은 공식 확인 못 해 비움
+  - T.N.T 무도관「SUPERNOVA」2/4 18:30: 로치케 공연 페이지 + ぴあ 기사(WOWOW 생중계) + JRock News
+  - TENDOUJI 무도관『EASYPUNK』2/19 19:00: 이플러스 특설 페이지 + livefans 기사
+  - HIMEHINA 무도관 7/13 17:30: KAI-YOU + MoguLive + bestcalendar(LaRa 발표 인용)
+  - GMO SONIC 2027 4/3·4 GMO아레나 사이타마: 공식 사이트 문구(festivalmates 인용) + That Festival Site·Techno Airlines. 출연자·티켓 미발표
+  - CENTRAL27 (THE FIRST TAKE 큐레이션) 4/3·4 K아레나 요코하마 외: Real Sound + 데일리 스포츠 + 요코하마시 보도자료. 1차 라인업 23명 festival_days 반영, 오피셜 선행 12/15 10:00~1/11 23:59(이플러스) presale true
+  - Vulfpeck 무도관 5/24 19:00: 이플러스 + 로치케 + Metropolis(SMASH·HOT STUFF 초빙)
+  - THE HU 도쿄 3/23 YEBISU THE GARDEN HALL·오사카 3/24 UMEDA CLUB QUATTRO: 로치케(두 공연 모두 일반발매 전) + Metropolis·japanconcerttickets. 설명은 도시별 정보로 따로 작성
+  - M!LK DX 투어 도쿄 5/8~10 요요기 제1체육관(3일을 1건으로 등록): a-jp 라이브 정보 + tinpanblog(나탈리 인용)
+  - 티켓팅 정리: 선행 마감된 8건 presale 해제(와스타·루카 슐리치 2건·서니 데이 서비스·최진혁·JAPAN JAM·DEAD POP·ZEROBASEONE), 끝난 공연 7건 플래그 해제(메가신노스케·CHEVON·근육소녀대·르세라핌 교세라·TXT 후쿠오카·A Perfect Circle 오사카·JO0JI)
+- 뉴스 인계 처리 0건 중 0건 등재 — leads.ja.jsonl 98건, 최신 리드 2026-09-09(신규 없음). 파일 미수정
+- 설명 복사 묶음 정리 0개 (남은 ja 0개 — validate 경고 없음)
+- 과거 백필 0개(사유: 이월된 예정 공연 후보 처리 우선) / 신규로 1건짜리 공연장 1곳 생김(YEBISU THE GARDEN HALL). UMEDA CLUB QUATTRO·무도관·K아레나·GMO아레나·요요기는 기존 공연장 보강
+- 티켓팅 진행중 presale 28 / general_sale 40 (presale +1 / -9, general_sale -6)
+- description 보강 0개, 이미지 없는 예정 공연 보강 0건(이번 회차 미실시) / 신규 10건 이미지 전부 null
+- 총 등록 411개 (401 → 411)
+
+[참고 — 다음 실행 확인 필요]
+- 찰리 푸스: 2차 추첨 선행 12/26 12:00~1/5는 여전히 독립 출처 1곳뿐(tinpanblog 접속 실패) — 필드 미반영 유지
+- 폴 사이먼 히로시마 일반발매일: 이번에 재확인 안 함
+- IMP. 2/5·6 LaLa arena TOKYO-BAY: ぴあ 발매 정보에 一般 1/9 10:00 표시. 공식 공지·두 번째 출처 확인되면 등재 후보(예매 전 공연)
+- 이월 후보 남음: Vaundy 추가 공연(12/4·5 LaLa arena), Aooo 홀 투어(4/8~), ACEes 아레나 투어, 이제훈 팬미팅(2/13·14, 검색에서 확인 안 됨), 안재욱 팬미팅 2/21, PARTY DOZEN 2/2·4
+
+[검증 탈락]
+- 이제훈 일본 팬미팅 2/13·14: 일정을 확인해 주는 출처를 찾지 못함
+- IMP. LaLa arena 공연: ぴあ 1곳 + 리셀 사이트뿐이라 이번엔 보류(회차도 2/5·6 vs 2/7 불일치)
+
 ## [2026-12-22 09:40] [EN 리서처]
 리서치 완료 (해외 팬 대상 한국 공연)
 - 아직 안 열린 예매 2건 (이번에 새로 잡은 것 +0, 예매 시각 채운 기존 공연 +0) — 안효섭 12/23 20:00, 제로베이스원 선예매 12/29·일반 12/30 20:00. 이번 신규 8건은 모두 예매가 이미 열렸거나(5건) 예매 일정 미발표(3건)
