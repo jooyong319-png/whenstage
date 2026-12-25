@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-25",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -12259,22 +12259,22 @@
       ],
       "developer": "KickFlip",
       "publisher": "JYP Entertainment",
-      "description": "JYP Entertainment's seven-member boy group KickFlip start their first headlining tour with three nights at KBS Arena in Gangseo District, Seoul, from January 29 to 31, 2027, just after the group's second debut anniversary on January 20. The poster went up on December 14, and Seoul is the opening leg before Hong Kong, Taipei, Jakarta, Bangkok and Singapore, eight shows in six cities. Show times, prices and the ticketing schedule had not been announced in the reports checked.",
+      "description": "JYP Entertainment boy group KickFlip, currently promoting as six while member Amaru sits out for health reasons, open their first headlining tour with three nights at KBS Arena in Gangseo District, Seoul, from January 29 to 31, 2027. Tickets are sold on Ticketlink: the WeFlip 2nd-term fan club presale ran on December 21 from 7pm to 11:59pm KST and sold out every show, and the general sale opened December 22 at 7pm KST. Seoul comes before Hong Kong, Taipei, Jakarta, Bangkok and Singapore, eight shows in six cities. Show times had not been published in the reports checked.",
       "genres": [
         "K-Pop",
         "Concert"
       ],
       "image_url": null,
-      "source_url": "https://sports.khan.co.kr/en/article/202612141610007/",
+      "source_url": "https://sports.khan.co.kr/en/article/202612220654007",
       "presale": false,
-      "presale_datetime": null,
+      "presale_datetime": "2026-12-21T19:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
-      "general_sale_datetime": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-22T19:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-22"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "en-lee-changsub-onknown-seoul-20270130",
@@ -12485,6 +12485,39 @@
       "general_sale_end_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "en-evan-everlasting-incheon-20270130",
+      "name": "EVAN FAN LIVE 'EVERLASTING' IN KOREA",
+      "release_date": "2027-01-30",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Inspire Arena, Incheon"
+      ],
+      "developer": "EVAN",
+      "publisher": "BELIFT LAB, HYBE",
+      "description": "BELIFT LAB solo singer EVAN brings his first fan live tour, EVERLASTING, home for two shows at NAVER Arena at Inspire (the former Inspire Arena) in Incheon: January 30, 2027 at 6pm and January 31 at 5pm KST. Tickets are sold only on NOL, with an English booking page on NOL World: general seats 143,000 won, sound check seats 198,000 won and meet-and-greet seats 242,000 won. Ages 9 and up. The tour starts in Tokyo on January 21 and 22, then moves on to Bangkok, Hong Kong and Taipei in February and North America in spring.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
+      "source_url": "https://sports.khan.co.kr/en/article/202612020222007",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://world.nol.com/en/ticket/products/26016904",
+      "related_locale_ids": {
+        "ko": "ko-evan-everlasting-incheon-20270130"
+      },
+      "updated_at": "2026-12-25"
     }
   ]
 }
