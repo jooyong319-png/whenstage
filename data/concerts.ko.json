@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -4952,7 +4952,7 @@
       ],
       "developer": "웨이브투어스(wave to earth)",
       "publisher": "웨이비인터내셔널",
-      "description": "웨이브투어스(wave to earth)가 월드투어 'the pieces tour'의 대미를 서울에서 장식한다. 당초 12월 19일과 20일 이틀로 예정됐으나 전석이 매진되면서 18일 공연이 추가돼 총 세 차례로 늘었고, 장소는 서울 고려대학교 화정체육관이다. 추가 회차 역시 9월 8일 선예매 오픈과 동시에 매진됐다. 정규 2집 'bad pieces'를 들고 도는 이번 투어는 9월부터 북미 21개 도시와 아시아 8개 도시 등 30개 도시를 돈다. 주최·주관은 웨이비인터내셔널과 놀유니버스다.",
+      "description": "웨이브투어스(wave to earth)가 월드투어 'the pieces tour'의 대미를 서울에서 장식했다. 당초 12월 19일과 20일 이틀로 예정됐으나 전석이 매진되면서 18일 공연이 추가돼 총 세 차례로 늘었고, 장소는 서울 고려대학교 화정체육관이었다. 추가 회차 역시 9월 8일 선예매 오픈과 동시에 매진됐다. 정규 2집 'bad pieces'를 들고 돈 이번 투어는 9월부터 북미 21개 도시와 아시아 8개 도시 등 30개 도시를 도는 일정이었다. 주최·주관은 웨이비인터내셔널과 놀유니버스였다.",
       "genres": [
         "인디",
         "밴드",
@@ -4965,13 +4965,13 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-09-01T12:00:00+09:00",
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26012666",
+      "general_sale_url": null,
       "related_locale_ids": {
         "en": "en-wave-to-earth-the-pieces-tour-seoul-20261218"
       },
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-mumyeongjeonseol-busan-encore-20261231",
@@ -6556,7 +6556,7 @@
       ],
       "developer": "다이나믹 듀오(Dynamic Duo)",
       "publisher": null,
-      "description": "다이나믹 듀오가 12월 19일(토) 오후 6시 대전 충남대학교 정심화홀에서 단독 콘서트 '가끔씩 오래 보자' 대전 공연을 연다. 11월 서울, 12월 부산에 이어 투어를 마무리하는 자리로, 연말 분위기에 맞춘 세트리스트가 예고됐다. 지정석 14만3000원, 만 7세 이상 관람가이며 일반 예매는 9월 30일 오후 8시 NOL 티켓에서 단독으로 열렸다. 다이나믹 듀오가 대전을 포함한 3개 도시 투어로 이 브랜드 공연을 확장한 것은 올해가 처음이다.",
+      "description": "다이나믹 듀오가 12월 19일(토) 오후 6시 대전 충남대학교 정심화홀에서 단독 콘서트 '가끔씩 오래 보자' 대전 공연을 열었다. 11월 서울, 12월 부산에 이어 투어를 마무리하는 자리로, 연말 분위기에 맞춘 세트리스트가 예고됐다. 지정석 14만3000원, 만 7세 이상 관람가였으며 일반 예매는 9월 30일 오후 8시 NOL 티켓에서 단독으로 열렸다. 다이나믹 듀오가 대전을 포함한 3개 도시 투어로 이 브랜드 공연을 확장한 것은 올해가 처음이다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -6567,11 +6567,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-30T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013730",
-      "updated_at": "2026-12-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-monstax-the-x-nexus-encore-incheon-20261121",
@@ -7028,7 +7028,7 @@
       ],
       "developer": "펜트하우스(Penthouse)",
       "publisher": null,
-      "description": "일본 6인조 밴드 펜트하우스(Penthouse)가 12월 19일 오후 7시 서울 예스24 라이브홀에서 단독 내한공연 'ONE MAN LIVE TOUR 2026 「Neon Garden」'을 연다. 티켓은 지정석 12만1000원, 스탠딩석 11만원 두 등급으로 판매되며 예스24 티켓 단독 판매다. 1인 4매로 구매가 제한되고 미취학 아동은 입장할 수 없다. 티켓은 현장 수령만 가능하다.",
+      "description": "일본 6인조 밴드 펜트하우스(Penthouse)가 12월 19일 오후 7시 서울 예스24 라이브홀에서 단독 내한공연 'ONE MAN LIVE TOUR 2026 「Neon Garden」'을 열었다. 티켓은 지정석 12만1000원, 스탠딩석 11만원 두 등급으로 판매됐으며 예스24 티켓 단독 판매였다. 1인 4매로 구매가 제한됐고 미취학 아동은 입장할 수 없었다. 티켓은 현장 수령만 가능했다.",
       "genres": [
         "J-POP",
         "시티팝",
@@ -7040,11 +7040,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.yes24.com/Perf/59886",
-      "updated_at": "2026-12-18"
+      "general_sale_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-fujiikaze-prema-world-tour-seoul-20270109",
@@ -7109,7 +7109,7 @@
       "general_sale_datetime": "2026-10-07T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.yes24.com/Perf/60207",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-janghanbyeol-the-star-is-born-seoul-20261031",
@@ -7683,7 +7683,7 @@
       "general_sale": true,
       "general_sale_datetime": "2026-10-08T11:00:00+09:00",
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26014375",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-vos-2nd-reunion-cheonan-20261218",
@@ -7698,7 +7698,7 @@
       ],
       "developer": "V.O.S",
       "publisher": null,
-      "description": "보컬 그룹 V.O.S가 12월 18일 오후 7시 충남 천안시청 봉서홀에서 전국투어 콘서트 '제2회 동창회' 천안 공연을 연다. 관람 시간은 120분, 만 7세 이상 관람가이며 티켓은 R석 9만9000원, S석 7만7000원이다. '동창회'라는 이름대로 데뷔 이후 쌓아온 발라드 레퍼토리를 팬들과 함께 되짚는 콘셉트의 투어다. 티켓은 10월 8일 오전 11시 NOL 티켓에서 일반예매로 열렸으며, 20인 이상 단체 예매와 휠체어석은 기획사 전화 문의로 운영된다.",
+      "description": "보컬 그룹 V.O.S가 12월 18일 오후 7시 충남 천안시청 봉서홀에서 전국투어 콘서트 '제2회 동창회' 천안 공연을 열었다. 관람 시간은 120분, 만 7세 이상 관람가였으며 티켓은 R석 9만9000원, S석 7만7000원이었다. '동창회'라는 이름대로 데뷔 이후 쌓아온 발라드 레퍼토리를 팬들과 함께 되짚는 콘셉트의 투어다. 티켓은 10월 8일 오전 11시 NOL 티켓에서 일반예매로 열렸으며, 20인 이상 단체 예매와 휠체어석은 기획사 전화 문의로 운영됐다.",
       "genres": [
         "발라드",
         "R&B",
@@ -7707,10 +7707,10 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014346_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26014346",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-08T11:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014346",
-      "updated_at": "2026-11-25"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-vos-2nd-reunion-gyeongsan-20261226",
@@ -7737,7 +7737,7 @@
       "general_sale": true,
       "general_sale_datetime": "2026-10-08T14:00:00+09:00",
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26014299",
-      "updated_at": "2026-11-25"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-lyn-home-seoul-20261113",
@@ -8170,7 +8170,7 @@
       ],
       "developer": "불나방스타쏘세지클럽",
       "publisher": "프라이빗커브",
-      "description": "밴드 불나방스타쏘세지클럽이 12월 23일(수) 오후 7시 30분 세종문화회관 S씨어터에서 연말 콘서트 '모여봐요 괴물의 농장'을 연다. 프라이빗커브의 '아름다운 싱어송라이터 시리즈 2026' 첫 라인업으로, 지난 6월 약 7년 만에 낸 신곡 '괴물쇼' 이후 처음 여는 연말 단독 무대다. 러닝타임은 80분, R석 7만7000원 전석 지정석이며 티켓은 10월 28일 낮 12시 멜론티켓과 세종문화티켓에서 동시에 열렸다.",
+      "description": "밴드 불나방스타쏘세지클럽이 12월 23일(수) 오후 7시 30분 세종문화회관 S씨어터에서 연말 콘서트 '모여봐요 괴물의 농장'을 열었다. 프라이빗커브의 '아름다운 싱어송라이터 시리즈 2026' 첫 라인업으로, 지난 6월 약 7년 만에 낸 신곡 '괴물쇼' 이후 처음 연 연말 단독 무대였다. 러닝타임은 80분, R석 7만7000원 전석 지정석이었으며 티켓은 10월 28일 낮 12시 멜론티켓과 세종문화티켓에서 동시에 열렸다.",
       "genres": [
         "밴드",
         "인디",
@@ -8182,11 +8182,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-28T12:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13108",
-      "updated_at": "2026-12-04"
+      "general_sale_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-baekhyunjin-health-seoul-20261226",
@@ -8331,7 +8331,7 @@
       ],
       "developer": "규현(KYUHYUN)",
       "publisher": null,
-      "description": "슈퍼주니어 규현이 아시아 투어 'CONTINUE'의 출발점으로 12월 18일(금) 오후 8시, 19일(토) 오후 6시, 20일(일) 오후 5시 서울 장충체육관에서 3회 공연을 연다. 투어 타이틀은 11월 11일 오후 6시 발매되는 EP 'CONTINUE'와 같고, 서울 이후 도시는 추후 공개된다. NOL 티켓에서 팬클럽 선예매가 10월 26일 오후 7시부터 28일까지 진행됐고 일반예매는 10월 29일 오후 8시에 열린다. 플로어석 15만4000원, R석 14만3000원, 8세 이상 관람가, 공연 시간 120분이다.",
+      "description": "슈퍼주니어 규현이 아시아 투어 'CONTINUE'의 출발점으로 12월 18일(금) 오후 8시, 19일(토) 오후 6시, 20일(일) 오후 5시 서울 장충체육관에서 3회 공연을 열었다. 투어 타이틀은 11월 11일 오후 6시 발매된 EP 'CONTINUE'와 같고, 서울 이후 도시는 추후 공개될 예정이었다. NOL 티켓에서 팬클럽 선예매가 10월 26일 오후 7시부터 28일까지 진행됐고 일반예매는 10월 29일 오후 8시에 열렸다. 플로어석 15만4000원, R석 14만3000원, 8세 이상 관람가, 공연 시간 120분이었다.",
       "genres": [
         "K-POP",
         "콘서트"
@@ -8339,14 +8339,14 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014833_p.gif",
       "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16256394",
       "presale": false,
-      "presale_datetime": "2026-10-26T19:00:00+09:00",
-      "presale_end_datetime": "2026-10-28T23:59:00+09:00",
-      "presale_url": "https://tickets.interpark.com/goods/26014833",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-29T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26014833",
-      "updated_at": "2026-11-23",
+      "general_sale_url": null,
+      "updated_at": "2026-12-25",
       "related_locale_ids": {
         "en": "en-kyuhyun-continue-asia-tour-seoul-20261218"
       }
@@ -8398,7 +8398,7 @@
       ],
       "developer": "사이먼 도미닉(Simon Dominic)",
       "publisher": "ONYX",
-      "description": "래퍼 사이먼 도미닉이 데뷔 후 첫 단독 콘서트 'SIMON SAYS'를 2027년 1월 9일(토) 오후 6시, 10일(일) 오후 5시 서울 광진구 YES24 LIVE HALL에서 연다. 일반 티켓은 2026년 10월 29일 오후 7시 예스24 티켓과 NOL 티켓에서 동시에 열리며, 가격은 1층 스탠딩 12만1000원, 2층 지정석 13만2000원이다. 회차당 1인 4매까지, 만 7세 이상 관람가, 공연 시간 120분이며 주최는 ONYX, 주관은 MPMG다.",
+      "description": "래퍼 사이먼 도미닉이 데뷔 후 첫 단독 콘서트 'SIMON SAYS'를 2027년 1월 9일(토) 오후 6시, 10일(일) 오후 5시 서울 광진구 YES24 LIVE HALL에서 연다. 일반 티켓은 2026년 10월 29일 오후 7시 예스24 티켓과 NOL 티켓에서 동시에 열렸으며, 가격은 1층 스탠딩 12만1000원, 2층 지정석 13만2000원이다. 회차당 1인 4매까지, 만 7세 이상 관람가, 공연 시간 120분이며 주최는 ONYX, 주관은 MPMG다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -8412,8 +8412,8 @@
       "general_sale": true,
       "general_sale_datetime": "2026-10-29T19:00:00+09:00",
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26015319",
-      "updated_at": "2026-11-23",
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26015319",
+      "updated_at": "2026-12-25",
       "related_locale_ids": {
         "en": "en-simon-dominic-simon-says-seoul-20270109"
       }
@@ -8625,7 +8625,7 @@
       ],
       "developer": "변진섭",
       "publisher": null,
-      "description": "'발라드 황제' 변진섭이 전국투어 '변천사 시즌 2.7'의 서울 앵콜 공연을 12월 19일(토) 오후 3시 서울 KBS아레나에서 연다. 앞서 열린 서울 공연에 이어 추가로 마련된 무대다. 티켓은 11월 2일(월) 오전 11시 NOL 티켓과 예스24 티켓에서 함께 열렸다. 공연 시간은 120분이며 8세 이상 관람할 수 있다. 예매처에 따라 부제가 '타임머신'(NOL)과 '시간여행'(예스24)으로 다르게 표기돼 있다.",
+      "description": "'발라드 황제' 변진섭이 전국투어 '변천사 시즌 2.7'의 서울 앵콜 공연을 12월 19일(토) 오후 3시 서울 KBS아레나에서 열었다. 앞서 열린 서울 공연에 이어 추가로 마련된 무대였다. 티켓은 11월 2일(월) 오전 11시 NOL 티켓과 예스24 티켓에서 함께 열렸다. 공연 시간은 120분이었으며 8세 이상 관람할 수 있었다. 예매처에 따라 부제가 '타임머신'(NOL)과 '시간여행'(예스24)으로 다르게 표기됐다.",
       "genres": [
         "발라드",
         "콘서트"
@@ -8636,11 +8636,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-02T11:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26015752",
-      "updated_at": "2026-12-11"
+      "general_sale_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "ko-youngtak-tak-show5-busan-20270116",
@@ -8688,7 +8688,7 @@
       ],
       "developer": "플레어 유(FLARE U)",
       "publisher": null,
-      "description": "FNC엔터테인먼트 듀오 플레어 유(FLARE U)가 데뷔 후 처음 여는 팬 콘서트 투어의 출발점으로, 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 장충체육관에서 두 차례 공연한다. 서울을 시작으로 아시아 여러 도시를 도는 투어이며, 10월 발매한 미니 2집 'LOVEHOOD' 활동에 이어 열리는 무대다. 공식 팬클럽 U'RE 선예매는 11월 12일 오후 8시부터 자정 전까지, 일반예매는 11월 13일 오후 8시 멜론티켓에서 열린다. 전석 13만2000원, 회당 1인 4매 제한, 만 7세 이상 관람 가능하다.",
+      "description": "FNC엔터테인먼트 듀오 플레어 유(FLARE U)가 데뷔 후 처음 여는 팬 콘서트 투어의 출발점으로, 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 장충체육관에서 두 차례 공연한다. 서울을 시작으로 아시아 여러 도시를 도는 투어이며, 10월 발매한 미니 2집 'LOVEHOOD' 활동에 이어 열리는 무대다. 공식 팬클럽 U'RE 선예매는 11월 12일 오후 8시부터 자정 전까지, 일반예매는 11월 13일 오후 8시 멜론티켓에서 열렸다. 전석 13만2000원, 회당 1인 4매 제한, 만 7세 이상 관람 가능하다.",
       "genres": [
         "K-POP",
         "팬콘서트"
@@ -8703,7 +8703,7 @@
       "general_sale_datetime": "2026-11-13T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-25",
       "related_locale_ids": {
         "en": "en-flare-u-where-ure-seoul-20261226"
       }
@@ -8785,7 +8785,7 @@
       ],
       "developer": "제프 버넷(Jeff Bernat)",
       "publisher": "이벤팀라이브코리아",
-      "description": "R&B 싱어송라이터 제프 버넷이 2024년 3월 명화라이브홀 공연 이후 약 3년 만에 내한해 2027년 2월 18일(목) 오후 8시 서울 예스24 원더로크홀에서 단독 공연을 연다. 2월 자카르타에서 출발해 3월 시드니까지 이어지는 아시아·오세아니아 투어의 서울 일정으로, 지난 6월 낸 정규앨범 'Luv Language' 수록곡과 'Call You Mine'·'Cruel' 등 대표곡을 들려줄 예정이다. 티켓은 11월 10일(화) 낮 12시 예스24 티켓에서 단독 판매로 열린다.",
+      "description": "R&B 싱어송라이터 제프 버넷이 2024년 3월 명화라이브홀 공연 이후 약 3년 만에 내한해 2027년 2월 18일(목) 오후 8시 서울 예스24 원더로크홀에서 단독 공연을 연다. 2월 자카르타에서 출발해 3월 시드니까지 이어지는 아시아·오세아니아 투어의 서울 일정으로, 지난 6월 낸 정규앨범 'Luv Language' 수록곡과 'Call You Mine'·'Cruel' 등 대표곡을 들려줄 예정이다. 티켓은 11월 10일(화) 낮 12시 예스24 티켓에서 단독 판매로 열렸다.",
       "genres": [
         "R&B",
         "팝",
@@ -8799,7 +8799,7 @@
       "general_sale_datetime": "2026-11-10T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.yes24.com/Perf/61043",
-      "updated_at": "2026-11-12",
+      "updated_at": "2026-12-25",
       "related_locale_ids": {
         "en": "en-jeff-bernat-luv-language-tour-seoul-20270218"
       }
@@ -8940,7 +8940,7 @@
       ],
       "developer": "슈퍼주니어-83z",
       "publisher": "SM엔터테인먼트",
-      "description": "이특과 김희철의 1983년생 유닛 슈퍼주니어-83z가 첫 팬콘 투어 '1983'의 부산 공연을 추가했다. 1월 23일(토) 오후 7시, 24일(일) 오후 4시 KBS부산홀에서 두 차례 열린다. 투어는 7월 서울에서 시작해 도쿄·방콕·홍콩·쿠알라룸푸르·마카오·가오슝·싱가포르를 돌았고 11월 타이베이, 12월 오사카를 거쳐 부산으로 이어진다. 멜론티켓에서 11월 17일 오후 8시 국내 팬클럽, 18일 오후 8시 글로벌 팬클럽 선예매 후 19일 오후 8시 일반 예매가 열린다.",
+      "description": "이특과 김희철의 1983년생 유닛 슈퍼주니어-83z가 첫 팬콘 투어 '1983'의 부산 공연을 추가했다. 1월 23일(토) 오후 7시, 24일(일) 오후 4시 KBS부산홀에서 두 차례 열린다. 투어는 7월 서울에서 시작해 도쿄·방콕·홍콩·쿠알라룸푸르·마카오·가오슝·싱가포르를 돌았고 11월 타이베이, 12월 오사카를 거쳐 부산으로 이어진다. 멜론티켓에서 11월 17일 오후 8시 국내 팬클럽, 18일 오후 8시 글로벌 팬클럽 선예매 후 19일 오후 8시 일반 예매가 열렸다. 좌석은 공연 전 사운드체크 이벤트가 포함된 1983석 15만4000원, 일반석 13만2000원이며 회차당 1인 2매, 7세 이상 관람가다.",
       "genres": [
         "K-pop",
         "팬콘서트"
@@ -8954,7 +8954,7 @@
       "general_sale_datetime": "2026-11-19T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13260",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-12-25",
       "related_locale_ids": {
         "en": "en-super-junior-83z-1983-fancon-busan-20270123"
       }
@@ -9119,7 +9119,7 @@
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-12-25",
       "id": "ko-forestella-beyond-edge-of-light-daejeon-20270103",
       "name": "2026-27 FORESTELLA CONCERT [BEYOND : EDGE OF LIGHT] in Daejeon",
       "release_date": "2027-01-03",
@@ -9770,7 +9770,7 @@
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
       "general_sale_end_datetime": null,
-      "updated_at": "2026-12-14",
+      "updated_at": "2026-12-25",
       "id": "ko-day6-the-present-seoul-20261218",
       "name": "2026 DAY6 Special Concert 'The Present'",
       "release_date": "2026-12-18",
@@ -9781,7 +9781,7 @@
       ],
       "developer": "데이식스(DAY6)",
       "publisher": "JYP엔터테인먼트",
-      "description": "밴드 데이식스가 12월 18일(금) 오후 7시, 19일(토) 오후 6시, 20일(일) 오후 5시 서울 송파구 KSPO DOME에서 연말 스페셜 콘서트 'The Present'를 세 차례 연다. 매년 12월 이어 온 크리스마스 공연 브랜드로, 2025년에 이어 올해도 KSPO DOME 360도 전석을 개방한다. 티켓은 스탠딩·지정석 모두 15만4000원, 만 7세 이상 관람가다. 팬클럽 선예매는 11월 19일 오후 8시, 일반예매는 11월 20일 오후 8시 NOL 티켓에서 열렸다.",
+      "description": "밴드 데이식스가 12월 18일(금) 오후 7시, 19일(토) 오후 6시, 20일(일) 오후 5시 서울 송파구 KSPO DOME에서 연말 스페셜 콘서트 'The Present'를 세 차례 열었다. 매년 12월 이어 온 크리스마스 공연 브랜드로, 2025년에 이어 올해도 KSPO DOME 360도 전석을 개방했다. 티켓은 스탠딩·지정석 모두 15만4000원, 만 7세 이상 관람가였다. 팬클럽 선예매는 11월 19일 오후 8시, 일반예매는 11월 20일 오후 8시 NOL 티켓에서 열렸다.",
       "genres": [
         "밴드",
         "K-POP",
@@ -9790,11 +9790,11 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016335_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26016335",
       "presale": false,
-      "presale_datetime": "2026-11-19T20:00:00+09:00",
-      "presale_url": "https://nol.yanolja.com/ticket/products/26016335",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016335",
+      "presale_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "en": "en-day6-the-present-seoul-20261218"
       }
