@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -6165,10 +6165,10 @@
       "presale_datetime": "2026-08-20T21:00:00+09:00",
       "presale_url": "https://narumiya-official.jp/yumemiangya/",
       "presale_end_datetime": "2026-08-30T23:59:00+09:00",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-10-30T20:00:00+09:00",
       "general_sale_url": "https://eplus.jp/naru_sleep/",
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-26"
     },
     {
       "release_time": null,
@@ -6581,9 +6581,9 @@
         "J-POP",
         "ロック"
       ],
-      "image_url": null,
+      "image_url": "https://miyamotohiroji.com/iamhero/og/img_og202611.jpg",
       "source_url": "https://miyamotohiroji.com/iamhero",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-26",
       "presale": false,
       "general_sale": false
     },
@@ -6637,11 +6637,11 @@
         "ポップ・ロック",
         "ドーム公演"
       ],
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/500px-Maroon_5_Current_Lineup_Collage.jpg",
       "source_url": "https://www.universal-music.co.jp/maroon5/news/2026-08-20/",
       "presale": true,
       "general_sale": false,
-      "updated_at": "2026-10-17"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "ja-ayumu-imazu-live-2027-budokan-20270131",
@@ -6827,9 +6827,9 @@
         "J-POP",
         "ロック"
       ],
-      "image_url": null,
+      "image_url": "https://miyamotohiroji.com/iamhero/og/img_og202611.jpg",
       "source_url": "https://miyamotohiroji.com/iamhero",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-26",
       "presale": false,
       "general_sale": false
     },
@@ -7171,9 +7171,9 @@
         "J-POP",
         "ロック"
       ],
-      "image_url": null,
+      "image_url": "https://miyamotohiroji.com/iamhero/og/img_og202611.jpg",
       "source_url": "https://miyamotohiroji.com/iamhero",
-      "updated_at": "2026-11-11",
+      "updated_at": "2026-12-26",
       "presale": false,
       "general_sale": false
     },
@@ -8280,10 +8280,10 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Illit_in_January_2026.png/500px-Illit_in_January_2026.png",
       "source_url": "https://www.hybejapan.events/illit/press_start_encore",
       "presale": false,
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-10-31T10:00:00+09:00",
       "general_sale_url": "https://ticket.pia.jp/pia/ticketInformation.do?eventCd=2638924&rlsCd=001&lotRlsCd=",
-      "updated_at": "2026-10-31"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "ja-a-flood-of-circle-heartmark-ebisu-20261229",
@@ -10151,7 +10151,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
       "category": "concert_tour",
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-26",
       "id": "ja-spitz-jamboree-tour-2027-kettle-20270306",
       "name": "SPITZ JAMBOREE TOUR 2027 “kettle”",
       "release_date": "2027-03-06",
@@ -10168,7 +10168,7 @@
       ],
       "image_url": null,
       "source_url": "https://www.yokohama-arena.co.jp/event/detail/spitz-jamboree-tour-2027-%E2%80%9Ckettle%E2%80%9D",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-10-28T15:00:00+09:00",
       "presale_end_datetime": "2026-12-23T23:59:00+09:00",
@@ -10326,7 +10326,7 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HS_Photo25.jpg/500px-HS_Photo25.jpg",
       "source_url": "https://burrn.online/news/20261204S_04.html",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-13T12:00:00+09:00",
       "presale_end_datetime": "2026-12-24T23:59:00+09:00",
@@ -10334,7 +10334,7 @@
       "general_sale_datetime": "2027-01-16T10:00:00+09:00",
       "general_sale_url": "https://w.pia.jp/t/haremscarem2027/",
       "description": "カナダのメロディック・ハード・ロック・バンド、ハーレム・スキャーレムが9年ぶりに来日し、2027年4月8日（木）・9日（金）に川崎のCLUB CITTA'で2公演を行う。両日とも開場18:00／開演19:00。4月2日発売の新作『Rise From The Wreckage』を携えたツアーで、全席指定・前売12,500円（ドリンク代別）。ぴあのオフィシャル先行（抽選）は12月13日12:00から24日23:59まで、ぴあ独占先行とプレイガイド先行を挟み、一般発売は2027年1月16日10:00に始まる。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "ja-exile-akira-budokan-octopia-20270610",
@@ -10715,10 +10715,10 @@
     {
       "release_date_approx": false,
       "timezone": "Asia/Tokyo",
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/BoA_at_Incheon_Airport_on_May_15%2C_2019_%282%29.png/500px-BoA_at_Incheon_Airport_on_May_15%2C_2019_%282%29.png",
       "presale": false,
       "general_sale": false,
-      "updated_at": "2026-12-23",
+      "updated_at": "2026-12-26",
       "release_time": null,
       "publisher": null,
       "id": "ja-boa-the-live-finale-tokyo-garden-theater-20270108",
@@ -10994,6 +10994,29 @@
       ],
       "source_url": "https://live-events.a-jp.org/soko/pickup/e/12432.html",
       "description": "5人組ボーカルダンスグループM!LKのアリーナツアー「シャカリキレボリューションDX」の東京公演で、国立代々木競技場第一体育館での3日間。5月8日（土）17時30分、9日（日）17時30分、10日（月）17時開演。ツアーは4月10日の北海道・真駒内から7月25日の広島まで7都市19公演で、結成12周年の11月24日の生配信で発表された。チケットは全席12,500円（税込）。ファンクラブ先行は12月6日に締め切られ、一般発売は未発表。"
+    },
+    {
+      "id": "ja-imp-live-tour-2027-period-lala-arena-20270205",
+      "name": "IMP. LIVE TOUR 2027 PERIOD. LaLa arena TOKYO-BAY公演",
+      "release_date": "2027-02-05",
+      "release_time": "17:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "LaLa arena TOKYO-BAY（千葉・船橋）"
+      ],
+      "developer": "IMP.",
+      "genres": [
+        "J-POP",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://realsound.jp/2026/12/post-2620510.html",
+      "presale": false,
+      "general_sale": false,
+      "description": "7人組グループIMP.が12月発売の3rdアルバム『PERIOD.』を携えて2027年1月から回る全国6都市20公演のツアーのうち、千葉・LaLa arena TOKYO-BAYでの3日間5公演。2月5日（金）は開場16:30／開演17:30、6日（土）と7日（日）は各日12:30開演と17:30開演の2回公演（開場はそれぞれ1時間前）。イープラスとチケットぴあで一般発売の受付ページが用意されている。",
+      "updated_at": "2026-12-26"
     }
   ]
 }
