@@ -1882,6 +1882,30 @@
         "agency": "SM엔터테인먼트",
         "members": "솔로",
         "debut": "2020.11.30 (솔로)"
+      },
+      "셰본": {
+        "text": "셰본(Chevon)은 일본 삿포로를 거점으로 활동하는 3인조 록밴드로, 보컬 야기누 마유, 기타 Ktjm, 베이스 오노 타츠야로 구성돼 있다. 2021년 결성 직후 12개월 연속 음원 발표로 이름을 알렸고, 문학과 보컬로이드에서 영향을 받은 가사와 예측하기 어려운 곡 전개가 특징이다. 2024년 2월 셀프 타이틀 첫 정규앨범 'Chevon'을 발표했다.",
+        "agency": null,
+        "members": "3인조",
+        "debut": "2021 (결성)"
+      },
+      "미나미": {
+        "text": "미나미(美波)는 일본 사이타마 출신의 싱어송라이터다. 중학생 시절 오자키 유타카의 라이브 영상을 보고 작사·작곡을 시작했고, 인디 음악 플랫폼 활동을 거쳐 2019년 TV 애니메이션 '도메스틱 그녀' 오프닝곡 '카와키오 아메쿠'로 메이저 데뷔했다. 이 곡이 유튜브에서 큰 반향을 얻으며 이름을 알렸고, 2020년 워너뮤직 재팬으로 레이블을 옮겼다.",
+        "agency": null,
+        "members": "솔로",
+        "debut": "2019.01"
+      },
+      "에일리언 스테이지": {
+        "text": "에일리언 스테이지(ALIEN STAGE)는 한국 애니메이터 VIVINOS가 총감독을 맡고 Qmeng 등이 참여해 Studio LICO와 함께 만든 웹 애니메이션 시리즈다. 외계인이 지구를 지배하게 된 세계에서 인간들이 목숨을 건 노래 경연에 나선다는 디스토피아 설정이며, 2022년 9월 7일 유튜브에 첫 에피소드가 공개됐다. 에피소드마다 캐릭터의 노래가 중심이 되는 뮤직비디오 형식으로 전개된다.",
+        "agency": null,
+        "members": null,
+        "debut": "2022.09.07"
+      },
+      "안효섭": {
+        "text": "안효섭은 캐나다에서 성장해 한국에서 활동하는 배우로, 더프레젠트컴퍼니 소속이다. 드라마 '낭만닥터 김사부' 2·3편과 '사내맞선' 등에서 주연을 맡아 이름을 알렸다. 넷플릭스 애니메이션 영화 '케이팝 데몬 헌터스'에서 사자 보이즈 리더 진우의 영어 목소리를 연기해 해외에서도 주목받았다.",
+        "agency": "더프레젠트컴퍼니",
+        "members": "솔로",
+        "debut": null
       }
     },
     "en": {
@@ -5222,6 +5246,156 @@
         "agency": "YG Entertainment",
         "members": "7 members",
         "debut": "2024.04.01"
+      },
+      "KickFlip": {
+        "text": "KickFlip is a seven-member boy group under JYP Entertainment, the agency's first new boy group since Stray Kids. Several members were selected through the 2021 SBS audition show 'LOUD', and the lineup of Kyehoon, Amaru, Donghwa, Juwang, Minje, Keiju and Donghyeon debuted on January 20, 2025 with the mini album 'Flip it, Kick it!'. The group uses the skateboard as its signature symbol and leans into a rebellious street style.",
+        "agency": "JYP Entertainment",
+        "members": "7 members",
+        "debut": "January 20, 2025"
+      },
+      "LEE CHANG SUB": {
+        "text": "Lee Changsub is the main vocalist of BTOB, which debuted in 2012, and has been signed to Fantagio for his solo work since 2023 while continuing BTOB group activities. His first solo song, 'At The End', came out in 2017 as part of the 'Piece of BTOB' project. Since 2024 he has staged a new solo concert series every year, touring several Korean cities with shows such as 'The Wayfarer', 'EndAnd' and 'Unknown'.",
+        "agency": "Fantagio",
+        "members": "Solo",
+        "debut": "2012 (BTOB)"
+      },
+      "Kim Sung Kyu": {
+        "text": "Kim Sungkyu is the leader and main vocalist of INFINITE, the boy group that debuted in 2010 and became known for songs such as 'Be Mine' and 'The Chaser'. He began releasing solo music in 2012, with albums including 'Another Me', '27' and '10 Stories', and returned with his sixth mini album 'Off the Map' in March 2026. His band-backed solo concerts have run since 2022 under the 'LV' title, with a different meaning for the letters at each edition.",
+        "agency": "Billions",
+        "members": "Solo",
+        "debut": "2010 (INFINITE)"
+      },
+      "BOYNEXTDOOR": {
+        "text": "BOYNEXTDOOR is a six-member boy group and the first idol group from KOZ Entertainment, the HYBE label founded by rapper-producer Zico. Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak debuted on May 30, 2023 with the single album 'WHO!', promoting all three of its tracks as lead songs. The members take part in writing their own music, which centers on everyday stories of youth and romance.",
+        "agency": "KOZ Entertainment",
+        "members": "6 members",
+        "debut": "May 30, 2023"
+      },
+      "Seo Eun Kwang": {
+        "text": "Seo Eunkwang is the leader and a main vocalist of BTOB, which debuted in 2012, and is also active as a musical theatre actor and broadcaster. In 2024 BTOB set up BTOB Company to manage the group's activities and his solo work. He released his first full-length solo album, 'UNFOLD', in December 2025 and followed it with 'My Page' solo concerts in Seoul, Busan and Taipei.",
+        "agency": "BTOB Company",
+        "members": "Solo",
+        "debut": "2012 (BTOB)"
+      },
+      "ONF": {
+        "text": "ONF is a boy group under WM Entertainment whose name stands for 'On and Off', reflecting its original split into two units led by Hyojin and J-Us. The group debuted on August 2, 2017 with the EP 'ON/OFF' and finished second on Mnet's 'Road to Kingdom' in 2020. After one member left in 2019, ONF has continued as six: Hyojin, E-Tion, Seungjun, Wyatt, Minkyun and U.",
+        "agency": "WM Entertainment",
+        "members": "6 members",
+        "debut": "August 2, 2017"
+      },
+      "Kim Jae Joong": {
+        "text": "Kim Jaejoong debuted in 2003 as a member of TVXQ and later performed as part of JYJ before building a solo career as a singer and actor. He now works under iNKODE, an agency he helped found, and has kept a long-running parallel career of albums and concerts in Japan as well as Korea. His annual birthday-season concerts in Seoul are known as 'J-Party'.",
+        "agency": "iNKODE",
+        "members": "Solo",
+        "debut": "2003 (TVXQ)"
+      },
+      "LEE JUNHO": {
+        "text": "Lee Junho is a member of the boy group 2PM and an actor. He debuted with 2PM in 2008 as a vocalist and performer, then took lead roles in TV dramas and films that established him as an actor. Alongside acting he has continued solo releases, Asian tours and fan meetings.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "September 4, 2008 (2PM)"
+      },
+      "EVAN": {
+        "text": "EVAN is a solo singer under BELIFT LAB who was previously known as Heeseung of ENHYPEN; he left the group in March 2026 to pursue an independent path and took his childhood nickname as his stage name. He debuted as a soloist on June 22, 2026 with the digital single 'RIDE OR DIE', writing, composing and producing both of its tracks. His first EP, 'DEATH OF ME', followed in September 2026.",
+        "agency": "BELIFT LAB",
+        "members": "Solo",
+        "debut": "June 22, 2026"
+      },
+      "The Mainliners": {
+        "text": "The Mainliners are a punk band from Hollywood, California, built around songwriters Cash Mathieu and Colin Martin, who began writing together in 2020. Raised on classic punk records and DIY shows, they released the EP 'Mainliner Motel' in 2024 and played Tyler, the Creator's Camp Flog Gnaw Carnival in Los Angeles that year. In summer 2025 they opened the Summer of Discontent tour for Dropkick Murphys and Bad Religion.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "9Million": {
+        "text": "9Million is a shoegaze band from Toronto led by multi-instrumentalist, songwriter and producer Matthew Tomasi. The project blends shoegaze with alternative pop, indie rock and synthwave; after the debut single 'Shiver' in 2021 it released the albums 'Between Us' (2022) and '9Million' (2025). The band supported Ethel Cain on her Willoughby Tucker Forever Tour in 2025 and 2026.",
+        "agency": null,
+        "members": null,
+        "debut": "2021"
+      },
+      "Wordless Music Orchestra": {
+        "text": "The Wordless Music Orchestra is the house ensemble of New York's Wordless Music series, which curator Ronen Givony founded in 2006 to pair rock and electronic acts with classical and contemporary composers. Drawing on players from new-music groups such as Alarm Will Sound and ACME, the orchestra gave its first concerts in January 2008 under conductor Brad Lubman. It has recorded and performed with artists including MONO and Tyondai Braxton.",
+        "agency": null,
+        "members": null,
+        "debut": "2008"
+      },
+      "iKeda": {
+        "text": "iKeda is a London-based singer, songwriter and DJ whose music fuses pop with electro-pop, UK garage and club sounds. A friend and touring partner of PinkPantheress, she supported her on the 2026 UK and European leg of An Evening With PinkPantheress, including the Alexandra Palace show in London.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Eddie 9V": {
+        "text": "Eddie 9V is the stage name of Brooks Mason, an Atlanta singer, songwriter and guitarist born in 1996 who began playing the city's blues clubs as a teenager. Before going solo he played in the blues band The Georgia Flood, which represented the Atlanta Blues Society at the 2013 International Blues Challenge. His albums, from the 2019 debut 'Left My Soul in Memphis' through 'Little Black Flies' and 'Capricorn', move between raw electric blues and vintage Southern soul.",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2019"
+      },
+      "Leonie Biney": {
+        "text": "Leonie Biney is an English singer-songwriter whose acoustic, confessional songs draw on soulful folk and jazz. She made her first trip to Australia in July and August 2026 as the support act on Laufey's A Matter of Time arena tour, performing with a small band.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Deleasa": {
+        "text": "Deleasa is a singer-songwriter and DJ who has become a regular opening act for the Jonas Brothers. Billed as DJ Deleasa, the act played European dates of the brothers' 2024 'Five Albums. One Night.' world tour and returned as support on much of their 2026 'Burning Up Tour All Over Again' across North America.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Kofi Stone": {
+        "text": "Kofi Stone is a rapper born in East London and raised in Birmingham, known for introspective storytelling over jazz- and soul-tinged boom-bap production. Inspired to rap by Nas's 'Illmatic', he released his debut album 'Nobody Cares Till Everybody Does' in 2019, with guests including Loyle Carner, followed by 'A Man After God's Own Heart' (2024) and 'All The Flowers Have Bloomed' (2025).",
+        "agency": null,
+        "members": "Solo",
+        "debut": "2019"
+      },
+      "Lady Ice": {
+        "text": "Lady Ice is a UK rapper who gained national attention on BBC's 'The Rap Game UK', the competition hosted by Krept, Konan and DJ Target, where a viral performance showed off her commanding delivery and genre-blending style. She performed at the 2026 edition of the Beyond The Music festival and conference in Salford.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "OneDa": {
+        "text": "OneDa is a Manchester MC with a long connection to the city's Beyond The Music conference and festival, having played early-career slots at previous editions and hosted its 2025 INSPIRE 'Beyond The Band' education event at Co-op Live. OneDa returned to the festival's lineup for its 2026 edition at MediaCity in Salford.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "Mouth Ulcers": {
+        "text": "Mouth Ulcers are a goth-rock band from London signed to LAB Records. They were among the headline acts of the 2026 Beyond The Music festival at MediaCity in Salford.",
+        "agency": "LAB Records",
+        "members": null,
+        "debut": null
+      },
+      "Troubadour Blue": {
+        "text": "Troubadour Blue is a Nashville band that mixes Americana, country and bluegrass, with Daniel Kim Ethridge among its founding lead vocalists and primary songwriters. In summer 2026 the band signed with Unlabeled Records as the label's flagship artist and announced the album 'Tennessee Gothic' for October 2026. That fall it was the special guest on Wynonna Judd's The Hard Truth Tour.",
+        "agency": "Unlabeled Records",
+        "members": null,
+        "debut": null
+      },
+      "Derby": {
+        "text": "Derby is a singer-songwriter and producer from Houston whose Americana-leaning narratives sit inside a layered blend of dream pop and alternative R&B. Derby opened for Quadeca on the 2026 Life 1 Tour in North America.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
+      },
+      "The Resilient": {
+        "text": "The Resilient is an American rock band made up primarily of severely wounded combat veterans. It grew out of the Bob Woodruff Foundation's Stand Up for Heroes benefit, where Pink Floyd's Roger Waters invited wounded veterans to perform with him; those musicians later came together again as a band. The group plays across the United States, often at free shows and events for veterans and first responders, and appeared at the 20th Stand Up for Heroes in November 2026.",
+        "agency": null,
+        "members": null,
+        "debut": null
+      },
+      "ARKAI": {
+        "text": "ARKAI is an electro-acoustic string duo of violinist Jonathan Miron and cellist Philip Sheegog, both graduates of the Juilliard School. The pair turns violin and cello into cinematic soundscapes that resemble a rock band backed by an orchestra. ARKAI opened every date of Lindsey Stirling's 2026 Snow Waltz Holiday Tour.",
+        "agency": null,
+        "members": "Duo",
+        "debut": null
+      },
+      "Wyatt McCubbin": {
+        "text": "Wyatt McCubbin is a country singer-songwriter from a small Ohio town who moved to Nashville after finishing high school in 2013. His songs have been recorded by artists including Luke Combs, Zach Top, Lainey Wilson and Cody Johnson, and he was named to MusicRow's Top 100 Songwriters list in 2024 and 2025. He is booked to open stadium dates on Luke Combs' 2027 My Kinda Saturday Night Tour.",
+        "agency": null,
+        "members": "Solo",
+        "debut": null
       }
     },
     "ja": {
@@ -6953,6 +7127,54 @@
         "agency": null,
         "members": "4人組",
         "debut": "2000"
+      },
+      "BoA": {
+        "text": "BoAは韓国・SMエンタテインメント所属の歌手で、2000年に韓国でデビューした後、2001年5月にシングル「ID; Peace B」で日本デビューした。日本で発表したアルバムがオリコン1位を獲得するなど、日韓両国で長く第一線で活動している。バンドの生演奏で歌を届けるライブシリーズ「BoA the LIVE」は2026年に20周年を迎えた。",
+        "agency": "SMエンタテインメント",
+        "members": "ソロ",
+        "debut": "2001.05.30（日本デビュー）"
+      },
+      "T.N.T": {
+        "text": "T.N.Tは手越祐也（Vo）、Furutatsu（Ba）、kyohey（Dr）、Ryu.（Gt）によるロックバンドで、バンド名は「The Next Trigger」の略。2025年2月に結成を発表し、同年4月にぴあアリーナMMで初パフォーマンスを行った。同年12月に初のシングルCD「未来へ/I Don't Care」を発表し、サポートギターだったRyu.が正式メンバーとして加入。2026年3月に1stフルアルバム『DETONATION』をリリースした。",
+        "agency": null,
+        "members": "4人組",
+        "debut": "2025.04"
+      },
+      "TENDOUJI": {
+        "text": "TENDOUJIは千葉県松戸市の中学の同級生だったモリタナオヒコ（Vo, Gt）、アサノケンジ（Vo, Gt）、ヨシダタカマサ（Ba）、オオイナオユキ（Dr）が2014年に結成した4人組ロックバンド。“EASYPUNK”を掲げ、90年代のガレージやパンク、オルタナから影響を受けたシンプルで楽しい音楽を鳴らし、メンバー全員が作詞作曲を手がける。2018年に米SXSWに出演し、2019年にはTeenage Fanclub来日公演のサポートアクトを務めた。",
+        "agency": null,
+        "members": "4人組",
+        "debut": "2014（結成）"
+      },
+      "HIMEHINA": {
+        "text": "HIMEHINAは田中ヒメと鈴木ヒナによるバーチャルアーティストユニット。2018年3月に田中ヒメがYouTubeで活動を始め、同年5月に鈴木ヒナが合流して2人組となった。8月に公開したボカロ曲「劣等上等」のカバーMVが大きな話題を呼び、2019年以降はオリジナル曲を中心に音楽活動を本格化させている。",
+        "agency": null,
+        "members": "2人組",
+        "debut": "2018"
+      },
+      "Vulfpeck": {
+        "text": "Vulfpeck（ヴルフペック）は2011年に米ミシガン州アナーバーで結成されたファンク・バンド。ミシガン大学音楽学部で学んだジャック・ストラットン、セオ・カッツマン、ウッディ・ゴス、ジョー・ダートの4人を中心に、多くのゲスト・ミュージシャンと共演する。自主レーベルVulf Recordsから作品を発表し、ミニマルな編成とグルーヴ重視の演奏で知られる。",
+        "agency": "Vulf Records",
+        "members": "4人組（コアメンバー）",
+        "debut": "2011（結成）"
+      },
+      "THE HU": {
+        "text": "THE HUは2016年にモンゴル・ウランバートルで結成されたバンド。馬頭琴やトブショール、口琴などの伝統楽器とホーミー（喉歌）をヘヴィなロックと融合させ、自らのスタイルを「フンヌ・ロック」と呼ぶ。2019年の1stアルバム『The Gereg』で国際的な注目を集めた。バンド名はモンゴル語で「人間」を意味する語根に由来する。",
+        "agency": null,
+        "members": "4人組",
+        "debut": "2016（結成）"
+      },
+      "M!LK": {
+        "text": "M!LKはスターダストプロモーション所属の5人組ダンスボーカルグループで、佐野勇斗、塩﨑太智、曽野舜太、山中柔太朗、吉田仁人で構成される。2014年11月24日に結成され、2015年3月にシングル「コーヒーが飲めません」でCDデビュー。メンバーの変遷を経て、結成7周年の2021年11月24日にシングル「Ribbon」でビクターエンタテインメントからメジャーデビューした。グループ名には「何色にも染まることのできる存在に」という意味が込められている。",
+        "agency": "スターダストプロモーション",
+        "members": "5人組",
+        "debut": "2014.11.24（結成）"
+      },
+      "IMP.": {
+        "text": "IMP.は松井奏、影山拓也、鈴木大河、佐藤新、基俊介、椿泰我、横原悠毅による7人組グループで、滝沢秀明が代表を務めるTOBEに所属する。前身はジャニーズJr.内ユニット「IMPACTors」で、2023年7月にTOBEへの合流を発表し、同年8月18日にデジタルシングル「CRUISIN'」で世界同時配信デビューした。",
+        "agency": "TOBE",
+        "members": "7人組",
+        "debut": "2023.08.18"
       }
     }
   }
