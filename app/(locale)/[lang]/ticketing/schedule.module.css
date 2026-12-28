@@ -39,7 +39,7 @@
   padding: 0.08rem 0.42rem;
   border-radius: var(--radius-xs, 4px);
   background: var(--accent-warm);
-  color: #1b1206;
+  color: var(--on-warm);
   white-space: nowrap;
 }
 .kindGeneral {
@@ -80,3 +80,4 @@
 
 /* 문장 속 링크는 색만으로 구분하면 안 된다(axe link-in-text-block) — 밑줄 */
 .fact a { text-decoration: underline; text-underline-offset: 2px; }
+:global([data-theme="light"]) .time { opacity: 1; }

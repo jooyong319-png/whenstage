@@ -1,45 +1,55 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import { useLocale } from '@/hooks/useLocale';
 import { CAL } from '@/lib/i18nLabels';
 import styles from './ThemeToggle.module.css';
 
 type Theme = 'light' | 'dark';
+const current = (): Theme => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+const serverTheme = (): Theme => 'light';
+
+let temporary: Theme | undefined;
+
+function apply(theme: Theme) {
+  document.documentElement.dataset.theme = theme;
+  document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach(meta => {
+    meta.content = theme === 'dark' ? '#0b1220' : '#f2f7f9';
+  });
+  window.dispatchEvent(new Event('whenstage:theme'));
+}
+
+function subscribe(update: () => void) {
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  function sync() {
+    let saved: string | null | undefined;
+    try { saved = temporary ?? localStorage.getItem('theme'); } catch { saved = temporary; }
+    apply(saved === 'dark' || saved === 'light' ? saved : system?.matches ? 'dark' : 'light');
+  }
+  function onStorage(event: StorageEvent) {
+    if (event.key === 'theme' || event.key === null) sync();
+  }
+  window.addEventListener('whenstage:theme', update);
+  window.addEventListener('storage', onStorage);
+  system?.addEventListener('change', sync);
+  apply(current());
+  return () => {
+    window.removeEventListener('whenstage:theme', update);
+    window.removeEventListener('storage', onStorage);
+    system?.removeEventListener('change', sync);
+  };
+}
 
 export function ThemeToggle() {
-  const lang = useLocale();
-  const t = lang ? CAL[lang] : null;
-  const [theme, setTheme] = useState<Theme>('dark');
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-    const cur = document.documentElement.getAttribute('data-theme');
-    setTheme(cur === 'light' ? 'light' : 'dark');
-  }, []);
-
-  const toggle = (): void => {
-    const next: Theme = theme === 'dark' ? 'light' : 'dark';
-    setTheme(next);
-    document.documentElement.setAttribute('data-theme', next);
-    try {
-      localStorage.setItem('theme', next);
-    } catch {
-      /* localStorage 차단 환경 무시 */
-    }
-  };
-
-  // mount 전엔 고정 렌더(해 아이콘, 기본 다크 테마 가정)로 SSR/CSR 일치 → 하이드레이션 #418/#423/#425 가드
-  const isDark = mounted ? theme === 'dark' : true;
-
+  const t = CAL[useLocale()];
+  const isDark = useSyncExternalStore(subscribe, current, serverTheme) === 'dark';
+  const label = isDark ? t.switchToLight : t.switchToDark;
+  function toggle() {
+    const next = current() === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', next); } catch { temporary = next; }
+    apply(next);
+  }
   return (
-    <button
-      type="button"
-      className={styles.toggle}
-      onClick={toggle}
-      aria-label={t ? (isDark ? t.switchToLight : t.switchToDark) : (isDark ? '라이트 모드로 전환' : '다크 모드로 전환')}
-      title={t ? (isDark ? t.switchToLight : t.switchToDark) : (isDark ? '라이트 모드' : '다크 모드')}
-    >
+    <button type="button" className={styles.toggle} onClick={toggle} aria-label={label} title={label}>
       <svg className="ic" aria-hidden="true"><use href={isDark ? '#ic-sun' : '#ic-moon'} /></svg>
     </button>
   );

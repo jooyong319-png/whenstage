@@ -278,3 +278,20 @@
 .sidePanel .nextUp { margin-top: .75rem; padding-top: .85rem; }
 .sidePanel .upcomingGrid { grid-template-columns: minmax(0,1fr); gap: .6rem; }
 .dayEmptyWrap .dayEmpty { padding: 0; margin: 0; text-align: left; }
+:global([data-theme="light"]) .calCol {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
+}
+:global([data-theme="light"]) .sun { color: #b42a48; }
+:global([data-theme="light"]) .sat { color: #2056ac; }
+:global([data-theme="light"]) .cellOther { opacity: 1; }
+:global([data-theme="light"]) .cellOther .cellDate,
+:global([data-theme="light"]) .cellOther .cellDotMore { color: #596d7d; font-weight: 500; }
+:global([data-theme="light"]) .cellOther .cellDot { opacity: .58; }
+:global([data-theme="light"]) .cellSelected { background: #def4f2; }
+:global([data-theme="light"]) .cell:not(.cellSelected):hover { background: #f0f7f8; }
+:global([data-theme="light"]) .todayBtn { background: #e3f6f3; color: var(--accent); }
+:global([data-theme="light"]) .dayHead { font-size: .84rem; }
+:global([data-theme="light"]) .cellDate { font-size: .91rem; }
+:global([data-theme="light"]) .cellDotMore { font-weight: 700; }
+:global([data-theme="light"]) .calendarToggle { color: var(--accent); font-weight: 700; }

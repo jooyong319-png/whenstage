@@ -105,3 +105,5 @@
 .nudgeName { font-size: 0.85rem; font-weight: 700; color: var(--text); }
 .nudgeLine { margin: 0 0 0.9rem; font-size: 0.86rem; color: var(--text-faint); }
 .nudgeLine a { font-weight: 700; }
+:global([data-theme="light"]) .buy { background: #fff0dc; color: #843600; }
+:global([data-theme="light"]) .buy:hover { background: #ffdfb2; }

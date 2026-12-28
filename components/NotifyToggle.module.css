@@ -57,3 +57,4 @@
   transition: transform 0.2s ease;
 }
 .switch.on .knob { transform: translateX(18px); }
+:global([data-theme="light"]) .switch:not(.on) { background: #718594; }

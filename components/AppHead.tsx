@@ -9,8 +9,13 @@ export function AppHead() {
       <GoogleAnalytics />
       <script
         dangerouslySetInnerHTML={{
-          __html:
-            "(function(){try{var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();",
+          __html: `(function () {
+            var saved;
+            try { saved = localStorage.getItem('theme'); } catch {}
+            var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.dataset.theme =
+              saved === 'dark' || saved === 'light' ? saved : dark ? 'dark' : 'light';
+          })();`,
         }}
       />
       <link rel="preload" href="/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />

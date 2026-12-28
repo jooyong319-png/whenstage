@@ -84,7 +84,7 @@
   /* 예매 배지는 카테고리색이 아니라 티켓팅색(범례의 주황) — 아래 카테고리 배지와 같은 파랑이면
      '콘서트' 배지와 한 덩어리로 읽힌다. 주황 위 흰 글자는 대비가 모자라 어두운 글자 */
   background: var(--accent-warm);
-  color: #1b1206;
+  color: var(--on-warm);
   font-size: 0.75rem;
   font-weight: 800;
   padding: 0.1rem 0.45rem;
@@ -179,3 +179,5 @@
 @media (min-width: 1100px) {
   .compact:has(.cta) { display: grid; grid-template-columns: minmax(0, 1fr) 128px; align-items: center; }
 }
+:global([data-theme="light"]) .cta:not(.ctaClosed) { background: #fff0dc; color: #843600; }
+:global([data-theme="light"]) .cta:not(.ctaClosed):hover { background: #ffdfb2; }

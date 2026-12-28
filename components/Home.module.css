@@ -399,3 +399,6 @@
   .exploreHead { margin-bottom: .85rem; }
   .exploreHead p { margin-bottom: 0; }
 }
+:global([data-theme="light"]) .topSearch { border-color: #829ca6; }
+:global([data-theme="light"]) .topSearch:focus-visible { border-color: var(--accent); }
+:global([data-theme="light"]) .exploreHead h1 { letter-spacing: -.035em; }
