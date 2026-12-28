@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -10618,6 +10618,36 @@
       "general_sale_end_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-24"
+    },
+    {
+      "id": "ko-taeyong-ty-track-2-pajang-seoul-20270220",
+      "name": "2027 TAEYONG CONCERT 〈TY TRACK II – PA:JANG〉",
+      "release_date": "2027-02-20",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "올림픽공원(티켓링크 라이브 아레나)"
+      ],
+      "developer": "태용(TAEYONG)",
+      "publisher": null,
+      "description": "NCT 태용이 세 번째 솔로 투어 'TY TRACK II – PA:JANG(파장)'의 첫 무대를 서울에서 연다. 2월 20일(토) 오후 6시, 21일(일) 오후 5시 두 차례 올림픽공원 티켓링크 라이브 아레나에서 진행되며, 같은 장소에서 열린 2026년 1월 'TY TRACK – REMASTERED' 이후 약 1년 1개월 만의 국내 단독 공연이다. 서울을 시작으로 아시아 7개 지역을 도는 투어로, 소속사는 감각적인 음악과 퍼포먼스에 한국적 요소를 더할 것이라고 밝혔다. 티켓은 VIP석 22만원(사운드체크 이벤트 포함)·일반석 16만5000원이며 티켓링크에서 판매하고, 관람 연령은 만 7세 이상이다.",
+      "genres": [
+        "K-POP",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://isplus.com/article/view/isp202612170167",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-28"
     }
   ]
 }
