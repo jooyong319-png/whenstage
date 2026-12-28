@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -8555,17 +8555,17 @@
         "Prudential Center, Newark, NJ"
       ],
       "developer": "Jonas Brothers, Magnus Ferrell, Deleasa",
-      "description": "The Burning Up Tour All Over Again ends in the Jonas Brothers' home state of New Jersey, at Prudential Center in Newark. The original finale on Monday, December 21, 2026, was joined by a second night on Tuesday, December 22, so the band from Wyckoff closes the run with back-to-back shows two and three days before Christmas. Magnus Ferrell and Deleasa are billed as openers for the Newark finale.",
+      "description": "The Burning Up Tour All Over Again was set to end in the Jonas Brothers' home state of New Jersey, at Prudential Center in Newark. The original finale on Monday, December 21, 2026, was joined by a second night on Tuesday, December 22, so the band from Wyckoff were scheduled to close the run with back-to-back shows two and three days before Christmas. Magnus Ferrell and Deleasa were billed as openers for the Newark finale.",
       "genres": [
         "Pop Rock",
         "Tour"
       ],
       "source_url": "https://centraljersey.com/2026/08/26/jonas-brothers-burning-up-tour-newark-prudential-center-december/",
-      "general_sale": true,
-      "general_sale_url": "https://www.ticketmaster.com/jonas-brothers-tickets/artist/1225870",
+      "general_sale": false,
+      "general_sale_url": null,
       "presale": false,
-      "general_sale_datetime": "2026-08-21T10:00:00-04:00",
-      "updated_at": "2026-12-15"
+      "general_sale_datetime": null,
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-jy-park-wet-seoul-20261224",
@@ -8580,7 +8580,7 @@
       ],
       "developer": "J.Y. Park",
       "publisher": "JYP Entertainment",
-      "description": "J.Y. Park closes 2026 with three nights at Olympic Hall in Seoul Olympic Park, on December 24 at 8 p.m. and December 25 and 26 at 5 p.m. The concert takes its name from WET, the summer single that ended his six-year break from seasonal releases. Tickets open on NOL at 2 p.m. KST on October 6, priced from 121,000 to 165,000 won, with a four-ticket limit per person per show and admission restricted to ages seven and over.",
+      "description": "J.Y. Park was set to close 2026 with three nights at Olympic Hall in Seoul Olympic Park, on December 24 at 8 p.m. and December 25 and 26 at 5 p.m. The concert took its name from WET, the summer single that ended his six-year break from seasonal releases. Tickets opened on NOL at 2 p.m. KST on October 6, priced from 121,000 to 165,000 won, with a four-ticket limit per person per show and admission restricted to ages seven and over.",
       "genres": [
         "K-POP",
         "R&B",
@@ -8588,13 +8588,14 @@
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014222_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26014222",
-      "updated_at": "2026-12-08",
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-06T14:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014222",
+      "updated_at": "2026-12-28",
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-parkjinyoung-wet-seoul-20261224"
-      }
+      },
+      "presale": false
     },
     {
       "release_time": null,
@@ -9066,7 +9067,7 @@
       "id": "en-billy-strings-winter-2027-ryman-20270221",
       "name": "Billy Strings: Winter Tour 2027 - Ryman Auditorium",
       "release_date": "2027-02-21",
-      "release_time": null,
+      "release_time": "19:30",
       "release_date_approx": false,
       "timezone": "America/Chicago",
       "category": "concert_tour",
@@ -9085,7 +9086,8 @@
       "source_url": "https://www.jambase.com/article/billy-strings-tour-dates-2027-winter",
       "presale": false,
       "general_sale": true,
-      "general_sale_datetime": "2026-09-11T10:00:00-05:00"
+      "general_sale_datetime": "2026-09-11T10:00:00-05:00",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-bryan-adams-roll-with-the-punches-perth-20270223",
@@ -9108,13 +9110,14 @@
         "Tour"
       ],
       "image_url": null,
-      "source_url": "https://www.billboard.com/music/concerts/bryan-adams-roll-with-the-punches-2027-australasia-tour-1236294428/"
+      "source_url": "https://www.billboard.com/music/concerts/bryan-adams-roll-with-the-punches-2027-australasia-tour-1236294428/",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-jake-bugg-alamo-tour-london-20270226",
       "name": "Jake Bugg: Alamo Solo Tour - London",
       "release_date": "2027-02-26",
-      "release_time": null,
+      "release_time": "18:30",
       "release_date_approx": false,
       "timezone": "Europe/London",
       "category": "concert_tour",
@@ -9123,7 +9126,7 @@
       ],
       "developer": "Jake Bugg",
       "publisher": null,
-      "description": "Jake Bugg closes his stripped-back 2027 UK and Ireland run at Union Chapel in London on February 26, 2027. The ten-date solo tour opens at Albert Hall in Manchester on February 6 and passes through Dublin, Edinburgh, Glasgow, Gateshead, Sheffield, Liverpool, Bristol and Nottingham. It supports his seventh album Alamo, due in November 2026.",
+      "description": "Jake Bugg closes his stripped-back 2027 UK and Ireland run at Union Chapel in London on February 26, 2027. The ten-date solo tour opens at Albert Hall in Manchester on February 6 and passes through Dublin, Edinburgh, Glasgow, Gateshead, Sheffield, Liverpool, Bristol and Nottingham. It supports his seventh album Alamo, released in November 2026.",
       "genres": [
         "Folk",
         "Indie Rock",
@@ -9134,7 +9137,8 @@
       "presale": true,
       "presale_datetime": "2026-09-04T10:00:00+01:00",
       "general_sale": true,
-      "general_sale_datetime": "2026-09-11T10:00:00+01:00"
+      "general_sale_datetime": "2026-09-11T10:00:00+01:00",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-megadeth-breakout-hibernation-london-20270311",
@@ -10450,7 +10454,7 @@
       ],
       "developer": "NCT WISH",
       "publisher": "SM Entertainment, DREAM MAKER ENTERTAINMENT",
-      "description": "NCT WISH open their second concert tour, INTO THE WISH : Face Our WISH, with three nights at Gocheok Sky Dome in Seoul: January 14, 2027 at 7 p.m. KST, January 15 at 6 p.m. and January 16 at 5 p.m. The Thursday show was added in late November after the original two dates sold out. It is the group's first time headlining the domed ballpark, ahead of Asian stops in Kaohsiung, Bangkok and Manila. For the added night, Melon Ticket ran the NCTzen WISH membership presale on December 2 (Korean page) and December 3 (passport-verified global page), and general sale opens December 4 at 8 p.m. KST. VIP seats cost 220,000 won including soundcheck, general seats 165,000 won; ages 7 and up.",
+      "description": "NCT WISH open their second concert tour, INTO THE WISH : Face Our WISH, with three nights at Gocheok Sky Dome in Seoul: January 14, 2027 at 7 p.m. KST, January 15 at 6 p.m. and January 16 at 5 p.m. The Thursday show was added in late November after the original two dates sold out. It is the group's first time headlining the domed ballpark, ahead of Asian stops in Kaohsiung, Bangkok and Manila. For the added night, Melon Ticket ran the NCTzen WISH membership presale on December 2 (Korean page) and December 3 (passport-verified global page), and general sale opened December 4 at 8 p.m. KST; the added night sold out as well. VIP seats cost 220,000 won including soundcheck, general seats 165,000 won; ages 7 and up.",
       "genres": [
         "K-Pop",
         "Concert"
@@ -10464,7 +10468,7 @@
       "general_sale": true,
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_url": "https://ticket.melon.com/performance/index.htm?prodId=214071",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-28",
       "related_locale_ids": {
         "ko": "ko-nctwish-face-our-wish-seoul-20270115"
       }
@@ -10634,7 +10638,7 @@
       ],
       "developer": "N.Flying",
       "publisher": "FNC Entertainment",
-      "description": "Band N.Flying spend Christmas in Seoul with three shows of 'Once Upon a Snowball' at Korea University's Hwajung Gymnasium: December 24 at 7:30 p.m., December 25 at 5 p.m. and December 26 at 4 p.m. KST. Melon Ticket sells exclusively. Members of the fifth-generation N.Fia fan club must verify from October 30 at 2 p.m. KST, then buy on November 4 at 8 p.m. KST; general sale opens November 6 at 8 p.m. KST. Fans who verify on Melon's global page must also book there. All seats are reserved at 143,000 won, two per show.",
+      "description": "Band N.Flying were set to spend Christmas in Seoul with three shows of 'Once Upon a Snowball' at Korea University's Hwajung Gymnasium: December 24 at 7:30 p.m., December 25 at 5 p.m. and December 26 at 4 p.m. KST. Melon Ticket sold exclusively. Members of the fifth-generation N.Fia fan club had to verify from October 30 at 2 p.m. KST, then buy on November 4 at 8 p.m. KST; general sale opened November 6 at 8 p.m. KST. Fans who verified on Melon's global page also had to book there. All seats were reserved at 143,000 won, two per show.",
       "genres": [
         "K-Pop",
         "Band",
@@ -10643,16 +10647,16 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/10/202610271109036583336e-f66c-4496-b9b8-7ef400f033f3.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
       "presale": false,
-      "presale_datetime": "2026-11-04T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-05T23:59:00+09:00",
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-06T20:00:00+09:00",
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-nflying-once-upon-a-snowball-seoul-20261224"
       },
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-kyuhyun-continue-asia-tour-seoul-20261218",
@@ -10870,7 +10874,7 @@
       "general_sale_datetime": "2026-12-01T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13227",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-28",
       "related_locale_ids": {
         "ko": "ko-hyukoh-33-tour-seoul-20270116"
       }
@@ -10921,7 +10925,7 @@
       ],
       "developer": "FLARE U",
       "publisher": null,
-      "description": "FNC Entertainment duo FLARE U launches its first fan concert tour at Jangchung Arena on December 26 (6 p.m.) and December 27 (5 p.m.) KST, before stops in Taipei, Macau and Singapore in January. Melon Ticket runs a Global page: members of the global U'RE fan club on Plus Chat must verify between November 9 and 12, then buy in the presale on November 12 from 8 p.m. KST. General sale opens November 13 at 8 p.m. KST; all seats are 132,000 won, four per show, ages 7 and up.",
+      "description": "FNC Entertainment duo FLARE U was set to launch its first fan concert tour at Jangchung Arena on December 26 (6 p.m.) and December 27 (5 p.m.) KST, before stops in Taipei, Macau and Singapore in January. Melon Ticket ran a Global page: members of the global U'RE fan club on Plus Chat had to verify between November 9 and 12, then buy in the presale on November 12 from 8 p.m. KST. General sale opened November 13 at 8 p.m. KST; all seats were 132,000 won, four per show, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Fan Concert"
@@ -10929,17 +10933,17 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261104111722d90a1bab-6f44-49dc-ba1d-44d341df58f7.jpg",
       "source_url": "https://otakukart.com/flare-u-announces-first-ever-fan-concert-tour-where-ure-beginning-in-seoul-this-december/",
       "presale": false,
-      "presale_datetime": "2026-11-12T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-12T23:59:00+09:00",
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-13T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-flare-u-where-ure-seoul-20261226"
       },
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-young-tak-tak-show5-busan-20270116",
@@ -11119,7 +11123,7 @@
       ],
       "developer": "SUPER JUNIOR-83z",
       "publisher": "SM Entertainment",
-      "description": "SUPER JUNIOR-83z, the 1983-born unit of Leeteuk and Kim Heechul, adds Busan as a new stop on their first fan-concert tour, 1983, after Taipei in November and Osaka in December. KBS Busan Hall hosts two shows: Saturday, January 23, 2027 at 7 p.m. KST and Sunday, January 24 at 4 p.m. KST. Melon Ticket sells both, and overseas fans buy on the Melon Ticket Global page, which requires passport verification and accepts only overseas-issued cards. The E.L.F. membership presale opens November 17 at 8 p.m. KST on the Korean page and November 18 at 8 p.m. KST on the global page; general sale follows November 19 at 8 p.m. KST. Seats cost 154,000 won (1983 seats, with a sound-check event) or 132,000 won, two tickets per person per show.",
+      "description": "SUPER JUNIOR-83z, the 1983-born unit of Leeteuk and Kim Heechul, adds Busan as a new stop on their first fan-concert tour, 1983, after Taipei in November and Osaka in December. KBS Busan Hall hosts two shows: Saturday, January 23, 2027 at 7 p.m. KST and Sunday, January 24 at 4 p.m. KST. Melon Ticket sells both, and overseas fans buy on the Melon Ticket Global page, which requires passport verification and accepts only overseas-issued cards. The E.L.F. membership presale opened November 17 at 8 p.m. KST on the Korean page and November 18 at 8 p.m. KST on the global page; general sale followed November 19 at 8 p.m. KST. Seats cost 154,000 won (1983 seats, with a sound-check event) or 132,000 won, two tickets per person per show.",
       "genres": [
         "K-Pop",
         "Fan Meeting"
@@ -11136,7 +11140,7 @@
       "related_locale_ids": {
         "ko": "ko-superjunior-83z-1983-fancon-busan-20270123"
       },
-      "updated_at": "2026-11-24"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-exo-kase-silent-city-fancon-seoul-20270109",
@@ -11151,7 +11155,7 @@
       ],
       "developer": "EXO-KASE",
       "publisher": "SM Entertainment",
-      "description": "EXO-KASE, the unit of EXO's Kai and Sehun, opens its first fan-concert tour, SILENT CITY, with three shows at Korea University's Hwajeong Gymnasium in Seoul: Friday, January 8, 2027 at 7 p.m. KST, Saturday, January 9 at 6 p.m. and Sunday, January 10 at 5 p.m. The Friday show was added after the first two sold out. Seoul is the first of eight Asian stops, followed by Kuala Lumpur, Macau, Jakarta, Tokyo, Bangkok, Taipei and Manila. Overseas fans buy through Melon Ticket Global with an overseas-issued card; for the added show the EXO-L global presale ran December 2 at 7 p.m. KST and general sale opened December 3 at 7 p.m. KST. Seats cost 165,000 won (VIP) or 143,000 won, ages 7 and up.",
+      "description": "EXO-KASE, the unit of EXO's Kai and Sehun, opens its first fan-concert tour, SILENT CITY, with three shows at Korea University's Hwajeong Gymnasium in Seoul: Friday, January 8, 2027 at 7 p.m. KST, Saturday, January 9 at 6 p.m. and Sunday, January 10 at 5 p.m. The Friday show was added after the first two sold out. Seoul is the first of nine Asian stops, followed by Kuala Lumpur, Macau, Jakarta, Tokyo, Bangkok, Taipei, Manila and the later-added Hong Kong. Overseas fans buy through Melon Ticket Global with an overseas-issued card; for the added show the EXO-L global presale ran December 2 at 7 p.m. KST and general sale opened December 3 at 7 p.m. KST. Seats cost 165,000 won (VIP) or 143,000 won, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Fan Meeting"
@@ -11168,7 +11172,7 @@
       "related_locale_ids": {
         "ko": "ko-exo-kase-silent-city-fancon-seoul-20270109"
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-exo-kase-waking-up-the-city-20261201",
@@ -11210,7 +11214,7 @@
       ],
       "developer": "THE BOYZ",
       "publisher": "78RECORDS, BONBOO ENTERTAINMENT",
-      "description": "THE BOYZ return as a full nine-member group for ZENERATION III, four Christmas-week shows at KSPO Dome in Seoul: December 24 at 7:30 p.m., December 25 at 6 p.m., December 26 at 5 p.m. and December 27 at 4 p.m. KST. It is their first solo concert since moving to 78RECORDS in September. Tickets are sold only through Melon Ticket. Overseas fans use the Melon Ticket Global page, where THE B membership holders get a fan club presale on November 24 at 8 p.m. KST (one day after the Korean page), with fan club verification open until 11:59 p.m. that night. General sale opens on both pages November 25 at 8 p.m. KST. All seats cost 198,000 won (168,300 won in the fan club presale), up to four tickets per show, ages 8 and up. Tickets bought on the global page are collected on site.",
+      "description": "THE BOYZ were set to return as a full nine-member group for ZENERATION III, four Christmas-week shows at KSPO Dome in Seoul: December 24 at 7:30 p.m., December 25 at 6 p.m., December 26 at 5 p.m. and December 27 at 4 p.m. KST. It was their first solo concert since moving to 78RECORDS in September. Tickets were sold only through Melon Ticket. Overseas fans used the Melon Ticket Global page, where THE B membership holders got a fan club presale on November 24 at 8 p.m. KST (one day after the Korean page), with fan club verification open until 11:59 p.m. that night. General sale opened on both pages November 25 at 8 p.m. KST. All seats cost 198,000 won (168,300 won in the fan club presale), up to four tickets per show, ages 8 and up. Tickets bought on the global page were collected on site.",
       "genres": [
         "K-Pop",
         "Concert"
@@ -11218,16 +11222,16 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026111315220611104a2f-2804-457c-8cc6-74ee876d870d.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13294",
       "presale": false,
-      "presale_datetime": "2026-11-24T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-24T23:59:00+09:00",
-      "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-25T20:00:00+09:00",
-      "general_sale_url": "https://tkglobal.melon.com/",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
       "related_locale_ids": {
         "ko": "ko-theboyz-zeneration3-seoul-20261224"
       },
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-ive-show-what-i-am-encore-seoul-20270129",
@@ -11373,7 +11377,7 @@
       ],
       "developer": "SUPER JUNIOR-D&E",
       "publisher": null,
-      "description": "Donghae and Eunhyuk mark 15 years as SUPER JUNIOR-D&E with the D&ESTIVAL: The 15/15 tour, opening with two shows at Inspire Arena (now billed as NAVER Arena at Inspire) on Yeongjong Island, Incheon: January 9 at 6 p.m. and January 10 at 4 p.m. KST. The fan club presale for official membership holders ran November 30. General sale opens December 2 at 8 p.m. KST on NOL, which links an international booking page on NOL World. VIP seats cost 198,000 won and regular seats 168,000 won; the show runs about 120 minutes, ages 7 and up.",
+      "description": "Donghae and Eunhyuk mark 15 years as SUPER JUNIOR-D&E with the D&ESTIVAL: The 15/15 tour, opening with two shows at Inspire Arena (now billed as NAVER Arena at Inspire) on Yeongjong Island, Incheon: January 9 at 6 p.m. and January 10 at 4 p.m. KST. The fan club presale for official membership holders ran November 30. General sale opened December 2 at 8 p.m. KST on NOL, which links an international booking page on NOL World. VIP seats cost 198,000 won and regular seats 168,000 won; the show runs about 120 minutes, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Concert"
@@ -11391,7 +11395,7 @@
       "related_locale_ids": {
         "ko": "ko-superjunior-de-destival-incheon-20270109"
       },
-      "updated_at": "2026-12-01"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "en-stray-kids-run-it-seoul-special-20270101",
