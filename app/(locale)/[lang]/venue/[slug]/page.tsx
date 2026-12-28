@@ -62,7 +62,7 @@ export default async function VenueDetailPage(props: Props) {
   ]);
 
   return (
-    <PageShell lang={lang}>
+    <PageShell lang={lang} related={venue.events}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(venueLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(crumbLd) }} />
       <article className={styles.post}>

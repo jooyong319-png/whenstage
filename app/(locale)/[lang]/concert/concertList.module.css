@@ -53,3 +53,5 @@
   .link { grid-template-columns: 2.9rem 1fr; }
   .cat { grid-column: 2; opacity: 0.5; }
 }
+.link .date { white-space: normal; overflow-wrap: anywhere; }
+.link .name { overflow-wrap: anywhere; }

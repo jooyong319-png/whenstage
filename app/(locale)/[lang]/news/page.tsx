@@ -4,7 +4,7 @@ import { getAllNews, formatPostDate } from '@/lib/news';
 import { PageShell } from '@/components/PageShell';
 import { PageHeader } from '@/components/PageHeader';
 import { BlogImg } from '@/components/BlogImg';
-import { RevealGroup, RevealItem } from '@/components/motion/Reveal';
+import { ArticleList } from '@/components/ArticleList';
 import { LOCALES, OG_LOCALE, DEFAULT_OG_IMAGE, type Locale } from '@/lib/i18nLabels';
 import { localeAlternates } from '@/lib/seo';
 import styles from '@/app/blog/blog.module.css';
@@ -87,9 +87,9 @@ export default async function Page(props: Props) {
         {items.length === 0 ? (
           <p className={styles.empty}>{EMPTY[lang]}</p>
         ) : (
-          <RevealGroup as="ul" className={styles.postList}>
+          <ArticleList lang={lang} className={styles.postList}>
             {items.map(it => (
-              <RevealItem key={it.slug} as="li" className={it.heroImage ? `${styles.postCard} ${styles.postCardThumb}` : styles.postCard}>
+              <article key={it.slug} className={it.heroImage ? `${styles.postCard} ${styles.postCardThumb}` : styles.postCard}>
                 <a href={`/${lang}/news/${it.slug}`} className={styles.postLink}>
                   {it.heroImage && <BlogImg src={it.heroImage} containerClassName={styles.thumb} />}
                   <div className={styles.postCardBody}>
@@ -101,9 +101,9 @@ export default async function Page(props: Props) {
                     {it.description && <p className={styles.postDesc}>{it.description}</p>}
                   </div>
                 </a>
-              </RevealItem>
+              </article>
             ))}
-          </RevealGroup>
+          </ArticleList>
         )}
       </section>
     </PageShell>

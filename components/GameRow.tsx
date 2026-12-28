@@ -50,7 +50,7 @@ export function GameRow({ game: g, now, wishlist, onPick, preBadge }: Props) {
   const cat = CATEGORY_META[g.category];
   const isWished = wishlist.has(g.id);
   // 지금 바로 예매 가능(상시판매 포함)하면 예매 버튼 노출 — 리스트/검색에서도 바로 예매처로.
-  const buyCta = availableTicketingUrl(g, live);
+  const buyCta = statusText ? null : availableTicketingUrl(g, live);
   const mmdd = g.release_date_approx ? tba : g.release_date.slice(5).replace('-', '/');
   const weekdayName = lang ? t!.weekdays[parseDateOnly(g.release_date).getDay()] : getKoreanWeekday(g.release_date);
   const weekday = g.release_date_approx ? '' : `(${weekdayName})`;

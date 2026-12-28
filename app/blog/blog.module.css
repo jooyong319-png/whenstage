@@ -189,3 +189,12 @@
 .relatedBody { padding: 0.7rem 0.9rem; min-width: 0; }
 .relatedDate { color: var(--accent); font-size: 0.72rem; font-weight: 600; display: block; margin-bottom: 0.25rem; }
 .relatedName { font-size: 0.95rem; font-weight: 600; color: var(--text); line-height: 1.35; }
+.postList .postDesc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+@media (max-width: 760px) {
+  .postList { gap: .8rem; }
+  .postList li:not(:first-child) .postLink { flex-direction: row; align-items: center; padding: .85rem; gap: .8rem; }
+  .postList li:not(:first-child) .thumb { width: 26%; flex: 0 0 26%; height: auto; aspect-ratio: 1; border-radius: var(--radius-sm); }
+  .postList li:not(:first-child) .postCardBody { padding: 0; }
+  .postList li:not(:first-child) .postTitle { font-size: .95rem; line-height: 1.45; overflow-wrap: anywhere; }
+  .postList li:not(:first-child) .postDesc { font-size: var(--fs-xs); }
+}

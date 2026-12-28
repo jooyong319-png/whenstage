@@ -21,6 +21,12 @@ const CAT_ICON: Record<Category, string> = {
   fanmeeting: 'ic-comment',
 };
 
+const shortLabels = {
+  ko: { concert_tour: '콘서트', music_release: '컴백', festival: '페스티벌', fanmeeting: '팬미팅' },
+  en: { concert_tour: 'Concerts', music_release: 'Releases', festival: 'Festivals', fanmeeting: 'Fan meets' },
+  ja: { concert_tour: 'ライブ', music_release: 'リリース', festival: 'フェス', fanmeeting: 'ファンミ' },
+};
+
 const PILL_SPRING = { type: 'spring' as const, stiffness: 500, damping: 32 };
 
 // 카테고리 아이콘 필터 줄 — 리스트·캘린더 공용. filters.category(전역) 단일 출처를 토글.
@@ -46,6 +52,7 @@ export function CategoryFilterBar({ category, onCategory, className }: Props) {
       {CATS.map(c => (
         <motion.button
           key={c}
+          title={CATEGORY_LABELS[lang][c]}
           type="button"
           className={`${styles.item} ${category === c ? styles.active : ''}`}
           style={{ '--cat': CATEGORY_META[c].color, '--cat-contrast': '#fff' } as CSSProperties}
@@ -55,7 +62,7 @@ export function CategoryFilterBar({ category, onCategory, className }: Props) {
         >
           {category === c && <motion.span layoutId="cat-active-pill" className={styles.pill} style={{ background: CATEGORY_META[c].color }} transition={PILL_SPRING} />}
           <span className={styles.icon}><svg className="ic" aria-hidden="true"><use href={`#${CAT_ICON[c]}`} /></svg></span>
-          <span className={styles.label}>{lang ? CATEGORY_LABELS[lang][c] : CATEGORY_META[c].short}</span>
+          <span className={styles.label}>{shortLabels[lang][c]}</span>
         </motion.button>
       ))}
     </div>

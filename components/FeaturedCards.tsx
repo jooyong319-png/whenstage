@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useMemo, useState, type CSSProperties } from 'react';
+import { type CSSProperties } from 'react';
 import Link from 'next/link';
 import type { CardGame, Category } from '@/lib/types';
 import { CATEGORY_META } from '@/lib/types';
@@ -85,7 +85,7 @@ function FeaturedCard({ data }: { data: CardData }) {
         <span className={styles.name}>{data.name}</span>
         <span className={styles.date}>{data.dateText}</span>
       </div>
-      <div className={styles.stub} style={{ background: data.badgeColor, color: data.badgeTextColor } as CSSProperties}>
+      <div className={styles.stub} style={{ '--ticket': data.badgeColor } as CSSProperties}>
         <span className={styles.stubDday}>{data.ddayText}</span>
       </div>
     </Link>
@@ -97,31 +97,13 @@ function FeaturedCard({ data }: { data: CardData }) {
 // 원인이라 제거 — 항상 서버가 내려준 순서 그대로 렌더.
 export function FeaturedCards({ games, today }: Props) {
   const lang = useLocale();
-  const now = useMemo(() => parseDateOnly(today), [today]);
-  const notReleased = (g: CardGame) => g.release_date_approx || g.release_date >= today;
-
-  // 티켓팅(선예매/일반예매) 진행 중인 게임 목록 → 진입 시 이 중 '랜덤 1개' 노출(고정 최신 아님)
-  const preRegList = useMemo(() => games
-    .filter(g => notReleased(g) && isActiveTicketing(g, today))
-    .sort((a, b) => a.release_date.localeCompare(b.release_date)),
-    [games, today]);
-
-  // 진입 시 1회 랜덤(마운트 전엔 [0] → 서버/클라 동일, 하이드레이션 안전)
-  const [preRegIdx, setPreRegIdx] = useState(0);
-  useEffect(() => {
-    if (preRegList.length === 0) return;
-    setPreRegIdx(Math.floor(Math.random() * preRegList.length));
-  }, [preRegList.length]);
-  const preReg = preRegList.length > 0 ? preRegList[preRegIdx % preRegList.length] : undefined;
-
-  // 카테고리별 '가장 임박한 출시' 1개씩 (상단 사전예약 카드와 중복 제외)
-  const categoryItems = useMemo(() => CATS
-    .map(c => games
-      .filter(g => notReleased(g) && g.category === c && g.id !== preReg?.id)
-      .sort((a, b) => a.release_date.localeCompare(b.release_date))[0])
+  const now = parseDateOnly(today);
+  const ordered = [...games].sort((a,b) => a.release_date.localeCompare(b.release_date));
+  const preReg = ordered.find(g => isActiveTicketing(g, today));
+  const categoryItems = CATS
+    .map(c => ordered.find(g => g.category === c && g.id !== preReg?.id))
     .filter((g): g is CardGame => Boolean(g))
-    .map(g => gameToCard(g, false, lang, now)),
-    [games, preReg?.id, today, lang, now]);
+    .map(g => gameToCard(g, false, lang, now));
 
   const listPool = [
     ...(preReg ? [gameToCard(preReg, true, lang, now)] : []),

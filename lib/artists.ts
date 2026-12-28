@@ -4,7 +4,7 @@ import { promises as fs } from 'fs';
 import { getAllGames, type GameLocale } from './games';
 import type { Game } from './types';
 import type { ArtistActivity } from './artistActivity';
-import { normalizeArtistKey, splitArtists, artistKeysOf } from './types';
+import { eventEndDate, eventStatusOf, normalizeArtistKey, splitArtists, artistKeysOf } from './types';
 
 // 아티스트 전용 큐레이션 이미지(공연/발매 리서치와 분리 관리) — data/artist-images.json.
 // 콘서트 엔트리의 image_url을 재활용하면 행사 스냅샷이 섞여 품질이 들쭉날쭉해지므로,
@@ -111,7 +111,7 @@ export async function getAllArtists(locale: GameLocale = 'ko'): Promise<ArtistSu
     // 그룹 내 가장 긴 표기(보통 로마자 병기 포함) 를 대표 표시명으로.
     const name = names.get(key) ?? key;
     const sorted = events.slice().sort((a, b) => a.release_date.localeCompare(b.release_date));
-    const upcomingCount = sorted.filter(g => g.release_date_approx || g.release_date >= today).length;
+    const upcomingCount = sorted.filter(g => !g.release_date_approx && eventStatusOf(g) === 'scheduled' && eventEndDate(g) >= today).length;
     // 콘서트 엔트리의 image_url로 폴백하지 않는다 — 행사 스냅샷이 섞여 품질이 들쭉날쭉해지는
     // 원인이었음(레드카펫 단체샷 등). 큐레이션 파일에 없으면 깔끔한 플레이스홀더로 노출.
     artists.push({

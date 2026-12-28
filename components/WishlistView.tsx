@@ -3,6 +3,7 @@ import { useMemo, type CSSProperties } from 'react';
 import type { Game } from '@/lib/types';
 import { CATEGORY_META, eventStatusOf } from '@/lib/types';
 import { calcDayDiff, parseDateOnly } from '@/lib/utils';
+import { useFollow } from '@/hooks/useFollow';
 import { useWishlist } from '@/hooks/useWishlist';
 import { useLocale } from '@/hooks/useLocale';
 import { UI, CAL, CATEGORY_LABELS, pastLabel } from '@/lib/i18nLabels';
@@ -22,6 +23,8 @@ export function WishlistView({ games }: { games: Game[] }) {
   const ui = lang ? UI[lang] : null;
   const t = lang ? CAL[lang] : null;
   const wishlist = useWishlist();
+  const follow = useFollow();
+  const following = [...follow.keys].some(key => key.startsWith(lang + ':'));
   const items = useMemo(
     () => games.filter(g => wishlist.has(g.id)).sort((a, b) => a.release_date.localeCompare(b.release_date)),
     [games, wishlist.ids],
@@ -37,9 +40,8 @@ export function WishlistView({ games }: { games: Game[] }) {
         subtitle={MY_ALERTS[lang ?? 'ko'].sub}
       />
 
-      <NotifyToggle />
-
-      <FollowedArtists games={games} />
+      {(following || items.length > 0) && <NotifyToggle />}
+      {(following || items.length > 0) && <FollowedArtists games={games} />}
 
       <h2 className={styles.followTitle}>{MY_ALERTS[lang ?? 'ko'].saved}{items.length > 0 && <span className={styles.followCount}>{items.length}</span>}</h2>
 
@@ -48,6 +50,10 @@ export function WishlistView({ games }: { games: Game[] }) {
           <div className={styles.emptyIcon} aria-hidden="true"><svg className="ic"><use href="#ic-star" /></svg></div>
           <p className={styles.emptyText}>{t ? t.wishlistEmptyText : '아직 찜한 일정이 없어요.'}</p>
           <p className={styles.emptyHint}>{t ? t.wishlistEmptyHint : '상세 페이지에서 찜 버튼을 눌러 추가하세요.'}</p>
+          <div className={styles.discover}>
+            <a href={`/${lang}/concert`}>{ui?.concertListTitle} →</a>
+            <a href={`/${lang}/artist`}>{ui?.artistListTitle} →</a>
+          </div>
         </div>
       ) : (
         <ul className={styles.list}>
@@ -89,6 +95,7 @@ export function WishlistView({ games }: { games: Game[] }) {
           })}
         </ul>
       )}
+      {!following && !items.length && <NotifyToggle />}
     </section>
   );
 }

@@ -55,3 +55,6 @@
     gap: 1rem;
   }
 }
+.heading { font-size: var(--fs-lg); margin: 0 0 -.45rem; }
+.rightCol { gap: 1.15rem; }
+@media (min-width: 1101px) { .layout { gap: var(--section-space); } }

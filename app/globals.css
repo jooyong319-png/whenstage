@@ -53,7 +53,7 @@ textarea:focus-visible,
   --bg-sunken: #f0f0f0;
   --border: #dcdcdc;
   --text: #121212;
-  --text-faint: #6e6e6e;
+  --text-faint: #555e70;
   --accent: #121212;
   --accent-contrast: #fafafa;
   /* 브랜드 액센트와 분리된 의미색 — "시간에 민감한 정보"(공연일·D-day·예매 시각) 전용,
@@ -77,7 +77,7 @@ textarea:focus-visible,
   --fs-lg: 1.05rem;
   --fs-base: 0.95rem;
   --fs-sm: 0.85rem;
-  --fs-xs: 0.75rem;
+  --fs-xs: .8125rem;
   /* 그림자 스케일 — 블러 의존을 줄이고(실선 보더가 1차 구획 수단) 얕게 */
   --shadow-sm: 0 1px 3px -1px rgba(20, 20, 20, 0.10);
   --shadow-md: 0 6px 16px -8px rgba(20, 20, 20, 0.14);
@@ -92,7 +92,7 @@ textarea:focus-visible,
   --bg-sunken: #0e1626;
   --border: #1e2a42;
   --text: #eaf2fb;
-  --text-faint: #8fa3bf;
+  --text-faint: #a6b8d1;
   --accent: #33d6ff;
   --accent-contrast: #0b1220;
   --accent-warm: #ffb545;
@@ -1037,3 +1037,29 @@ textarea:focus-visible,
 .follow-btn.is-following { background: var(--accent-warm); color: var(--on-warm, #1a1206); }
 .follow-btn:disabled { opacity: 0.6; cursor: default; }
 .follow-btn { white-space: nowrap; flex: 0 0 auto; }  /* 좁은 카드 안에서 '팔로우 중'이 세로로 쪼개지지 않게 */
+:root { --control-height: 44px; --section-space: clamp(1.25rem, 3vw, 2rem); }
+@media (min-width: 1101px) {
+  .site-header .site-wordmark { position: static; transform: none; }
+  .header-nav-right { order: -1; }
+  .header-utils { margin-left: 1rem; }
+}
+.archive-toggle, .browse-more {
+  cursor: pointer; min-height: var(--control-height); margin-top: 1rem;
+  padding: .75rem 1rem; color: var(--text); font: inherit; font-weight: 700;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-elev);
+}
+.browse-more { width: 100%; }
+.archive-toggle:hover, .browse-more:hover { border-color: var(--accent); }
+.event-changes { margin: var(--section-space) 0 .75rem; }
+.concert-detail .show-place { display: flex; align-items: center; gap: .35rem; font-size: var(--fs-sm); color: var(--text-faint); }
+.concert-detail .release-date { margin: .85rem 0 .35rem; color: var(--text); }
+.concert-detail .booking { margin: 1rem 0; }
+.booking .detail-link { min-height: var(--control-height); }
+.booking .detail-link.prereg-cta { background: var(--accent); color: var(--accent-contrast); border-color: transparent; }
+.booking .prereg-cta + .prereg-cta { color: var(--accent); border-color: var(--accent); background: var(--bg-elev); }
+.booking .prereg-cta:hover { text-decoration: underline; }
+@media (max-width: 540px) {
+  .booking { gap: .45rem; }
+  .booking .detail-link { padding-inline: .6rem; font-size: var(--fs-sm); }
+  .concert-detail h1 { font-size: clamp(1.3rem, 5.6vw, 1.65rem); overflow-wrap: anywhere; }
+}

@@ -8,7 +8,7 @@ import {
 import { localeAlternates, breadcrumbLd, jsonLd } from '@/lib/seo';
 import { PageShell } from '@/components/PageShell';
 import { PageHeader } from '@/components/PageHeader';
-import type { Game } from '@/lib/types';
+import { eventStatusOf, type Game } from '@/lib/types';
 import styles from '@/app/blog/blog.module.css';
 import cs from './concertList.module.css';
 
@@ -75,7 +75,13 @@ export default async function ConcertListPage(props: Props) {
   // 지난 일정도 링크해 둔다. 검색 대상이라기보다 **크롤 경로**로서 값이 있다.
   const past = all.filter(g => !upcomingIds.has(g.id)).reverse();
 
-  const months = groupByMonth(upcoming);
+  const fixed = upcoming.filter(g => !g.release_date_approx && eventStatusOf(g) === 'scheduled');
+  const pending = upcoming.filter(g => g.release_date_approx || eventStatusOf(g) !== 'scheduled');
+  const months = groupByMonth(fixed);
+  const labels = {
+    ko: ['일정 변경 · 미정', '연기', '취소'], ja: ['日程変更・未定', '延期', '中止'],
+    en: ['Changes & unconfirmed dates', 'Postponed', 'Cancelled'],
+  }[lang];
   // 월별 페이지가 있는 달은 달 제목을 그 페이지로 잇는다
   const monthPages = new Set((await getMonthPages(lang)).map(m => m.ym));
 
@@ -88,7 +94,8 @@ export default async function ConcertListPage(props: Props) {
     <li key={g.id} className={cs.row}>
       <a href={`/${lang}/concert/${encodeURIComponent(g.id)}`} className={cs.link}>
         <span className={`${cs.date} num`}>
-          {Number(g.release_date.slice(5, 7))}.{g.release_date.slice(8, 10)}
+          {eventStatusOf(g) === 'postponed' ? labels[1] : eventStatusOf(g) === 'cancelled' ? labels[2]
+            : g.release_date_approx ? ui.tba : [Number(g.release_date.slice(5, 7)), g.release_date.slice(8, 10)].join('.')}
         </span>
         <span className={cs.body}>
           <span className={cs.name}>{g.name}</span>
@@ -109,7 +116,7 @@ export default async function ConcertListPage(props: Props) {
           icon="ic-calendar"
           title={ui.concertListTitle}
           subtitle={ui.concertListSubtitle}
-          count={upcoming.length}
+          count={fixed.length}
           countLabel={lang === 'ko' ? '개 예정' : lang === 'ja' ? '件' : 'upcoming'}
         />
 
@@ -130,11 +137,17 @@ export default async function ConcertListPage(props: Props) {
           ))
         )}
 
-        {past.length > 0 && (
-          <section className={cs.past}>
-            <h2 className={cs.monthTitle}>{ui.concertListPast}</h2>
-            <ul className={cs.list}>{past.map(row)}</ul>
+        {pending.length > 0 && (
+          <section className={cs.month}>
+            <h2 className={cs.monthTitle}>{labels[0]}</h2>
+            <ul className={cs.list}>{pending.map(row)}</ul>
           </section>
+        )}
+        {past.length > 0 && (
+          <details className={cs.past}>
+            <summary className="archive-toggle">{ui.concertListPast} ({past.length})</summary>
+            <ul className={cs.list}>{past.map(row)}</ul>
+          </details>
         )}
       </section>
     </PageShell>

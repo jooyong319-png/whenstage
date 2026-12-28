@@ -131,7 +131,7 @@ export function GameModal({ game, onClose, wishlist }: Props) {
             ? <span className={styles.dday}>{tba}</span>
             : <>{dateStr}{weekday} · <span className={styles.dday}>{dd}</span></>}
         </div>
-        {game.presale && (
+        {status === 'scheduled' && game.presale && (
           <>
             <TicketingPhase label={t.presaleTag} startDateTime={game.presale_datetime} endDateTime={effectivePresaleEnd(game)} timezone={game.timezone} />
             {!game.presale_url && (
@@ -142,7 +142,7 @@ export function GameModal({ game, onClose, wishlist }: Props) {
             )}
           </>
         )}
-        {game.general_sale && (
+        {status === 'scheduled' && game.general_sale && (
           <>
             <TicketingPhase label={t.generalSaleTag} startDateTime={game.general_sale_datetime} endDateTime={game.general_sale_end_datetime} timezone={game.timezone} />
             {!game.general_sale_url && (
@@ -179,7 +179,7 @@ export function GameModal({ game, onClose, wishlist }: Props) {
           </a>
         )}
 
-        {game.presale_url && (
+        {status === 'scheduled' && game.presale_url && (
           presaleEnded ? (
             <span className={`${styles.preRegCta} ${styles.preRegCtaClosed}`} aria-disabled="true">
               {t.presaleClosedLabel}
@@ -190,7 +190,7 @@ export function GameModal({ game, onClose, wishlist }: Props) {
             </a>
           )
         )}
-        {game.general_sale_url && (
+        {status === 'scheduled' && game.general_sale_url && (
           generalSaleEnded ? (
             <span className={`${styles.preRegCta} ${styles.preRegCtaClosed}`} aria-disabled="true">
               {t.generalSaleClosedLabel}

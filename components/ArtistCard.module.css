@@ -1,6 +1,6 @@
 .card {
   display: flex;
-  flex-direction: column;
+  align-items: center; height: 100%; padding: .85rem; gap: .85rem;
   flex: 1;
   min-width: 0;
   background: var(--bg-elev);
@@ -17,13 +17,13 @@
   box-shadow: var(--shadow-glow);
   text-decoration: none;
 }
-.card.noUpcoming { opacity: 0.72; }
+.card.noUpcoming { opacity: .88; }
 .card.noUpcoming:hover { opacity: 1; }
 
 .thumb {
   position: relative;
   flex-shrink: 0;
-  width: 100%;
+  width: 54px; border-radius: 50%;
   aspect-ratio: 1;
   background: var(--bg-sunken);
   overflow: hidden;
@@ -46,35 +46,9 @@
   background: linear-gradient(135deg, var(--bg-sunken), var(--border));
   color: var(--text-faint);
   font-weight: 800;
-  font-size: 1.6rem;
+  font-size: 1.2rem;
 }
-.badge {
-  position: absolute;
-  top: 8px; right: 8px;
-  z-index: 2;
-  color: #fff;
-  font-size: 0.64rem;
-  font-weight: 800;
-  padding: 0.2rem 0.5rem;
-  border-radius: var(--radius-xs);
-  white-space: nowrap;
-}
-
-.body { flex: 1; min-width: 0; padding: 0.8rem 0.9rem 0.95rem; }
-.name {
-  font-size: var(--fs-base);
-  font-weight: 800;
-  color: var(--text);
-  margin-bottom: 0.25rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.meta {
-  font-size: 0.72rem;
-  color: var(--text-faint);
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
+.badge { border-left: 3px solid; padding-left: .5rem; color: var(--text); font-weight: 700; }
+.body { min-width: 0; }
+.name { font-size: var(--fs-base); font-weight: 800; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .35rem; color: var(--text-faint); font-size: var(--fs-xs); }

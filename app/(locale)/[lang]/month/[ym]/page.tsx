@@ -144,7 +144,7 @@ export default async function MonthPageView(props: Props) {
   );
 
   return (
-    <PageShell lang={lang}>
+    <PageShell lang={lang} related={m.events}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(crumbLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(listLd) }} />
       <article className={styles.post}>

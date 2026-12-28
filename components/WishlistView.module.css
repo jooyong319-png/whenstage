@@ -115,3 +115,8 @@
   border-radius: var(--radius-xs, 3px);
   background: var(--accent-warm); color: var(--on-warm, #1a1206);
 }
+.section .empty { padding: 2rem 1rem; background: var(--bg-elev); border-radius: var(--radius-lg); }
+.discover { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 1rem; }
+.discover a { display: inline-flex; align-items: center; min-height: 44px; padding: .5rem .9rem; border: 1px solid var(--border); border-radius: var(--radius); font-weight: 700; }
+.discover a:first-child { background: var(--accent); color: var(--accent-contrast); }
+.section .empty { margin-bottom: 1rem; }

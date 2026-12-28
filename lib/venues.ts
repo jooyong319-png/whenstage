@@ -1,3 +1,4 @@
+import { eventStatusOf, eventEndDate } from './types';
 // server-only: getAllGames가 fs를 쓰므로 서버 컴포넌트에서만 import
 import { getAllGames, type GameLocale } from './games';
 import type { Game } from './types';
@@ -60,7 +61,7 @@ export async function getAllVenues(locale: GameLocale = 'ko'): Promise<VenueSumm
     const seen = new Set<string>();
     const events = eventsRaw.filter(g => (seen.has(g.id) ? false : (seen.add(g.id), true)));
     const sorted = events.slice().sort((a, b) => a.release_date.localeCompare(b.release_date));
-    const upcomingCount = sorted.filter(g => g.release_date_approx || g.release_date >= today).length;
+    const upcomingCount = sorted.filter(g => !g.release_date_approx && eventStatusOf(g) === 'scheduled' && eventEndDate(g) >= today).length;
     venues.push({
       slug: key,
       name: rawNames.get(key) ?? key,

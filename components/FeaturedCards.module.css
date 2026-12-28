@@ -95,3 +95,9 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
+.card .stub {
+  background: color-mix(in srgb, var(--ticket) 17%, var(--bg-elev));
+  color: var(--text); border-inline-start: 1px dashed var(--ticket);
+}
+.card .date { font-size: var(--fs-xs); }
+.card .name { font-size: var(--fs-sm); line-height: 1.45; }

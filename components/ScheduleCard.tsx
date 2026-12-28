@@ -1,4 +1,5 @@
 'use client';
+import { eventStatusOf } from '@/lib/types';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { motion } from 'motion/react';
 import type { Game } from '@/lib/types';
@@ -59,7 +60,8 @@ export function ScheduleCard({ game, kind, onPick, now, compact = false }: Props
     kind === 'general_sale_end' ? `${t.generalSaleTag} ${t.deadlineTag}` :
     null;
 
-  const ctaUrl = kind === 'presale' ? game.presale_url : kind === 'general_sale' ? game.general_sale_url : null;
+  const scheduled = eventStatusOf(game) === 'scheduled';
+  const ctaUrl = !scheduled ? null : kind === 'presale' ? game.presale_url : kind === 'general_sale' ? game.general_sale_url : null;
   const ctaLabel = kind === 'presale' ? t.goToPresale : kind === 'general_sale' ? t.goToGeneralSale : null;
   const ctaClosedLabel = kind === 'presale' ? t.presaleClosedLabel : kind === 'general_sale' ? t.generalSaleClosedLabel : null;
   const ctaEndDateTime = kind === 'presale' ? effectivePresaleEnd(game) : kind === 'general_sale' ? game.general_sale_end_datetime : null;
@@ -68,7 +70,7 @@ export function ScheduleCard({ game, kind, onPick, now, compact = false }: Props
   // 카드(위 kind별 CTA)와 별개로, 시작 datetime이 없어 카드가 안 생기는 상시판매 링크를 노출.
   // 판매 시각 판단은 실제 시각(live)으로 — now는 '오늘 자정'이다. 첫 렌더는 now(서버와 같게)
   const live = useLiveNow() ?? now;
-  const buyCta = kind === 'release' ? availableTicketingUrl(game, live) : null;
+  const buyCta = scheduled && kind === 'release' ? availableTicketingUrl(game, live) : null;
 
   return (
     <motion.div

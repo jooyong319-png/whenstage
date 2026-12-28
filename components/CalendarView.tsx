@@ -2,7 +2,7 @@
 import { useMemo, useState, useEffect, useRef, useId, type CSSProperties } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import type { Game, FilterKey } from '@/lib/types';
-import { CATEGORY_META } from '@/lib/types';
+import { CATEGORY_META, eventStatusOf } from '@/lib/types';
 import type { Category } from '@/lib/types';
 import { CategoryFilterBar } from './CategoryFilterBar';
 import { ScheduleCard, type ScheduleKind } from './ScheduleCard';
@@ -205,6 +205,7 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
     type Dated = CalEntry & { date: string };
     const all: Dated[] = [];
     for (const g of games) {
+      if (g.release_date_approx || eventStatusOf(g) !== 'scheduled') continue;
       if (g.release_date >= todayISO) all.push({ game: g, kind: 'release', date: g.release_date });
       const presaleD = dateOnly(g.presale_datetime);
       if (presaleD && presaleD >= todayISO) all.push({ game: g, kind: 'presale', date: presaleD });
@@ -229,6 +230,17 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
   const panelTitle = isToday
     ? (t ? t.todaySchedule : '오늘의 일정')
     : `${selectedISO} (${(t ? t.weekdays : ['일','월','화','수','목','금','토'])[parseDateOnly(selectedISO).getDay()]})`;
+
+  const preview = upcomingPreview.length > 0 && (
+    <div className={styles.nextUp}>
+      <h3 className={styles.nextUpLabel}>{t ? t.nextSchedule : '다음 일정'}</h3>
+      <div className={styles.upcomingGrid}>
+        {upcomingPreview.map(({ game: g, kind }) => (
+          <ScheduleCard key={`next-${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} compact />
+        ))}
+      </div>
+    </div>
+  );
 
   return (
     <section className={styles.view}>
@@ -381,6 +393,7 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
               )}
             </AnimatePresence>
           </div>
+          {panelEntries.length === 0 && preview}
           {panelEntries.length > 4 && (
             <button type="button" className={styles.showMore} aria-expanded={allEntriesVisible}
               aria-controls={scheduleId}
@@ -394,17 +407,7 @@ export function CalendarView({ cursor, onCursorChange, games, wishlist: _wishlis
         </div>
       </div>
 
-      {/* 다음 일정은 선택한 날짜 목록과 분리한다. */}
-      {upcomingPreview.length > 0 && (
-        <div className={styles.nextUp}>
-          <h3 className={styles.nextUpLabel}>{t ? t.nextSchedule : '다음 일정'}</h3>
-          <div className={styles.upcomingGrid}>
-            {upcomingPreview.map(({ game: g, kind }) => (
-              <ScheduleCard key={`next-${g.id}-${kind}`} game={g} kind={kind} onPick={onPick} now={now} compact />
-            ))}
-          </div>
-        </div>
-      )}
+      {panelEntries.length > 0 && preview}
     </section>
   );
 }

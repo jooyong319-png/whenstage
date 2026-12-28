@@ -131,7 +131,7 @@ export default async function TicketingPage(props: Props) {
   );
 
   return (
-    <PageShell lang={lang}>
+    <PageShell lang={lang} related={list.map(x => x.game)}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(crumbLd) }} />
       {listedIds.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(listLd) }} />}
       <article className={styles.post}>

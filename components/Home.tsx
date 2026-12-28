@@ -228,11 +228,10 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
     <ServerNowProvider value={serverNow}>
     <div className={styles.home}>
       <header className={styles.exploreHead}>
-        <h1>{ui.heroTitle}</h1>
-        <p>{ui.heroSubtitle}</p>
-      </header>
-      <div className={styles.layout}>
-        <div className={styles.main}>
+        <div>
+          <h1>{ui.heroTitle}</h1>
+          <p>{ui.heroSubtitle}</p>
+        </div>
           <motion.div
             className={styles.topRow}
             initial={{ opacity: 0, y: -12 }}
@@ -260,6 +259,10 @@ export function Home({ initialGames, lastUpdated, serverNow, artistAliases, card
               <span className={styles.wishToggleLabel}>{t.wishlist}</span>
             </button>
           </motion.div>
+      </header>
+      <div className={styles.layout}>
+        <div className={styles.main}>
+
 
       {wishlistOnly && (
         <section className={styles.wishlistNotice} aria-label={wishlistCopy.active}>

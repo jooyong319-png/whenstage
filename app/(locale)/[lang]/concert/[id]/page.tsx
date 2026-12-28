@@ -158,6 +158,7 @@ export default async function LocaleGamePage(props: Props) {
   // 지난 공연 페이지로 들어온 검색 유입을 막다른 길에서 살아 있는 일정으로 넘긴다.
   // 라벨에 출처를 밝힌다 — 공연장 쪽으로 넘어갔는데 그냥 '다음 공연'이라고 쓰면 같은 아티스트의
   // 공연으로 오해한다(김용빈 취소 페이지에서 다른 가수 공연이 '다음 공연'으로 떴다).
+  const canBook = status === 'scheduled' && !ended;
   const needsNext = status !== 'scheduled' || ended;
   const nextShow = needsNext ? (artistOthers[0] ?? venueOthers[0] ?? null) : null;
   const nextLabel = !nextShow ? '' : artistOthers[0]
@@ -287,26 +288,53 @@ export default async function LocaleGamePage(props: Props) {
             )}
           </div>
         )}
+        <p className="release-date">
+          <strong>{ui.releaseDate}:</strong> {dateStr}
+        </p>
+        {isVenueEvent && game.platforms.length > 0 && (
+          <p className="show-place"><svg className="ic" aria-hidden="true"><use href="#ic-pin" /></svg>{game.platforms.join(' · ')}</p>
+        )}
+        <div className="detail-actions booking">
+          {game.presale_url && canBook && (
+            <TicketingCtaButton
+              url={game.presale_url}
+              endDateTime={effectivePresaleEnd(game)}
+              event={game}
+              openLabel={t.goToPresale}
+              closedLabel={t.presaleClosedLabel}
+            />
+          )}
+          {game.general_sale_url && canBook && (
+            <TicketingCtaButton
+              url={game.general_sale_url}
+              endDateTime={game.general_sale_end_datetime}
+              event={game}
+              openLabel={t.goToGeneralSale}
+              closedLabel={t.generalSaleClosedLabel}
+            />
+          )}
+          <WishlistButton id={game.id} className="detail-link" />
+        </div>
         {/* 예매가 먼저다(2026-10-13) — 사람들이 이 페이지에서 찾는 건 "언제 예매가 열리나"라서
             예매 일정을 커버 이미지보다 위에 둔다. 아직 안 열렸으면 바로 옆에서 알림을 켤 수 있게 한다 */}
-        {game.presale && (
+        {canBook && game.presale && (
           <>
             <TicketingPhase label={t.presaleTag} startDateTime={game.presale_datetime} endDateTime={effectivePresaleEnd(game)} timezone={game.timezone} />
           </>
         )}
-        {game.general_sale && (
+        {canBook && game.general_sale && (
           <>
             <TicketingPhase label={t.generalSaleTag} startDateTime={game.general_sale_datetime} endDateTime={game.general_sale_end_datetime} timezone={game.timezone} />
           </>
         )}
         {/* 링크 미확보 안내는 한 번만 — 선예매·일반예매마다 반복하면 예매 일정보다 안내가 더 크다 */}
-        {((game.presale && !game.presale_url) || (game.general_sale && !game.general_sale_url)) && (
+        {canBook && ((game.presale && !game.presale_url) || (game.general_sale && !game.general_sale_url)) && (
           <p className="prereg-info">
             <svg className="ic" aria-hidden="true"><use href="#ic-bell" /></svg>
             {t.ticketingLinkPending}
           </p>
         )}
-        {status !== 'cancelled' && nextTicketOpening(game, new Date()) && (
+        {canBook && nextTicketOpening(game, new Date()) && (
           <div className="ticket-alert">
             <TicketAlertButton id={game.id} />
             <p className="ticket-alert-hint">{t.ticketAlertHint}</p>
@@ -332,9 +360,6 @@ export default async function LocaleGamePage(props: Props) {
             </p>
           </>
         )}
-        <p className="release-date">
-          <strong>{ui.releaseDate}:</strong> {dateStr}
-        </p>
         {game.description && <p className="desc">{game.description}</p>}
         {game.festival_days && game.festival_days.length > 0 && (
           <ul className="detail-festival-days">
@@ -378,26 +403,6 @@ export default async function LocaleGamePage(props: Props) {
           {game.genres.length > 0 && <li><strong>{ui.genres}</strong>{game.genres.join(', ')}</li>}
         </ul>
         <div className="detail-actions">
-          {/* 취소된 공연엔 예매 버튼을 내지 않는다(환불 안내는 출처 링크로) */}
-          {game.presale_url && status !== 'cancelled' && (
-            <TicketingCtaButton
-              url={game.presale_url}
-              endDateTime={effectivePresaleEnd(game)}
-              event={game}
-              openLabel={t.goToPresale}
-              closedLabel={t.presaleClosedLabel}
-            />
-          )}
-          {game.general_sale_url && status !== 'cancelled' && (
-            <TicketingCtaButton
-              url={game.general_sale_url}
-              endDateTime={game.general_sale_end_datetime}
-              event={game}
-              openLabel={t.goToGeneralSale}
-              closedLabel={t.generalSaleClosedLabel}
-            />
-          )}
-          <WishlistButton id={game.id} className="detail-link" />
           <ShareButton url={`/${lang}/concert/${game.id}`} title={game.name} className="detail-link" />
           {game.source_url && (
             <a className="detail-link" href={game.source_url} target="_blank" rel="noopener">{ui.source} →</a>
