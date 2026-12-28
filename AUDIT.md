@@ -3,8 +3,34 @@
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
 | ko | 2026-12-25 | |
-| en | 2026-12-21 | ← |
-| ja | 2026-12-23 | |
+| en | 2026-12-28 | |
+| ja | 2026-12-23 | ← |
+
+---
+
+## 2026-12-28 · en
+
+로테이션상 en이 가장 오래된 점검일(2026-12-21)이라 선택. 대상 창: 2026-10-29 ~ 2027-02-26(오늘 ±60일), 창 안 항목 156건(끝난 것 95 / 예정 61, music_release 제외). 코드는 손대지 않았고 `data/concerts.en.json`만 수정(파일 상단 `last_updated` 2026-12-28). push 전 `validate-data.mjs` 통과("데이터 이상 없음"). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-28`.
+
+**트랙 A (졸업 처리) — 5건**
+- A-1/A-2 끝난 공연의 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 예매 URL·datetime null) + A-4 description 과거형(새 사실 추가 없음 — 개최 여부는 확인 안 했으므로 "was set to / were set to" 형태): en-jonas-brothers-prudential-center-20261221(12/22 종료), en-jy-park-wet-seoul-20261224(12/26 종료), en-n-flying-once-upon-a-snowball-seoul-20261224(12/26 종료), en-flare-u-where-ure-seoul-20261226(12/27 종료), en-the-boyz-zeneration-3-seoul-20261224(12/27 종료)
+- A-3: 끝난 항목 중 approx=true 없음
+- 11/14~12/19 종료 항목의 "scheduled to" 매치 11건은 이미 과거형("was/were scheduled to")이라 오탐 — 그대로 둠
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순 — 없음 3건 먼저). 취소·연기 공지는 8건 모두 발견되지 않음
+- en-billy-strings-winter-2027-ryman-20270221 — Ryman 공식 이벤트 페이지·JamBase·TicketNews: 2/21 Ryman 유지. B-4로 `release_time` 19:30(ryman.com) 보강
+- en-bryan-adams-roll-with-the-punches-perth-20270223 — RAC Arena 공식·Frontier Touring·Stereoboard: 2/23 RAC Arena 유지, 멜버른 3/7 추가 공연도 AXS에 있음(설명과 일치). 변경 없음. `release_time`은 RAC Arena 공식이 "TBC"라 비워 둠(JamBase 19:45는 미확정으로 판단)
+- en-jake-bugg-alamo-tour-london-20270226 — NME·ents24·Stereoboard: 2/26 Union Chapel 유지. B-4로 `release_time` 18:30(ents24·viagogo) 보강, 앨범 "due in November 2026" → "released in November 2026" 시제 교정
+- en-super-junior-83z-1983-fancon-busan-20270123 — Weverse 공지·Star News: 1/23 19:00·1/24 16:00 KBS부산홀, 가격 일치. 예매 시제 교정
+- en-super-junior-de-destival-incheon-20270109 — NOL 26016656(검색 본문): 1/9 18:00·1/10 16:00 네이버 아레나 앳 인스파이어, VIP 19.8만/일반 16.8만 일치. 일반예매 시제 교정
+- en-exo-kase-silent-city-fancon-seoul-20270109 — Weverse 추가 회차 공지·스페셜타임스: 1/8~10 화정체육관 3회 유지. 스페셜타임스 보도대로 홍콩이 추가돼 "eight" → "nine Asian stops" 정정
+- en-nct-wish-into-the-wish-face-our-wish-seoul-20270115 — 톱스타뉴스·스페셜타임스: 1/14 추가 회차 포함 고척 3회 유지. 일반예매 시제 교정 + 추가 회차도 매진(스페셜타임스) 반영
+- en-hyukoh-33-tour-seoul-20270116 — popga 공연 정보: 1/15 20:00·1/16 18:00·1/17 17:00 올림픽홀 일치. 변경 없음
+- B-3 링크: 17개 중 14개 200. nol.yanolja.com/ticket/products/26016656 403·jambase 기사 403은 검색 결과 본문으로 생존 확인 — 봇 차단으로 보고 유지. tkglobal.melon.com 406은 UA·헤더를 바꿔 재시도해도 동일(본문 없는 WAF 응답) — 멜론 공식 글로벌 도메인이라 유지
+
+**남은 것**: 트랙 B 다음 순번 — 12/07 묶음(Backstreet Boys NYE 12/31, 70000 Tons 1/14, David Byrne 맨체스터 1/15), 12/08 묶음(성시경 12/31, 마마무 1/2, 영탁 부산 1/16, PLAVE 1/22, Maroon 5 1/27). 트랙 A — 남은 대기 없음(12/28 이후 종료분은 다음 회차)
+**활동 기록 참고**: `artist-bios.json`의 `activity.events`가 이번에 고친 id를 참조하는 경우 없음
+**리서처 참고(추가 안 함)**: Jake Bugg Union Chapel 2/25 추가 공연(Stereoboard "Extra Date")은 별도 항목 없음 — 2/26 항목 설명의 "closes"·"ten-date"는 그대로 둠. 그 외 신규 미등록 공연 발견 없음
 
 ---
 
