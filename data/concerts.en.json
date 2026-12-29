@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -11759,15 +11759,18 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/20231006_Taeyong_%28NCT%29.jpg/500px-20231006_Taeyong_%28NCT%29.jpg",
       "source_url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-21T20:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": false,
+      "general_sale": true,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-18"
+      "updated_at": "2026-12-29",
+      "related_locale_ids": {
+        "ko": "ko-taeyong-ty-track-2-pajang-seoul-20270220"
+      }
     },
     {
       "id": "en-kc-kollective-seoul-20270123",
@@ -11896,7 +11899,10 @@
       "general_sale_datetime": "2026-12-23T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://tkglobal.melon.com/",
-      "updated_at": "2026-12-18"
+      "updated_at": "2026-12-29",
+      "related_locale_ids": {
+        "ko": "ko-ahnhyoseop-in-orbit-seoul-20270130"
+      }
     },
     {
       "id": "en-jeonghan-joshua-journey-into-dreaming-busan-20270130",
@@ -12522,6 +12528,40 @@
         "ko": "ko-evan-everlasting-incheon-20270130"
       },
       "updated_at": "2026-12-25"
+    },
+    {
+      "id": "en-son-tae-jin-bon-voyage-seoul-20270109",
+      "name": "2027 Son Tae-jin Nationwide Tour Concert 'Bon Voyage' in Seoul",
+      "release_date": "2027-01-09",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "Son Tae-jin",
+      "publisher": null,
+      "description": "Singer Son Tae-jin, of the agency Mystic Story, sets off his 2027 'Bon Voyage' nationwide tour with two shows at Olympic Hall in Olympic Park: January 9 at 6pm and January 10 at 4pm KST, each running about 150 minutes. The fan cafe presale opened on NOL Ticket on November 19 at 7pm KST, and general sale followed on November 23 at 7pm on both NOL and Ticketlink. Seats range from 121,000 to 165,000 won for ages 8 and up, and the tour continues to Busan, Seongnam and Goyang.",
+      "genres": [
+        "Trot",
+        "Crossover",
+        "Concert"
+      ],
+      "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26016461_p.gif",
+      "source_url": "https://global.topstarnews.net/en/articleView.html?idxno=16280370",
+      "presale": false,
+      "presale_datetime": "2026-11-19T19:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-23T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26016461",
+      "related_locale_ids": {
+        "ko": "ko-sontaejin-bon-voyage-seoul-20270109"
+      },
+      "updated_at": "2026-12-29"
     }
   ]
 }
