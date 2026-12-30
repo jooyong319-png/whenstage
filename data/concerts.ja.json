@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-30",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -8308,10 +8308,10 @@
       "presale_datetime": "2026-10-26T12:00:00+09:00",
       "presale_end_datetime": "2026-11-03T23:59:00+09:00",
       "presale_url": "https://eplus.jp/afoc/",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-14T10:00:00+09:00",
       "general_sale_url": "https://ticket.pia.jp/pia/ticketInformation.do?eventCd=2637964&rlsCd=001&lotRlsCd=",
-      "updated_at": "2026-11-28"
+      "updated_at": "2026-12-30"
     },
     {
       "release_date_approx": false,
@@ -9010,10 +9010,10 @@
       "presale_datetime": "2026-11-06T18:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://lp.p.pia.jp/event/music/516285/index.html",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-12-05T15:00:00+09:00",
       "general_sale_url": null,
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-30",
       "id": "ja-ikon-fourever-tour-encore-yokohama-20261226",
       "name": "iKON FOUREVER TOUR 横浜アンコール公演",
       "release_date": "2026-12-26",
@@ -10355,13 +10355,13 @@
       ],
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Akira_2022_%28cropped%29.jpg/500px-Akira_2022_%28cropped%29.jpg",
       "source_url": "https://www.ldh-liveschedule.jp/sys/tour/48161/",
-      "presale": true,
+      "presale": false,
       "general_sale": false,
       "presale_datetime": "2026-12-18T15:00:00+09:00",
       "presale_end_datetime": "2026-12-27T23:00:00+09:00",
       "presale_url": "https://www.ldh-liveschedule.jp/sys/tour/48161/",
       "description": "EXILE加入20周年を迎えたAKIRAが、ソロとして初めて日本武道館に立つ一夜限りの公演。2027年6月10日（木）、開場17:30／開演18:30。EXILE MATSU、ÜSA、ATSUSHI、TAKAHIRO、DOBERMAN INFINITYがスペシャルゲストとして出演する。全席指定14,300円。EXILEなど3つのファンクラブの先行抽選は12月18日15:00から27日23:00まで受け付け、EXILE TRIBE FC先行、ローソンチケット先行などが続く。一般発売は4月17日（時刻は未発表）。",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-30"
     },
     {
       "id": "ja-japan-jam-2027-20270501",
@@ -11017,6 +11017,82 @@
       "general_sale": false,
       "description": "7人組グループIMP.が12月発売の3rdアルバム『PERIOD.』を携えて2027年1月から回る全国6都市20公演のツアーのうち、千葉・LaLa arena TOKYO-BAYでの3日間5公演。2月5日（金）は開場16:30／開演17:30、6日（土）と7日（日）は各日12:30開演と17:30開演の2回公演（開場はそれぞれ1時間前）。イープラスとチケットぴあで一般発売の受付ページが用意されている。",
       "updated_at": "2026-12-26"
+    },
+    {
+      "id": "ja-the-yellow-monkey-dna-tour-2027-osakajo-hall-20270609",
+      "name": "THE YELLOW MONKEY TOUR 2027 THE COUNTDOWN 〜DNÄ TOUR〜 大阪城ホール公演",
+      "release_date": "2027-06-09",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "大阪城ホール"
+      ],
+      "developer": "THE YELLOW MONKEY",
+      "genres": [
+        "ロック",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://bezzy.jp/2026/12/97989/",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-28T21:00:00+09:00",
+      "presale_end_datetime": "2027-01-11T23:59:00+09:00",
+      "general_sale_datetime": "2027-03-06T10:00:00+09:00",
+      "description": "THE YELLOW MONKEYが結成記念日の2026年12月28日、日本武道館での「メカラウロコ 37」終演後にサプライズ発表した2027年アリーナツアーの初日。6月9日（水）大阪城ホールで開場18:00／開演19:00。チケットはSUPER指定席16,500円・指定席12,100円・立見指定11,000円（税込）。ファンクラブBELIEVER.年会員の最速先行は1月11日23:59まで受け付け、その後BELIEVER.会員先行（1月17日〜）、TYM STORAGE会員先行（1月31日〜）を経て、一般販売は3月6日（土）10:00に始まる。",
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "ja-the-yellow-monkey-dna-tour-2027-budokan-20270714",
+      "name": "THE YELLOW MONKEY TOUR 2027 THE COUNTDOWN 〜DNÄ TOUR〜 日本武道館公演",
+      "release_date": "2027-07-14",
+      "release_time": "19:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "日本武道館"
+      ],
+      "developer": "THE YELLOW MONKEY",
+      "genres": [
+        "ロック",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://www.cdjournal.com/news/the-yellow-monkey/132355",
+      "presale": true,
+      "general_sale": false,
+      "presale_datetime": "2026-12-28T21:00:00+09:00",
+      "presale_end_datetime": "2027-01-11T23:59:00+09:00",
+      "general_sale_datetime": "2027-03-06T10:00:00+09:00",
+      "description": "6月の大阪城ホールから始まる「DNÄ TOUR」で、現時点で発表されている唯一の東京公演。7月14日（水）に日本武道館で開場18:00／開演19:00。ツアー発表の舞台となったのも同じ武道館で、発表時点の全6公演のうち5本目にあたり、7月24日の広島サンプラザホールへと続く。告知には「and more」と示されており、公演の追加が見込まれる。一般販売は2027年3月6日（土）10:00から。",
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "ja-vaundy-japan-arena-tour-2027-2028-lala-arena-20271204",
+      "name": "Vaundy JAPAN ARENA TOUR 2027-2028 追加公演 LaLa arena TOKYO-BAY",
+      "release_date": "2027-12-04",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "LaLa arena TOKYO-BAY（千葉・船橋）"
+      ],
+      "developer": "Vaundy",
+      "genres": [
+        "J-POP",
+        "ロック",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://natalie.mu/music/news/697069",
+      "presale": false,
+      "general_sale": false,
+      "description": "2027年8月に兵庫・GLION ARENA KOBEから始まり2028年2月の宮城まで続くVaundyの全国アリーナツアーは、当初の13都市30公演が全公演完売となり、千葉・LaLa arena TOKYO-BAYでの2日間が追加されて14都市32公演となった。12月4日（土）は開場17:00／開演18:00、5日（日）は開場15:00／開演16:00。料金は席種を問わず9,900円（税込）で、追加公演の先行はオフィシャル会員サイトVAWS premiumから順に受け付けられた。",
+      "updated_at": "2026-12-30"
     }
   ]
 }
