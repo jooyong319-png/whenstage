@@ -1,3 +1,10 @@
+## [2026-12-30 14:20] [EN 브리핑]
+주간 브리핑 작성 완료 (영어권/글로벌)
+- 각도: This week's shows (12/30~1/3 — 직전 12/23은 Next month preview, 12/16 This week's shows와는 2주 간격·국면 다름)
+- 제목: This Week: Six Acts Share One Saturday Around Seoul
+- 다룬 공연 10건 (전부 /en/concert/<id>로 링크) — 이번 주 공연 9건 + 오늘 20:00 일반예매 1건(ZEROBASEONE)
+- 리드(leads.en.jsonl) 추가 0건 — 외부 취재 없음, Lord Huron 등은 이미 리드 존재
+
 ## [2026-12-30 09:40] [JA 리서처]
 리서치 완료 (일본 국내 공연)
 - 아직 안 열린 예매 24건 (이번에 새로 잡은 것 +2, 발매 시각 채운 기존 공연 +0) — THE YELLOW MONKEY DNÄ TOUR 오사카·부도칸: 일반발매 2027-03-06 10:00(Bezzy·MediaDogs 일치)
