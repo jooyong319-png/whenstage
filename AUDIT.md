@@ -2,9 +2,37 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-25 | |
+| ko | 2026-12-25 | ← |
 | en | 2026-12-28 | |
-| ja | 2026-12-23 | ← |
+| ja | 2026-12-30 | |
+
+---
+
+## 2026-12-30 · ja
+
+로테이션상 ja가 가장 오래된 점검일(2026-12-23)이라 선택. 대상 창: 2026-10-31 ~ 2027-02-28(오늘 ±60일), 창 안 항목 167건(끝난 것 87 / 예정 80, music_release 제외). 코드는 손대지 않았고 `data/concerts.ja.json`만 수정(파일 상단 `last_updated` 2026-12-30). push 전 `validate-data.mjs` 통과("데이터 이상 없음"). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2026-12-30`.
+
+**트랙 A (졸업 처리) — 9건**
+- A-1/A-2 끝난 공연의 예매 필드 정리(§7대로 예매 URL·datetime → null, 플래그 false) + A-4 description 과거형: ja-illit-press-start-encore-lala-arena-20261223(12/27 종료), ja-scandal-best-xmas-2026-20261224, ja-narumiya-yumemiangya-yokohama-20261225, ja-ikon-fourever-tour-encore-yokohama-20261226(12/27 종료), ja-a-flood-of-circle-heartmark-ebisu-20261229
+- A-4만(현재·미래형 잔존): ja-dj-krush-tokyohum-osaka-20261224, ja-kismyft2-dome-tour-osaka-20261225(12/26 종료), ja-miyamoto-hiroji-i-am-hero-fukuoka-20261225(12/26 종료), ja-dj-krush-tokyohum-tokyo-20261227
+- 새 사실 추가 없음 — 개최 여부는 확인 안 했으므로 "予定されていた/告知されていた" 형태. なるみや의 "注目される"(평가 표현)는 "組まれていた"로 중립화. Kis-My-Ft2·宮本浩次의 후속 투어 일정 서술("続く")은 사실 서술이라 유지
+- A-3: 창 안 끝난 항목에 approx=true 없음
+- 의도적 제외(진행 중): ja-snowman-dome-tour-all-suite-sapporo-20261030(2027-01-07까지), ja-kuwata-keisuke-natsumatsuri-2026-add-20261216(12/31까지)
+- Chevon·筋肉少女帯·MWAM 매치는 12/23 회차에 이미 과거형 처리 — 오탐
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 없음 → 오래된 순). 취소·연기 공지는 8건 모두 발견되지 않음
+- ja-ano-nyanoesai-20270228 — ぴあ 기사(517096): 2/28 豊洲PIT 16:00/17:00 유지, 출연 ano/Chevon/サバシスター 발표됨 → "ano and more... 후일 발표" 문구를 확정 출연진으로 정정, FC 선행 시제 교정
+- ja-finn-wolfhard-common-side-effects-tokyo-20270209 — ローチケ·Metropolis: 2/9 O-EAST 19:00 유지. 일반발매 시제 교정, 대阪 2/8 予定枚数終了 반영. (선행 종료됐지만 `presale: true` 남아 있음 — 예정 공연이라 이번엔 플래그 유지)
+- ja-blue-25th-anniversary-tokyo-20270119 — 유니버설 공식 뉴스(WebFetch)·Metropolis: 1/19·20 O-EAST 18:00/19:00 유지. 변경 없음
+- ja-equal-love-tokyo-dome-20270119 — 공식 공지 인용 기사(bestcalendar·tinpanblog): 공연명 『全ては＝LOVE』 확정, 양일 16:00/18:00, 프리미엄 29,800/통상 13,000円, 一般先行 11/29 종료. `name`·`release_time` 18:00·description 갱신("개연 시각·가격 추후 발표" 해소)
+- ja-asia-pop-girl-fest-2027-day1-20270122 — ローチケ 상품 페이지: 1/22 一般発売(先着) 발매 중. "チケット詳細は後日発表" → 발매 중으로 정정. 개연 시각·가격은 찾지 못함(확인 실패, `release_time` 비워 둠). 1/23분은 현 ローチケ 목록에 안 보이나 매진 여부 확인 불가 — 기재 안 함
+- ja-megadeth-farewell-japan-tour-budokan-20270224 — ローチケ(WebFetch)·Metropolis: 2/24·25 武道館 유지, 24일분 추가 판매로 도쿄 양일 발매 중, 大阪 予定枚数終了. 일반발매 시제 교정 + 현 판매 상황 반영
+- ja-notd-lonely-in-paradise-tokyo-20270225 / ja-notd-lonely-in-paradise-osaka-20270226 — Metropolis·livefans(ぴあ 판매 정보): 2/25 Zepp Shinjuku·2/26 BIGCAT 19:00 유지, 일반 발매 중. 변경 없음
+- B-3 링크: 13개 중 10개 curl 200. universal-music.co.jp 뉴스·이미지 403(UA 변경 재시도도 403)이나 WebFetch로 본문 정상 확인 — 봇 차단으로 보고 유지. l-tike.com/megadeth-live/ curl 타임아웃 2회, WebFetch로 생존 확인 — 유지
+
+**남은 것**: 트랙 A — Snow Man(1/7)·桑田佳祐(12/31) 및 12/30 이후 종료분은 다음 회차. Finn Wolfhard의 `presale: true` 잔존(선행 종료) 정리 검토. 트랙 B 다음 순번: 10/31 묶음(Number_i 나고야 1/9·후쿠오카 1/16), 11/07 묶음(Young K 2/13·スガシカオ 2/23), 11/11 묶음(Jon Cleary 2/24·25)
+**활동 기록 참고**: `artist-bios.json`의 `activity.events`가 이번에 고친 id를 참조하는 경우 없음
+**리서처 참고(추가 안 함)**: ＝LOVE「DOME LIVE in NAGOYA『全ては＝LOVE』」(2027-02-24·25 バンテリンドーム ナゴヤ, 16:00/18:00) — ja에 항목 없음
 
 ---
 
