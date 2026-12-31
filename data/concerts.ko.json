@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -10299,22 +10299,22 @@
       ],
       "developer": "미연(MIYEON)",
       "publisher": "큐브엔터테인먼트",
-      "description": "아이들 미연이 자신의 생일인 1월 31일(일) 오후 6시 서울 광진구 예스24 라이브홀에서 데뷔 후 첫 단독 팬콘을 연다. 영화관 객석을 배경으로 한 포스터를 12월 16일 공개했으며, 미연이 주연과 연출을 맡은 영화 한 편을 팬덤 네버랜드와 함께 완성한다는 콘셉트다. 솔로로는 미니앨범 'MY'와 'MY, Lover'를 냈다. 예매 일정과 가격은 아직 나오지 않았고 아이들 공식 SNS로 안내할 예정이다.",
+      "description": "아이들 미연이 자신의 생일인 1월 31일(일) 오후 6시 서울 광진구 예스24 라이브홀에서 데뷔 후 첫 단독 팬콘을 연다. 영화관 객석을 배경으로 한 포스터처럼 미연이 주연과 연출을 맡은 영화 한 편을 팬덤 네버랜드와 함께 완성한다는 콘셉트이며, 서울 공연 뒤 2월 11일 도쿄, 20일 마카오로 투어가 이어진다. 예스24 티켓에서 1월 5일 오후 8시 팬클럽 선예매, 6일 오후 8시 일반예매가 열리며 전석 13만2000원, 100분 공연이다.",
       "genres": [
         "K-pop",
         "팬콘서트"
       ],
       "image_url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261219/20261219-61661.jpg",
       "source_url": "https://www.mydaily.co.kr/page/view/2026121708221759334",
-      "presale": false,
-      "presale_datetime": null,
-      "presale_end_datetime": null,
-      "presale_url": null,
-      "general_sale": false,
-      "general_sale_datetime": null,
+      "presale": true,
+      "presale_datetime": "2027-01-05T20:00:00+09:00",
+      "presale_end_datetime": "2027-01-05T23:59:00+09:00",
+      "presale_url": "https://ticket.yes24.com/Perf/61661",
+      "general_sale": true,
+      "general_sale_datetime": "2027-01-06T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.yes24.com/Perf/61661",
-      "updated_at": "2026-12-21"
+      "updated_at": "2026-12-31"
     },
     {
       "id": "ko-attack-on-titan-symphony-from-paradis-seoul-20270312",
@@ -10648,6 +10648,214 @@
       "general_sale_end_datetime": null,
       "general_sale_url": null,
       "updated_at": "2026-12-28"
+    },
+    {
+      "id": "ko-kei-little-planet-seoul-20270130",
+      "name": "2027 KEI'S FANMEET-UP IN SEOUL [LITTLE PLANET]",
+      "release_date": "2027-01-30",
+      "release_time": "14:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "H-STAGE"
+      ],
+      "developer": "케이(KEI)",
+      "publisher": "에이티식스 엔터테인먼트",
+      "description": "러블리즈 출신 가수 겸 뮤지컬 배우 케이가 2022년 8월 '프롬.케이' 이후 약 4년 만에 단독 팬미팅 'LITTLE PLANET'을 연다. 1월 30일(토) 홍대 H-STAGE에서 오후 2시와 6시 두 차례 진행되며, 소극장 규모를 살려 관객과 가까이에서 코너와 라이브 무대를 꾸민다. 티켓은 12월 31일(목) 낮 12시 티켓링크에서 국내·글로벌 동시에 단독 판매가 시작된다. 서울 공연 뒤에는 도쿄 팬미팅도 예정돼 있다.",
+      "genres": [
+        "K-pop",
+        "팬미팅"
+      ],
+      "image_url": null,
+      "source_url": "https://www.slist.kr/news/articleView.html?idxno=793530",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-31T12:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-onf-city-of-onf-day-and-night-seoul-20270109",
+      "name": "2027 ONF CONCERT [CITY OF ONF : DAY and NIGHT]",
+      "release_date": "2027-01-09",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KBS아레나"
+      ],
+      "developer": "온앤오프(ONF)",
+      "publisher": "케이아이 엔터테인먼트",
+      "description": "데뷔 11년 차를 맞는 온앤오프가 1월 9일(토) 오후 6시와 10일(일) 오후 4시 서울 강서구 KBS아레나에서 새해 단독 콘서트를 연다. 2026년 1월 올림픽홀 'THE MAP:BEYOND THE HORIZON' 이후 약 1년 만의 단독 공연으로, 낮과 밤이 하나로 이어지는 도시를 콘셉트로 팬클럽 퓨즈와 새해를 맞는다. 티켓링크에서 11월 27일 팬클럽 선예매, 30일 일반 예매가 열렸다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.bntnews.co.kr/article/view/bnt202611190170",
+      "presale": false,
+      "presale_datetime": "2026-11-27T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-11-30T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-leejunho-twilight-fancon-seoul-20270115",
+      "name": "2027 이준호 팬콘서트 [Twilight]",
+      "release_date": "2027-01-15",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "fanmeeting",
+      "platforms": [
+        "올림픽공원(티켓링크 라이브 아레나)"
+      ],
+      "developer": "이준호(2PM)",
+      "publisher": "O3 Collective",
+      "description": "2PM 멤버이자 배우인 이준호가 1월 15일(금)부터 17일(일)까지 사흘간 올림픽공원 티켓링크 라이브 아레나에서 팬콘서트 'Twilight'를 연다. 2025년 'Midnight Sun' 이후 약 2년 만의 단독 팬콘서트로, 노을과 밤하늘이 교차하는 황혼을 콘셉트로 내세웠다. 티켓링크에서 12월 1일 팬클럽 선예매, 3일 일반 예매가 진행됐고 소속사 O3 Collective는 전 회차 전석 매진을 알렸다.",
+      "genres": [
+        "K-pop",
+        "팬콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.tenasia.co.kr/article/2026112330544",
+      "presale": false,
+      "presale_datetime": "2026-12-01T20:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": "2026-12-03T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-siennaspiro-my-house-tour-seoul-20270107",
+      "name": "Sienna Spiro: My House Tour in Seoul",
+      "release_date": "2027-01-07",
+      "release_time": "20:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "명화라이브홀"
+      ],
+      "developer": "시에나 스파이로(Sienna Spiro)",
+      "publisher": "라이브네이션코리아",
+      "description": "'Die On This Hill'로 이름을 알린 영국 런던 출신 싱어송라이터 시에나 스파이로가 1월 7일(목) 오후 8시 영등포 명화라이브홀에서 첫 내한공연을 연다. 2026년 7월 데뷔 앨범 'Visitor' 발매에 맞춘 '마이 하우스' 월드투어의 아시아 일정으로, 도쿄·마닐라 공연과 같은 시기에 열린다. 스탠딩석과 지정석 모두 11만원이며 NOL 티켓에서 판매하고 전체관람가다.",
+      "genres": [
+        "팝",
+        "내한"
+      ],
+      "image_url": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20260610_0003664239",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://nol.yanolja.com/ticket/products/26008451",
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-hebi-prologue-seoul-20270227",
+      "name": "2027 Hebi 1st CONCERT : PROLOGUE",
+      "release_date": "2027-02-27",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "올림픽공원(올림픽홀)"
+      ],
+      "developer": "헤비(Hebi)",
+      "publisher": null,
+      "description": "버추얼 솔로 아티스트 헤비가 데뷔 약 2년 만의 첫 정규 단독 콘서트 'PROLOGUE'를 2월 27일(토)과 28일(일) 이틀간 올림픽공원 올림픽홀에서 연다. 여성 버추얼 솔로 아티스트의 올림픽홀 단독 공연은 처음이며, 2026년 3월 예스24 라이브홀 팬콘서트 'FROM HERE' 이후의 무대다. 120분 분량 세트리스트에 콘서트 전용 무대와 새 편곡을 담을 예정이고, 티켓은 멜론티켓에서 판매한다.",
+      "genres": [
+        "버추얼",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://www.etnews.com/20261228000080",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-nouera-the-future-is-now-seoul-20270221",
+      "name": "NouerA World Tour 2027 THE FUTURE IS NOW in SEOUL",
+      "release_date": "2027-02-21",
+      "release_time": "17:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "XSCALA"
+      ],
+      "developer": "누에라(NouerA)",
+      "publisher": null,
+      "description": "KBS2 오디션 '메이크 메이트 원'으로 결성된 7인조 누에라가 두 번째 월드투어 'THE FUTURE IS NOW'의 서울 공연을 2월 21일(일) 오후 5시 중구 회현동 엑스칼라(XSCALA)에서 연다. 2026년 12월 19일 마카오 타워 L4 시어터에서 투어를 시작했고, 서울 공연 뒤 4월에는 뮌헨·런던·파리·암스테르담·쾰른으로 이어지는 유럽 일정에 나선다. 서울 예매 일정은 아직 나오지 않았다.",
+      "genres": [
+        "K-pop",
+        "콘서트"
+      ],
+      "image_url": null,
+      "source_url": "https://isplus.com/article/view/isp202612100051",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": "ko-nouera-toast-20270106",
+      "name": "누에라 미니앨범 'TOAST'",
+      "release_date": "2027-01-06",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "music_release",
+      "platforms": [],
+      "developer": "누에라(NouerA)",
+      "publisher": null,
+      "description": "7인조 보이그룹 누에라가 새 미니앨범 'TOAST'로 1월 6일(수) 오후 6시 각종 음원 사이트를 통해 컴백한다. 12월 하순 트랙리스트 영상과 콘셉트 포토를 차례로 공개하며 'TWIST' 버전 등 여러 콘셉트를 예고했다. 2025년 데뷔 앨범 'Chapter: New is Now'와 두 번째 미니앨범 'n: number of Cases'에 이은 신보로, 발매 뒤 2월 서울 공연과 4월 유럽 투어가 예정돼 있다.",
+      "genres": [
+        "K-pop",
+        "발매"
+      ],
+      "image_url": null,
+      "source_url": "https://www.tenasia.co.kr/article/2026122401054",
+      "presale": false,
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2026-12-31"
     }
   ]
 }
