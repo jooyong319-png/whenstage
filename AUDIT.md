@@ -2,9 +2,37 @@
 
 | 로케일 | 마지막 점검 | 다음 순번 |
 |---|---|---|
-| ko | 2026-12-25 | ← |
-| en | 2026-12-28 | |
+| ko | 2027-01-01 | |
+| en | 2026-12-28 | ← |
 | ja | 2026-12-30 | |
+
+---
+
+## 2027-01-01 · ko
+
+로테이션상 ko가 가장 오래된 점검일(2026-12-25)이라 선택. 대상 창: 2026-11-02 ~ 2027-03-02(오늘 ±60일), 창 안 항목 140건(끝난 것 82 / 예정 58, music_release 제외). 코드는 손대지 않았고 `data/concerts.ko.json`만 수정(파일 상단 `last_updated` 2027-01-01). push 전 `validate-data.mjs` 통과("데이터 이상 없음"). 사용자 PC 셸(device_bash)에서 실행. 고친 항목·트랙 B 확인 항목 모두 `updated_at=2027-01-01`.
+
+**트랙 A (졸업 처리) — 16건**
+- A-1/A-2 예매 필드·플래그 정리(§7대로 `presale`/`general_sale=false` + 예매 URL·datetime null) + A-4 description 과거형(새 사실 추가 없음): ko-parkjinyoung-wet-seoul-20261224(12/26 종료), ko-nflying-once-upon-a-snowball-seoul-20261224(12/26 종료), ko-theboyz-zeneration3-seoul-20261224(12/27 종료), ko-forestella-beyond-edge-of-light-goyang-20261224, ko-kwonjinah-this-winter-busan-20261225, ko-kimjungmin-jeongminihyeong-seoul-20261225, ko-parkseojin-my-name-is-seojin-god-seoul-20261225, ko-jangminho-hosijeol-hocance-seoul-20261225(12/27 종료), ko-kimyongbin-donghaeng-daegu-20261225(datetime만 잔존), ko-vos-2nd-reunion-gyeongsan-20261226, ko-baekhyunjin-health-seoul-20261226, ko-flare-u-where-ure-seoul-20261226, ko-2am-again-today-paju-20261226, ko-binyeseo-gift-seoul-20261227, ko-byeonwooseok-secret-library-encore-seoul-20261230, ko-mumyeongjeonseol-busan-encore-20261231
+- 후속 일정 서술(박진영 도쿄 1/30~31, 포레스텔라 북미 투어, 박서진·장민호 투어 잔여 도시)은 아직 미래라 현재형 유지
+- A-3: 창 안 끝난 항목에 approx=true 없음
+- 의도적 제외(진행 중): ko-sungsikyung-year-end-concert-seoul-20261231(1/3까지)
+- 11월 종료분 "이어진다/예정" 매치는 이미 과거형 처리된 투어 후속 서술이라 오탐
+
+**트랙 B (임박 점검) — 8건 확인** (`updated_at` 오래된 순). 취소·연기 공지는 8건 모두 발견되지 않음
+- ko-damien-rice-o-25th-anniversary-seoul-20270227 — NOL 26015096(검색 본문)·스포츠경향 12/29·코리아타임스 12/30: 2/27 19:00, 2/28 14:30·19:00 GS아트센터 유지. 변경 없음
+- ko-youngtak-tak-show5-busan-20270116 — 머니투데이·톱스타뉴스 12/22(인천 공연 후): 1/16~17 벡스코 제1전시장 3홀 유지. 예매 시제·인천 공연 완료 반영
+- ko-freyaskye-stars-align-seoul-20270220 — NOL 26013626(검색 본문)·스포츠경향: 2/20 19:00 명화라이브홀 유지. 예매 시제 교정, B-4로 `publisher` 라이브네이션코리아(보도자료 크레디트) 보강
+- ko-epikhigh-2027-concert-seoul-20270122 — 스포츠경향 12/24·톱스타뉴스: 1/22~24 KSPO DOME 유지, 3회 전석 매진 후 12/28 추가 좌석 예매. "판매 중" → 매진·추가 좌석으로 정정, B-4로 `publisher` 아워즈, 쇼노트 보강
+- ko-jx-core-encore-busan-20270101 — 톱스타뉴스·Weverse 공지: 1/1~3 벡스코 유지(오늘 첫 공연). 일반예매 시제 교정
+- ko-mamamoo-4ward-finale-seoul-20270102 — iMBC·스포츠경향 12/01: 1/2~3 티켓링크 라이브 아레나 유지, 팬클럽 선예매에서 2회 전석 매진. 예매 시제·매진 반영
+- ko-lapoem-symphony-seoul-20270102 — 스포츠경향 12/27·12/30·톱스타뉴스: 1/2 18:00·1/3 17:00 세종문화회관 대극장 유지. B-4로 `release_time` 18:00 보강, 공연 시각을 description에 반영, 예매 시제 교정
+- ko-exo-kase-silent-city-fancon-seoul-20270109 — Weverse 추가 회차 공지(41359)·스페셜타임스: 1/8~10 화정체육관 3회 유지, 가격 일치. 일반예매 시제 교정
+- B-3 링크: 22개 중 18개 curl 200. NOL 상품 3개(26015096·26016892·P0004954)와 인터파크 goods 26013626은 사용자 PC curl 403 — NOL 2개(26015096·26013626)는 검색 결과 본문에서 현재 내용 확인, 나머지도 지난 회차부터 같은 봇 차단 패턴이라 유지
+
+**남은 것**: 트랙 A — 성시경(1/3까지)·JX(1/3)·스트레이 키즈(1/1~2)·마마무·라포엠 등 연초 공연은 다음 회차. 트랙 B 다음 순번: 12/07 묶음(슈퍼주니어-D&E 1/9, NCT WISH 1/14, 혁오 1/15, PLAVE 1/22, 무명전설 서울 2/20), 12/10 묶음(스트레이 키즈 1/1, 손태진 1/9·1/23, 장민호 대구 1/9)
+**활동 기록 참고**: `artist-bios.json`의 `activity.events`가 이번에 고친 id를 참조하는 경우 없음
+**리서처 참고(추가 안 함)**: 엔플라잉 2027년 첫 KSPO DOME 단독 공연 예고(스포츠경향 12/27, 날짜 미공개) / 히로미×가즈노리 구마가이 2027-05-15 GS아트센터 — ko 등재 여부 미확인
 
 ---
 
