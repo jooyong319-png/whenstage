@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "last_researched_by": "ko-researcher",
   "categories": {
     "concert_tour": "콘서트·내한 공연",
@@ -4986,7 +4986,7 @@
       ],
       "developer": "무명전설 TOP7",
       "publisher": null,
-      "description": "MBN '무명전설' TOP7이 12월 31일 부산 벡스코 오디토리움에서 전국투어 앵콜 공연을 열며 한 해를 마무리한다. 공연은 오후 1시와 오후 6시 두 차례 진행된다. 6월 27~28일 서울을 시작으로 수원·고양·부산·대구를 돌며 매진 행렬을 이어온 전국투어의 피날레 무대로, 방송에서 선보인 곡과 함께 콘서트에서만 볼 수 있는 세트리스트와 특별 무대가 준비된다. 티켓은 8월 10일 오후 1시 NOL 티켓에서 오픈됐다.",
+      "description": "MBN '무명전설' TOP7이 12월 31일 부산 벡스코 오디토리움에서 전국투어 앵콜 공연을 열며 한 해를 마무리했다. 공연은 오후 1시와 오후 6시 두 차례로 잡혔다. 6월 27~28일 서울을 시작으로 수원·고양·부산·대구를 돌며 매진 행렬을 이어온 전국투어의 피날레 무대로, 방송에서 선보인 곡과 함께 콘서트에서만 볼 수 있는 세트리스트와 특별 무대가 준비됐다. 티켓은 8월 10일 오후 1시 NOL 티켓에서 오픈됐다.",
       "genres": [
         "트로트",
         "전국투어"
@@ -4997,11 +4997,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-08-10T13:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26011605",
-      "updated_at": "2026-12-17"
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-maroon5-live-in-korea-goyang-20270127",
@@ -6152,7 +6152,7 @@
       ],
       "developer": "권진아",
       "publisher": null,
-      "description": "권진아가 성탄절인 12월 25일(금) 오후 6시와 26일(토) 오후 5시 부산 KBS부산홀에서 연말 공연 'THIS WINTER'를 연다. 데뷔 10주년 기념 첫 전국 투어의 마지막 지역 일정으로, 서울 스탠딩 공연과는 다른 세트리스트로 차분한 겨울 무대를 준비한다. 관람 연령은 만 8세 이상이고 R석 14만3000원, S석 13만2000원이다. 팬클럽 선예매는 9월 21일 오후 6시, 일반 예매는 9월 23일 오후 6시에 NOL 티켓에서 단독으로 열렸다.",
+      "description": "권진아가 성탄절인 12월 25일(금) 오후 6시와 26일(토) 오후 5시 부산 KBS부산홀에서 연말 공연 'THIS WINTER'를 열었다. 데뷔 10주년 기념 첫 전국 투어의 마지막 지역 일정으로, 서울 스탠딩 공연과는 다른 세트리스트로 차분한 겨울 무대를 준비했다. 관람 연령은 만 8세 이상이었고 R석 14만3000원, S석 13만2000원이었다. 팬클럽 선예매는 9월 21일 오후 6시, 일반 예매는 9월 23일 오후 6시에 NOL 티켓에서 단독으로 열렸다.",
       "genres": [
         "발라드",
         "콘서트"
@@ -6160,14 +6160,14 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26013067_p.gif",
       "source_url": "https://tickets.interpark.com/goods/26013067",
       "presale": false,
-      "presale_datetime": "2026-09-21T18:00:00+09:00",
-      "presale_end_datetime": "2026-09-22T23:59:00+09:00",
-      "presale_url": "https://tickets.interpark.com/goods/26013067",
-      "general_sale": true,
-      "general_sale_datetime": "2026-09-23T18:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26013067",
-      "updated_at": "2026-12-18"
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-malcolmtodd-do-that-again-seoul-20261202",
@@ -6648,8 +6648,8 @@
         "명화라이브홀"
       ],
       "developer": "프레야 스카이(Freya Skye)",
-      "publisher": null,
-      "description": "영국 출신 팝 싱어송라이터 프레야 스카이가 2027년 2월 20일 서울 명화라이브홀에서 첫 내한공연을 연다. 월드투어 'Stars Align Tour'의 서울 공연으로, 누적 스트리밍 28억 회와 소셜미디어 팔로워 500만 명을 넘긴 신예가 한국 팬을 처음 만나는 자리다. 대표곡 '사일런트 트리트먼트(Silent Treatment)'는 미국 미디어베이스 톱40 라디오 차트 10위권에 올랐다. 공연은 오후 7시 시작이며 아티스트 선예매는 9월 29일 정오, 일반 예매는 9월 30일 정오에 열린다.",
+      "publisher": "라이브네이션코리아",
+      "description": "영국 출신 팝 싱어송라이터 프레야 스카이가 2027년 2월 20일 서울 명화라이브홀에서 첫 내한공연을 연다. 월드투어 'Stars Align Tour'의 서울 공연으로, 누적 스트리밍 28억 회와 소셜미디어 팔로워 500만 명을 넘긴 신예가 한국 팬을 처음 만나는 자리다. 대표곡 '사일런트 트리트먼트(Silent Treatment)'는 미국 미디어베이스 톱40 라디오 차트 10위권에 올랐다. 공연은 오후 7시 시작이며 아티스트 선예매는 9월 29일 정오, 일반 예매는 9월 30일 정오에 열렸다.",
       "genres": [
         "팝",
         "내한공연"
@@ -6664,7 +6664,7 @@
       "general_sale_datetime": "2026-09-30T12:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://tickets.interpark.com/goods/26013626",
-      "updated_at": "2026-11-30"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-cero-contemporary-seoul-cruise-20261010",
@@ -7559,7 +7559,7 @@
       ],
       "developer": "박진영(J.Y. Park)",
       "publisher": "JYP엔터테인먼트",
-      "description": "박진영이 12월 24일부터 26일까지 사흘간 서울 송파구 올림픽공원 올림픽홀에서(24일 오후 8시, 25·26일 오후 5시) 연말 단독 콘서트 'WET'을 연다. 공연명은 그의 신곡 제목에서 따왔고, 한겨울에 카리브해의 여름을 옮겨 놓은 듯한 연출로 관객이 입장하는 순간부터 해변에 온 느낌을 받도록 구성했다는 것이 소속사 JYP엔터테인먼트의 설명이다. 박진영은 파티·1위곡·그루브·80년대·30주년 등 해마다 다른 테마로 연말 단독 공연을 열어 왔으며, 서울 일정을 마친 뒤 2027년 1월 30~31일 일본 도쿄 카나데비아 홀로 무대를 옮긴다.",
+      "description": "박진영이 12월 24일부터 26일까지 사흘간 서울 송파구 올림픽공원 올림픽홀에서(24일 오후 8시, 25·26일 오후 5시) 연말 단독 콘서트 'WET'을 열었다. 공연명은 그의 신곡 제목에서 따왔고, 한겨울에 카리브해의 여름을 옮겨 놓은 듯한 연출로 관객이 입장하는 순간부터 해변에 온 느낌을 받도록 구성했다는 것이 소속사 JYP엔터테인먼트의 설명이었다. 박진영은 파티·1위곡·그루브·80년대·30주년 등 해마다 다른 테마로 연말 단독 공연을 열어 왔으며, 서울 일정을 마친 뒤 2027년 1월 30~31일 일본 도쿄 카나데비아 홀로 무대를 옮긴다.",
       "genres": [
         "K-POP",
         "콘서트"
@@ -7570,11 +7570,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-06T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://tickets.interpark.com/goods/26014222",
-      "updated_at": "2026-12-11",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-jy-park-wet-seoul-20261224"
       }
@@ -7592,7 +7592,7 @@
       ],
       "developer": "빈예서",
       "publisher": "예음문화콘텐츠",
-      "description": "트로트 가수 빈예서가 12월 27일 서울 강남구 코엑스아티움 우리은행홀에서 연말 단독 콘서트 '선물'을 연다. 오후 1시와 오후 6시 두 차례로 나뉘어 진행되며, 한 해 동안 응원해 준 팬들에게 감사를 전하는 자리로 마련됐다. 공연 제목에는 연말에 빈예서와 관객이 서로에게 특별한 선물이 된다는 뜻이 담겼다. 정통 트로트에서 보여 온 짙은 감성과 밝고 흥겨운 무대를 한자리에 모은 구성이 예고됐고, 티켓은 10월 6일 오후 2시 NOL에서 열렸다.",
+      "description": "트로트 가수 빈예서가 12월 27일 서울 강남구 코엑스아티움 우리은행홀에서 연말 단독 콘서트 '선물'을 열었다. 오후 1시와 오후 6시 두 차례로 나뉘어 진행됐으며, 한 해 동안 응원해 준 팬들에게 감사를 전하는 자리로 마련됐다. 공연 제목에는 연말에 빈예서와 관객이 서로에게 특별한 선물이 된다는 뜻이 담겼다. 정통 트로트에서 보여 온 짙은 감성과 밝고 흥겨운 무대를 한자리에 모은 구성이 예고됐고, 티켓은 10월 6일 오후 2시 NOL에서 열렸다.",
       "genres": [
         "트로트",
         "콘서트"
@@ -7603,11 +7603,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-06T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014308",
-      "updated_at": "2026-12-17"
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-lucy-island-daegu-20260711",
@@ -7671,7 +7671,7 @@
       ],
       "developer": "김정민",
       "publisher": "굿초이스",
-      "description": "김정민이 12월 25일 오후 2시 서울 성암아트홀에서 전국투어 '정민이형 콘서트' 서울 공연을 연다. 공연 시간은 120분, 8세 이상 관람가로 운영되며 R석 단일 11만원으로 책정됐다. 거친 록 보컬과 라이브 중심의 무대로 알려진 김정민이 '나야, 정민이 형'이라는 인사말을 내걸고 팬들과 가까이 교감하는 구성으로 꾸린 공연이다. 티켓은 10월 8일 오전 11시 NOL 티켓에서 일반예매로 열렸고, 중증·경증 장애인과 국가유공자 20% 할인이 적용된다.",
+      "description": "김정민이 12월 25일 오후 2시 서울 성암아트홀에서 전국투어 '정민이형 콘서트' 서울 공연을 열었다. 공연 시간은 120분, 8세 이상 관람가로 운영됐으며 R석 단일 11만원으로 책정됐다. 거친 록 보컬과 라이브 중심의 무대로 알려진 김정민이 '나야, 정민이 형'이라는 인사말을 내걸고 팬들과 가까이 교감하는 구성으로 꾸린 공연이었다. 티켓은 10월 8일 오전 11시 NOL 티켓에서 일반예매로 열렸고, 중증·경증 장애인과 국가유공자 20% 할인이 적용됐다.",
       "genres": [
         "발라드",
         "록",
@@ -7680,10 +7680,10 @@
       "image_url": "https://ticketimage.interpark.com/TicketImage/notice_poster/20/2026100217161254.jpg",
       "source_url": "https://nol.yanolja.com/ticket/products/26014375",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-08T11:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014375",
-      "updated_at": "2026-12-25"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-vos-2nd-reunion-cheonan-20261218",
@@ -7725,7 +7725,7 @@
       ],
       "developer": "V.O.S",
       "publisher": null,
-      "description": "V.O.S가 12월 26일 오후 6시 경북 경산 영남대학교 천마아트센터에서 전국투어 콘서트 '제2회 동창회' 대구·경산 공연을 연다. 관람 시간 120분, 만 7세 이상 관람가로 운영되고 티켓 가격은 R석 9만9000원, S석 7만7000원이다. 같은 투어의 천안 공연에 이어지는 일정으로, 세 보컬의 화음을 앞세운 발라드 레퍼토리를 중심으로 꾸려진다. 티켓은 10월 8일 오후 2시 NOL 티켓에서 일반예매가 시작됐으며 단체 예매와 휠체어석은 기획사 문의로 접수된다.",
+      "description": "V.O.S가 12월 26일 오후 6시 경북 경산 영남대학교 천마아트센터에서 전국투어 콘서트 '제2회 동창회' 대구·경산 공연을 열었다. 관람 시간 120분, 만 7세 이상 관람가로 운영됐고 티켓 가격은 R석 9만9000원, S석 7만7000원이었다. 같은 투어의 천안 공연에 이어진 일정으로, 세 보컬의 화음을 앞세운 발라드 레퍼토리를 중심으로 꾸려졌다. 티켓은 10월 8일 오후 2시 NOL 티켓에서 일반예매가 시작됐으며 단체 예매와 휠체어석은 기획사 문의로 접수됐다.",
       "genres": [
         "발라드",
         "R&B",
@@ -7734,10 +7734,10 @@
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26014299_p.gif",
       "source_url": "https://nol.yanolja.com/ticket/products/26014299",
       "presale": false,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-08T14:00:00+09:00",
-      "general_sale_url": "https://nol.yanolja.com/ticket/products/26014299",
-      "updated_at": "2026-12-25"
+      "general_sale": false,
+      "general_sale_datetime": null,
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-lyn-home-seoul-20261113",
@@ -8136,8 +8136,8 @@
         "KSPO DOME(올림픽체조경기장)"
       ],
       "developer": "에픽하이(EPIK HIGH)",
-      "publisher": null,
-      "description": "에픽하이(타블로·미쓰라·투컷)가 2027년 1월 22일부터 24일까지 서울 올림픽공원 KSPO DOME에서 단독 콘서트를 연다. 데뷔 20여 년 만에 처음 서는 KSPO DOME 무대로, 공연은 22일(금) 오후 8시, 23일(토) 오후 6시, 24일(일) 오후 4시 세 차례다. 티켓은 멜론티켓에서 판매 중이며 멤버십 선예매는 10월 2일, 일반예매는 10월 7일 각각 오후 8시에 이미 열렸다. 북미 13개 도시 투어 'EPIK HIGH 3.0'을 마친 뒤 이어지는 서울 공연이다.",
+      "publisher": "아워즈, 쇼노트",
+      "description": "에픽하이(타블로·미쓰라·투컷)가 2027년 1월 22일부터 24일까지 서울 올림픽공원 KSPO DOME에서 단독 콘서트를 연다. 데뷔 20여 년 만에 처음 서는 KSPO DOME 무대로, 공연은 22일(금) 오후 8시, 23일(토) 오후 6시, 24일(일) 오후 4시 세 차례다. 멤버십 선예매(10월 2일)와 일반예매(10월 7일)가 각각 오후 8시 멜론티켓에서 열려 3회 전석 매진됐고, 12월 28일 오후 8시 추가 좌석 예매가 진행됐다. 북미 13개 도시 투어 'EPIK HIGH 3.0'을 마친 뒤 이어지는 서울 공연이다.",
       "genres": [
         "힙합",
         "콘서트"
@@ -8155,7 +8155,7 @@
       "related_locale_ids": {
         "en": "en-epik-high-2027-concert-seoul-20270122"
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-bulnabang-monster-farm-seoul-20261223",
@@ -8201,7 +8201,7 @@
       ],
       "developer": "백현진",
       "publisher": "프라이빗커브",
-      "description": "싱어송라이터이자 미술가 백현진이 12월 26일(토) 오후 7시와 27일(일) 오후 6시 이틀간 세종문화회관 S씨어터에서 연말 콘서트 '건강!'을 연다. 같은 극장에서 이어지는 프라이빗커브 '아름다운 싱어송라이터 시리즈 2026'의 두 번째 공연으로, 불나방스타쏘세지클럽(23일) 다음 주말에 열린다. R석 8만8000원 전석 지정석이고, 티켓 예매는 10월 28일 오후 2시 멜론티켓과 세종문화티켓에서 시작됐다.",
+      "description": "싱어송라이터이자 미술가 백현진이 12월 26일(토) 오후 7시와 27일(일) 오후 6시 이틀간 세종문화회관 S씨어터에서 연말 콘서트 '건강!'을 열었다. 같은 극장에서 이어진 프라이빗커브 '아름다운 싱어송라이터 시리즈 2026'의 두 번째 공연으로, 불나방스타쏘세지클럽(23일) 다음 주말에 잡혔다. R석 8만8000원 전석 지정석이었고, 티켓 예매는 10월 28일 오후 2시 멜론티켓과 세종문화티켓에서 시작됐다.",
       "genres": [
         "싱어송라이터",
         "콘서트"
@@ -8212,11 +8212,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-10-28T14:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13109",
-      "updated_at": "2026-12-04"
+      "general_sale_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-aespa-my-bogosipda-ae-fanmeeting-seoul-20261128",
@@ -8364,7 +8364,7 @@
       ],
       "developer": "엔플라잉(N.Flying)",
       "publisher": "FNC엔터테인먼트",
-      "description": "밴드 엔플라잉(N.Flying)이 크리스마스 시즌 단독 공연 'Once Upon a Snowball'을 12월 24일(목) 오후 7시 30분, 25일(금) 오후 5시, 26일(토) 오후 4시 고려대학교 화정체육관에서 연다. 멜론티켓 단독 판매로, 공식 팬클럽 N.Fia 5기 선예매가 11월 4일 오후 8시부터 5일 자정 전까지 진행되고(사전 인증 10월 30일 오후 2시~11월 5일) 일반예매는 11월 6일 오후 8시에 열린다. 전석 지정석 14만3000원, 회차당 1인 2매, 8세 이상 관람가이며 공연 시간은 120분이다.",
+      "description": "밴드 엔플라잉(N.Flying)이 크리스마스 시즌 단독 공연 'Once Upon a Snowball'을 12월 24일(목) 오후 7시 30분, 25일(금) 오후 5시, 26일(토) 오후 4시 고려대학교 화정체육관에서 열었다. 멜론티켓 단독 판매로, 공식 팬클럽 N.Fia 5기 선예매가 11월 4일 오후 8시부터 5일 자정 전까지 진행됐고(사전 인증 10월 30일 오후 2시~11월 5일) 일반예매는 11월 6일 오후 8시에 열렸다. 전석 지정석 14만3000원, 회차당 1인 2매, 8세 이상 관람가였으며 공연 시간은 120분이었다.",
       "genres": [
         "K-POP",
         "밴드",
@@ -8373,14 +8373,14 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/10/202610271109036583336e-f66c-4496-b9b8-7ef400f033f3.jpg",
       "source_url": "https://www.slist.kr/news/articleView.html?idxno=777275",
       "presale": false,
-      "presale_datetime": "2026-11-04T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-05T23:59:00+09:00",
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-06T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13152",
-      "updated_at": "2026-11-30",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-n-flying-once-upon-a-snowball-seoul-20261224"
       }
@@ -8655,7 +8655,7 @@
       ],
       "developer": "영탁",
       "publisher": "어비스컴퍼니, 에스이십칠",
-      "description": "영탁의 브랜드 콘서트 'TAK SHOW5' 전국 투어 마지막 도시 부산 공연으로, 2027년 1월 16일(토)과 17일(일) 이틀 모두 오후 3시 벡스코 제1전시장 3홀에서 열린다. 서울·전주에 이어 11월 대구, 12월 인천을 거친 뒤 투어를 마무리하는 무대다. 공식 멤버십 '영탁앤블루스' 2기 선예매가 11월 10일 오후 8시부터 12일 오후 1시 59분까지, 일반예매는 11월 12일 오후 8시 멜론티켓에서 열린다. 좌석은 SR 15만4000원·R 14만3000원·S 13만2000원, 1인 4매 제한, 초등학생 이상 관람가이며 러닝타임은 120분이다.",
+      "description": "영탁의 브랜드 콘서트 'TAK SHOW5' 전국 투어 마지막 도시 부산 공연으로, 2027년 1월 16일(토)과 17일(일) 이틀 모두 오후 3시 벡스코 제1전시장 3홀에서 열린다. 서울·전주에 이어 11월 대구, 12월 인천 공연까지 마친 뒤 투어를 마무리하는 무대다. 공식 멤버십 '영탁앤블루스' 2기 선예매가 11월 10일 오후 8시부터 12일 오후 1시 59분까지, 일반예매는 11월 12일 오후 8시 멜론티켓에서 열렸다. 좌석은 SR 15만4000원·R 14만3000원·S 13만2000원, 1인 4매 제한, 초등학생 이상 관람가이며 러닝타임은 120분이다.",
       "genres": [
         "트로트",
         "콘서트"
@@ -8670,7 +8670,7 @@
       "general_sale_datetime": "2026-11-12T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13197",
-      "updated_at": "2026-11-30",
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-young-tak-tak-show5-busan-20270116"
       }
@@ -8688,7 +8688,7 @@
       ],
       "developer": "플레어 유(FLARE U)",
       "publisher": null,
-      "description": "FNC엔터테인먼트 듀오 플레어 유(FLARE U)가 데뷔 후 처음 여는 팬 콘서트 투어의 출발점으로, 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 장충체육관에서 두 차례 공연한다. 서울을 시작으로 아시아 여러 도시를 도는 투어이며, 10월 발매한 미니 2집 'LOVEHOOD' 활동에 이어 열리는 무대다. 공식 팬클럽 U'RE 선예매는 11월 12일 오후 8시부터 자정 전까지, 일반예매는 11월 13일 오후 8시 멜론티켓에서 열렸다. 전석 13만2000원, 회당 1인 4매 제한, 만 7세 이상 관람 가능하다.",
+      "description": "FNC엔터테인먼트 듀오 플레어 유(FLARE U)가 데뷔 후 처음 여는 팬 콘서트 투어의 출발점으로, 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 장충체육관에서 두 차례 공연했다. 서울을 시작으로 아시아 여러 도시를 도는 투어이며, 10월 발매한 미니 2집 'LOVEHOOD' 활동에 이어 열린 무대였다. 공식 팬클럽 U'RE 선예매는 11월 12일 오후 8시부터 자정 전까지, 일반예매는 11월 13일 오후 8시 멜론티켓에서 열렸다. 전석 13만2000원, 회당 1인 4매 제한, 만 7세 이상 관람 가능했다.",
       "genres": [
         "K-POP",
         "팬콘서트"
@@ -8696,14 +8696,14 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261104111722d90a1bab-6f44-49dc-ba1d-44d341df58f7.jpg",
       "source_url": "https://www.newspim.com/news/view/20261103000102",
       "presale": false,
-      "presale_datetime": "2026-11-12T20:00:00+09:00",
-      "presale_end_datetime": "2026-11-12T23:59:00+09:00",
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-13T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13188",
-      "updated_at": "2026-12-25",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-flare-u-where-ure-seoul-20261226"
       }
@@ -8817,7 +8817,7 @@
       ],
       "developer": "박서진",
       "publisher": null,
-      "description": "가수 박서진의 새 전국투어 'MY NAME IS SEOJIN:갓'이 크리스마스인 12월 25일(금)과 26일(토) 오후 5시 서울 코엑스 D홀에서 막을 올린다. 6개 도시 투어의 첫 공연으로, 이후 2027년 1월 전주·대구, 2월 대전, 3월 부산을 거쳐 3월 27~28일 인천에서 마무리된다. 좌석은 VIP 16만5000원, R 15만4000원, S 13만2000원, A 12만1000원이며 공연 시간 120분, 8세 이상 관람가다. 티켓은 11월 3일 오후 7시 티켓링크에서 열렸고 회차별 1인 4매까지 예매할 수 있다.",
+      "description": "가수 박서진의 새 전국투어 'MY NAME IS SEOJIN:갓'이 크리스마스인 12월 25일(금)과 26일(토) 오후 5시 서울 코엑스 D홀에서 막을 올렸다. 6개 도시 투어의 첫 공연으로, 이후 2027년 1월 전주·대구, 2월 대전, 3월 부산을 거쳐 3월 27~28일 인천에서 마무리된다. 좌석은 VIP 16만5000원, R 15만4000원, S 13만2000원, A 12만1000원이었고 공연 시간 120분, 8세 이상 관람가였다. 티켓은 11월 3일 오후 7시 티켓링크에서 열렸고 회차별 1인 4매까지 예매할 수 있었다.",
       "genres": [
         "트로트",
         "콘서트"
@@ -8826,10 +8826,10 @@
       "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16266731",
       "presale": false,
       "presale_datetime": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-03T19:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "updated_at": "2026-12-18"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-kenshi-yonezu-ghost-world-tour-incheon-20270114",
@@ -8925,7 +8925,7 @@
       "related_locale_ids": {
         "en": "en-damien-rice-o-25th-anniversary-tour-seoul-20270227"
       },
-      "updated_at": "2026-11-12"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-superjunior-83z-1983-fancon-busan-20270123",
@@ -8972,7 +8972,7 @@
       ],
       "developer": "엑소-카이세훈(EXO-KASE)",
       "publisher": "SM엔터테인먼트",
-      "description": "엑소의 카이와 세훈이 결성한 유닛 엑소-카이세훈이 데뷔 후 첫 팬콘 투어 'SILENT CITY'를 서울 고려대학교 화정체육관에서 시작한다. 1월 9일(토) 오후 6시·10일(일) 오후 5시 2회가 매진되자 1월 8일(금) 오후 7시 공연을 더해 3회로 늘렸다. 추가 회차는 멜론티켓 단독으로 11월 30일·12월 2일 오후 7시 팬클럽 선예매(1·2차)를 거쳐 12월 3일 오후 7시 일반 예매가 열린다. 좌석은 VIP 16만5천원, 일반 14만3천원이며 만 7세 이상 관람할 수 있다. 서울 이후 쿠알라룸푸르·마카오·홍콩 등 아시아 9개 지역으로 이어진다.",
+      "description": "엑소의 카이와 세훈이 결성한 유닛 엑소-카이세훈이 데뷔 후 첫 팬콘 투어 'SILENT CITY'를 서울 고려대학교 화정체육관에서 시작한다. 1월 9일(토) 오후 6시·10일(일) 오후 5시 2회가 매진되자 1월 8일(금) 오후 7시 공연을 더해 3회로 늘렸다. 추가 회차는 멜론티켓 단독으로 11월 30일·12월 2일 오후 7시 팬클럽 선예매(1·2차)를 거쳐 12월 3일 오후 7시 일반 예매가 열렸다. 좌석은 VIP 16만5천원, 일반 14만3천원이며 만 7세 이상 관람할 수 있다. 서울 이후 쿠알라룸푸르·마카오·홍콩 등 아시아 9개 지역으로 이어진다.",
       "genres": [
         "K-pop",
         "팬콘서트"
@@ -8986,7 +8986,7 @@
       "general_sale_datetime": "2026-12-03T19:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-      "updated_at": "2026-12-07",
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-exo-kase-silent-city-fancon-seoul-20270109"
       }
@@ -9018,14 +9018,14 @@
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "presale": false,
-      "presale_datetime": "2026-11-23T20:00:00+09:00",
+      "presale_datetime": null,
       "presale_end_datetime": null,
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13294",
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-25T20:00:00+09:00",
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13294",
-      "updated_at": "2026-11-26",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "id": "ko-theboyz-zeneration3-seoul-20261224",
       "name": "2026 THE BOYZ CONCERT : ZENERATION Ⅲ",
       "release_date": "2026-12-24",
@@ -9036,7 +9036,7 @@
       ],
       "developer": "더보이즈(THE BOYZ)",
       "publisher": "세븐에잇레코즈, 본부엔터테인먼트",
-      "description": "더보이즈가 9인 완전체로 12월 24일(목) 오후 7시 30분, 25일(금) 오후 6시, 26일(토) 오후 5시, 27일(일) 오후 4시 서울 KSPO DOME에서 4회 단독 콘서트 'ZENERATION Ⅲ'를 연다. 9월 세븐에잇레코즈로 이적한 뒤 처음 여는 단독 공연이자, 군 복무를 마친 상연이 합류해 4월 같은 장소에서 약속했던 재회를 약 8개월 만에 지키는 무대다. 'ZENERATION' 시리즈를 잇는 공연으로, 멜론티켓 공지 기준 티켓은 전석 19만8000원이다. 예매는 멜론티켓 단독으로, 국내 팬클럽 선예매 11월 23일(월) 오후 8시, 글로벌 팬클럽 선예매 24일(화) 오후 8시, 일반예매 25일(수) 오후 8시에 열린다.",
+      "description": "더보이즈가 9인 완전체로 12월 24일(목) 오후 7시 30분, 25일(금) 오후 6시, 26일(토) 오후 5시, 27일(일) 오후 4시 서울 KSPO DOME에서 4회 단독 콘서트 'ZENERATION Ⅲ'를 열었다. 9월 세븐에잇레코즈로 이적한 뒤 처음 연 단독 공연이자, 군 복무를 마친 상연이 합류해 4월 같은 장소에서 약속했던 재회를 약 8개월 만에 지키는 무대로 마련됐다. 'ZENERATION' 시리즈를 잇는 공연으로, 멜론티켓 공지 기준 티켓은 전석 19만8000원이었다. 예매는 멜론티켓 단독으로, 국내 팬클럽 선예매 11월 23일(월) 오후 8시, 글로벌 팬클럽 선예매 24일(화) 오후 8시, 일반예매 25일(수) 오후 8시에 열렸다.",
       "genres": [
         "K-pop",
         "콘서트"
@@ -9054,11 +9054,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-18T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.yes24.com/Perf/61207",
-      "updated_at": "2026-12-18",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "id": "ko-2am-again-today-paju-20261226",
       "name": "2026 2am 콘서트 '다시, 오늘'",
       "release_date": "2026-12-26",
@@ -9069,7 +9069,7 @@
       ],
       "developer": "2am",
       "publisher": null,
-      "description": "조권·이창민·임슬옹·정진운 네 멤버의 2am이 완전체로 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 강북구 성신여자대학교 운정그린캠퍼스 대강당에서 단독 콘서트 '다시, 오늘'을 연다. 지난 6월 서울 공연 '오늘, 2am'의 흐름을 잇는 무대로, '이 노래', '죽어도 못 보내' 등 히트곡을 중심으로 꾸민다. 티켓은 11월 18일(수) 오후 8시 예스24 티켓에서 단독으로 열렸다. VIP석 15만4000원·R석 13만2000원이며 공연 시간은 120분이다.",
+      "description": "조권·이창민·임슬옹·정진운 네 멤버의 2am이 완전체로 12월 26일(토) 오후 6시와 27일(일) 오후 5시 서울 강북구 성신여자대학교 운정그린캠퍼스 대강당에서 단독 콘서트 '다시, 오늘'을 열었다. 지난 6월 서울 공연 '오늘, 2am'의 흐름을 잇는 무대로, '이 노래', '죽어도 못 보내' 등 히트곡을 중심으로 꾸며졌다. 티켓은 11월 18일(수) 오후 8시 예스24 티켓에서 단독으로 열렸다. VIP석 15만4000원·R석 13만2000원이었으며 공연 시간은 120분이었다.",
       "genres": [
         "발라드",
         "K-pop",
@@ -9085,11 +9085,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-16T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.yes24.com/Perf/61127",
-      "updated_at": "2026-12-18",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "id": "ko-forestella-beyond-edge-of-light-goyang-20261224",
       "name": "2026-27 FORESTELLA CONCERT [BEYOND : EDGE OF LIGHT] 고양",
       "release_date": "2026-12-24",
@@ -9100,7 +9100,7 @@
       ],
       "developer": "포레스텔라(Forestella)",
       "publisher": null,
-      "description": "크로스오버 그룹 포레스텔라가 12월 24일(목) 오후 7시 30분과 25일(금) 오후 6시 경기 고양 킨텍스 제2전시장 9B홀에서 연말 콘서트 'BEYOND : EDGE OF LIGHT'를 2회 연다. 정규 4집 'THE LEGACY' 전국 투어 'THE LEGACY: SYMPHONY'를 마무리한 뒤 여는 크리스마스 공연으로, 포스터에는 'AND THE FINAL CONCERT'라는 문구가 들어갔다. 일정은 11월 5일 공식 SNS로 공개됐고, 이어 2027년 1월부터 북미 투어 'BEYOND : ACROSS THE HORIZON'이 이어진다. 티켓은 11월 16일 오후 8시 예스24 티켓 단독으로 열렸고 12월 14일 A석 일부가 추가로 풀렸다. R석 15만4000원·S석 14만3000원·A석 13만2000원, 인터미션 포함 150분, 8세 이상 관람가다.",
+      "description": "크로스오버 그룹 포레스텔라가 12월 24일(목) 오후 7시 30분과 25일(금) 오후 6시 경기 고양 킨텍스 제2전시장 9B홀에서 연말 콘서트 'BEYOND : EDGE OF LIGHT'를 2회 열었다. 정규 4집 'THE LEGACY' 전국 투어 'THE LEGACY: SYMPHONY'를 마무리한 뒤 연 크리스마스 공연으로, 포스터에는 'AND THE FINAL CONCERT'라는 문구가 들어갔다. 일정은 11월 5일 공식 SNS로 공개됐고, 이어 2027년 1월부터 북미 투어 'BEYOND : ACROSS THE HORIZON'이 이어진다. 티켓은 11월 16일 오후 8시 예스24 티켓 단독으로 열렸고 12월 14일 A석 일부가 추가로 풀렸다. R석 15만4000원·S석 14만3000원·A석 13만2000원, 인터미션 포함 150분, 8세 이상 관람가였다.",
       "genres": [
         "크로스오버",
         "콘서트"
@@ -9184,7 +9184,7 @@
       ],
       "developer": "변우석",
       "publisher": "바로엔터테인먼트, 피너라이브",
-      "description": "배우 변우석이 7월 서울에서 시작해 아시아 각 도시를 돈 팬미팅 투어 'The Secret Library'를 12월 30일(수) 오후 7시 고려대학교 화정체육관 앙코르 공연 1회로 마무리한다. 예매는 멜론티켓 단독으로, 위버스 멤버십 인증(12월 1일 정오~7일 자정)을 마친 팬 대상 선예매가 12월 7일(월) 오후 8시, 일반예매가 8일(화) 오후 8시에 열린다. 전석 11만원, 시야제한석 9만9000원이며 8세 이상 관람할 수 있고 공연 시간은 약 120분이다. 주최는 바로엔터테인먼트, 주관은 피너라이브가 맡는다.",
+      "description": "배우 변우석이 7월 서울에서 시작해 아시아 각 도시를 돈 팬미팅 투어 'The Secret Library'를 12월 30일(수) 오후 7시 고려대학교 화정체육관 앙코르 공연 1회로 마무리했다. 예매는 멜론티켓 단독으로, 위버스 멤버십 인증(12월 1일 정오~7일 자정)을 마친 팬 대상 선예매가 12월 7일(월) 오후 8시, 일반예매가 8일(화) 오후 8시에 열렸다. 전석 11만원, 시야제한석 9만9000원이었고 8세 이상 관람할 수 있었으며 공연 시간은 약 120분이었다. 주최는 바로엔터테인먼트, 주관은 피너라이브가 맡았다.",
       "genres": [
         "팬미팅",
         "배우"
@@ -9192,14 +9192,14 @@
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261120130818387a0c1a-2932-4bcc-8735-e436dbf77e05.jpg",
       "source_url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489508",
       "presale": false,
-      "presale_datetime": "2026-12-07T20:00:00+09:00",
-      "presale_end_datetime": "2026-12-07T23:59:00+09:00",
-      "presale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "general_sale": true,
-      "general_sale_datetime": "2026-12-08T20:00:00+09:00",
+      "presale_datetime": null,
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-      "updated_at": "2026-12-10",
+      "general_sale_url": null,
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "en": "en-byeon-woo-seok-secret-library-encore-seoul-20261230"
       }
@@ -9217,7 +9217,7 @@
       ],
       "developer": "마마무(MAMAMOO)",
       "publisher": "RBW, 젬스톤라이브",
-      "description": "마마무가 6월 서울에서 시작해 아시아·미주 18개 도시를 돈 완전체 월드투어 [4WARD]를 서울 올림픽공원 티켓링크 라이브 아레나 앙코르로 마무리한다. 2027년 1월 2일(토) 오후 5시, 3일(일) 오후 4시 2회 공연이다. 멜론티켓에서 11월 30일 오후 8시부터 12월 3일까지 팬클럽 선예매가 진행되고, 일반 예매는 12월 4일(금) 오후 8시에 열린다. 사운드체크석 19만8000원, 스탠딩·지정석 17만6000원이며 8세 이상 관람가다. 주최는 RBW, 주관은 젬스톤라이브다.",
+      "description": "마마무가 6월 서울에서 시작해 아시아·미주 18개 도시를 돈 완전체 월드투어 [4WARD]를 서울 올림픽공원 티켓링크 라이브 아레나 앙코르로 마무리한다. 2027년 1월 2일(토) 오후 5시, 3일(일) 오후 4시 2회 공연이다. 멜론티켓에서 11월 30일 오후 8시부터 12월 3일까지 진행된 팬클럽 선예매에서 2회 전석이 매진됐고, 일반 예매는 12월 4일(금) 오후 8시에 열렸다. 사운드체크석 19만8000원, 스탠딩·지정석 17만6000원이며 8세 이상 관람가다. 주최는 RBW, 주관은 젬스톤라이브다.",
       "genres": [
         "K-POP",
         "월드투어"
@@ -9232,7 +9232,7 @@
       "general_sale_datetime": "2026-12-04T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "updated_at": "2026-12-07"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-plave-keep-it-manic-encore-seoul-20270122",
@@ -9278,7 +9278,7 @@
       ],
       "developer": "JX",
       "publisher": "팜트리아일랜드, 인코드 엔터테인먼트, 라우드펀투게더",
-      "description": "김재중과 김준수의 유닛 JX가 10월 인천 인스파이어 아레나에서 시작해 고베·마카오·오사카·타이베이를 돈 'CORE' 투어의 앙코르를 부산 벡스코 제1전시장 1·2홀에서 연다. 새해 첫날인 1월 1일(금) 오후 6시, 2일(토)과 3일(일) 오후 5시 사흘 공연이다. 멤버십 선예매는 11월 27일 진행됐고, 일반 예매는 11월 30일(월) 오후 8시 NOL에서 단독으로 열린다. VIP석 19만8000원, R석 16만5000원이며 공연 시간은 150분, 8세 이상 관람가다.",
+      "description": "김재중과 김준수의 유닛 JX가 10월 인천 인스파이어 아레나에서 시작해 고베·마카오·오사카·타이베이를 돈 'CORE' 투어의 앙코르를 부산 벡스코 제1전시장 1·2홀에서 연다. 새해 첫날인 1월 1일(금) 오후 6시, 2일(토)과 3일(일) 오후 5시 사흘 공연이다. 멤버십 선예매는 11월 27일 진행됐고, 일반 예매는 11월 30일(월) 오후 8시 NOL에서 단독으로 열렸다. VIP석 19만8000원, R석 16만5000원이며 공연 시간은 150분, 8세 이상 관람가다.",
       "genres": [
         "K-POP",
         "콘서트"
@@ -9293,7 +9293,7 @@
       "general_sale_datetime": "2026-11-30T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/26016892",
-      "updated_at": "2026-12-07"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-superjunior-de-destival-incheon-20270109",
@@ -9329,7 +9329,7 @@
       "id": "ko-lapoem-symphony-seoul-20270102",
       "name": "2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉",
       "release_date": "2027-01-02",
-      "release_time": null,
+      "release_time": "18:00",
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "category": "concert_tour",
@@ -9338,7 +9338,7 @@
       ],
       "developer": "라포엠(LA POEM)",
       "publisher": "드라마하우스스튜디오",
-      "description": "크로스오버 그룹 라포엠이 2022년 시작한 대표 공연 브랜드 '라포엠 심포니'로 새해를 연다. 1월 2일(토)과 3일(일) 서울 세종문화회관 대극장에서 열리며, 같은 무대에 3년 연속 오르는 공연이다. 이번에는 약 60인조 오케스트라와 협연해 클래식·가곡·칸초네와 대중음악 재해석 무대를 꾸민다. NOL에서 11월 30일(월) 오후 7시부터 12월 2일까지 팬클럽 선예매, 12월 3일(목) 오후 5시 일반 예매가 열린다. VIP석 15만4000원부터 B석 8만8000원까지이며 6세 이상 관람가, 인터미션 포함 120분이다.",
+      "description": "크로스오버 그룹 라포엠이 2022년 시작한 대표 공연 브랜드 '라포엠 심포니'로 새해를 연다. 1월 2일(토) 오후 6시와 3일(일) 오후 5시 서울 세종문화회관 대극장에서 열리며, 같은 무대에 3년 연속 오르는 공연이다. 이번에는 약 60인조 오케스트라와 협연해 클래식·가곡·칸초네와 대중음악 재해석 무대를 꾸민다. NOL에서 11월 30일(월) 오후 7시부터 12월 2일까지 팬클럽 선예매, 12월 3일(목) 오후 5시 일반 예매가 열렸다. VIP석 15만4000원부터 B석 8만8000원까지이며 6세 이상 관람가, 인터미션 포함 120분이다.",
       "genres": [
         "크로스오버",
         "콘서트"
@@ -9353,7 +9353,7 @@
       "general_sale_datetime": "2026-12-03T17:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://nol.yanolja.com/ticket/products/P0004954",
-      "updated_at": "2026-12-07"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-straykids-run-it-seoul-special-20270101",
@@ -9621,7 +9621,7 @@
       ],
       "developer": "장민호",
       "publisher": null,
-      "description": "장민호가 6년 연속 단독 콘서트이자 2026-27 전국투어 '호시절 : 호(好)캉스'를 크리스마스에 서울에서 시작한다. 세종대학교 대양홀에서 12월 25일(금) 오후 6시, 26일(토) 오후 5시, 27일(일) 오후 4시 사흘간 세 차례 열린다. 예스24 티켓 단독으로 11월 26일 오후 8시에 예매가 열렸다. 공연을 앞두고 11월 24일 새 EP 'Essay ep.4'를 발표했으며, 서울 이후 대구·부산으로 투어가 이어진다.",
+      "description": "장민호가 6년 연속 단독 콘서트이자 2026-27 전국투어 '호시절 : 호(好)캉스'를 크리스마스에 서울에서 시작했다. 세종대학교 대양홀에서 12월 25일(금) 오후 6시, 26일(토) 오후 5시, 27일(일) 오후 4시 사흘간 세 차례 공연이 잡혔다. 예스24 티켓 단독으로 11월 26일 오후 8시에 예매가 열렸다. 공연을 앞두고 11월 24일 새 EP 'Essay ep.4'를 발표했으며, 서울 이후 대구·부산으로 투어가 이어진다.",
       "genres": [
         "트로트",
         "전국투어"
@@ -9632,11 +9632,11 @@
       "presale_datetime": null,
       "presale_end_datetime": null,
       "presale_url": null,
-      "general_sale": true,
-      "general_sale_datetime": "2026-11-26T20:00:00+09:00",
+      "general_sale": false,
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-10"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-jangminho-hosijeol-hocance-daegu-20270109",
@@ -10513,7 +10513,7 @@
       ],
       "developer": "김용빈",
       "publisher": "티엠이그룹·오네스타컴퍼니",
-      "description": "김용빈의 첫 전국투어 '동행'은 크리스마스 대구에서 막을 올린다. 12월 25일(금) 오후 5시와 26일(토) 오후 3시 엑스코 5층 컨벤션홀 공연으로, 11월 20일 오후 8시 예스24 티켓 예매가 열리자 두 회차가 곧바로 매진됐다. 같은 건물 지하 2층 특별전시장에서는 12월 18일부터 이듬해 1월 17일까지 사진전 'Belle Epoque'가 따로 열려 공연 당일 함께 둘러볼 수 있다. 9월 서울 단독 콘서트가 취소된 뒤 새로 꾸린 투어다.",
+      "description": "김용빈의 첫 전국투어 '동행'은 크리스마스 대구에서 막을 올렸다. 12월 25일(금) 오후 5시와 26일(토) 오후 3시 엑스코 5층 컨벤션홀 공연으로, 11월 20일 오후 8시 예스24 티켓 예매가 열리자 두 회차가 곧바로 매진됐다. 같은 건물 지하 2층 특별전시장에서는 12월 18일부터 이듬해 1월 17일까지 사진전 'Belle Epoque'가 따로 열려 공연 당일 함께 둘러볼 수 있었다. 9월 서울 단독 콘서트가 취소된 뒤 새로 꾸린 투어다.",
       "genres": [
         "트로트",
         "콘서트"
@@ -10525,10 +10525,10 @@
       "presale_end_datetime": null,
       "presale_url": null,
       "general_sale": false,
-      "general_sale_datetime": "2026-11-20T20:00:00+09:00",
+      "general_sale_datetime": null,
       "general_sale_end_datetime": null,
       "general_sale_url": null,
-      "updated_at": "2026-12-21"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "ko-kimyongbin-donghaeng-seongnam-20270109",
