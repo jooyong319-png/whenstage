@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-29",
+  "last_updated": "2027-01-01",
   "last_researched_by": "en-researcher",
   "categories": {
     "concert_tour": "Concerts & Tours",
@@ -8603,7 +8603,7 @@
       "publisher": null,
       "image_url": null,
       "presale": false,
-      "general_sale": true,
+      "general_sale": false,
       "id": "en-backstreet-boys-into-the-millennium-nye-las-vegas-20261231",
       "name": "Backstreet Boys: Into The Millennium - New Year's Eve at Sphere",
       "release_date": "2026-12-31",
@@ -8623,7 +8623,7 @@
       "presale_datetime": "2026-08-18T10:00:00-07:00",
       "general_sale_datetime": "2026-08-21T10:00:00-07:00",
       "general_sale_url": "https://www.ticketmaster.com/backstreet-boys-tickets/artist/781254",
-      "updated_at": "2026-12-07"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "en-lord-huron-broken-bottle-sacramento-20270101",
@@ -10776,13 +10776,13 @@
       "presale_datetime": "2026-11-06T20:00:00+09:00",
       "presale_end_datetime": "2026-11-12T14:00:00+09:00",
       "presale_url": "https://world.nol.com/en/ticket/products/26015783",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-11-12T20:00:00+09:00",
       "general_sale_url": "https://world.nol.com/en/ticket/products/26015783",
       "related_locale_ids": {
         "ko": "ko-sungsikyung-year-end-concert-seoul-20261231"
       },
-      "updated_at": "2026-12-08"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "en-cravity-sonorous-seoul-20261114",
@@ -11289,10 +11289,10 @@
       "presale_datetime": "2026-12-07T20:00:00+09:00",
       "presale_end_datetime": "2026-12-07T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
-      "general_sale": true,
+      "general_sale": false,
       "general_sale_datetime": "2026-12-08T20:00:00+09:00",
       "general_sale_url": "https://tkglobal.melon.com/",
-      "updated_at": "2026-12-11",
+      "updated_at": "2027-01-01",
       "related_locale_ids": {
         "ko": "ko-byeonwooseok-secret-library-encore-seoul-20261230"
       }
@@ -11456,7 +11456,7 @@
       "release_date_approx": false,
       "timezone": "Asia/Seoul",
       "presale_end_datetime": null,
-      "updated_at": "2026-12-11",
+      "updated_at": "2027-01-01",
       "id": "en-kessoku-band-to-asia-goyang-20270508",
       "name": "KESSOKU BAND ASIA TOUR 2027 \"To Asia.\" in Seoul",
       "release_date": "2027-05-08",
@@ -11467,14 +11467,14 @@
       ],
       "developer": "KESSOKU BAND",
       "publisher": "LIVET, Wonderlock",
-      "description": "KESSOKU BAND, the in-story band from the anime Bocchi the Rock!, bring their first Asia tour, To Asia., to Halls 1 and 2 of KINTEX Exhibition Center 1 in Goyang, just outside Seoul, on Saturday, May 8, 2027 at 7 p.m. KST. The tour opens in Osaka in March. Tickets go on sale on Melon Ticket on December 10 at 8 p.m. KST; Melon also runs a global booking page, though no separate global sale date was posted. S seats, which come with an extra perk, cost 165,000 won and A seats 138,000 won, ages 8 and up, running about 90 minutes.",
+      "description": "KESSOKU BAND, the in-story band from the anime Bocchi the Rock!, bring their first Asia tour, To Asia., to Halls 1 and 2 of KINTEX Exhibition Center 1 in Goyang, just outside Seoul, on Saturday, May 8, 2027 at 7 p.m. KST. The tour opens in Osaka in March. Tickets first went on sale on Melon Ticket on December 10, and Melon releases extra A seats (138,000 won) on January 4 at 8 p.m. KST, with sales paused from 6 p.m. that day and a limit of three tickets per account including earlier bookings. S seats with a perk cost 165,000 won; ages 8 and up, about 90 minutes.",
       "genres": [
         "Anime",
         "Rock",
         "Concert"
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204152704e0f47b74-6372-4a44-8373-ed66ebc879f3.png",
-      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13561",
       "presale": false,
       "presale_datetime": null,
       "presale_url": null,
@@ -11726,7 +11726,7 @@
       ],
       "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121418214988aca11d-556c-48ab-84c2-1b7fd6952259.jpg",
       "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
-      "presale": true,
+      "presale": false,
       "presale_datetime": "2026-12-29T20:00:00+09:00",
       "presale_end_datetime": "2026-12-29T23:59:00+09:00",
       "presale_url": "https://tkglobal.melon.com/",
@@ -11737,7 +11737,7 @@
       "related_locale_ids": {
         "ko": "ko-zerobaseone-into-the-v-seoul-20270205"
       },
-      "updated_at": "2026-12-18"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "en-taeyong-ty-track-2-pajang-seoul-20270220",
@@ -11924,18 +11924,18 @@
       ],
       "image_url": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
       "source_url": "https://world.nol.com/en/ticket/products/26017337",
-      "presale": true,
-      "presale_datetime": null,
+      "presale": false,
+      "presale_datetime": "2026-12-18T20:00:00+09:00",
       "presale_end_datetime": null,
       "presale_url": "https://world.nol.com/en/ticket/products/26017337",
-      "general_sale": false,
-      "general_sale_datetime": null,
+      "general_sale": true,
+      "general_sale_datetime": "2026-12-23T20:00:00+09:00",
       "general_sale_end_datetime": null,
       "general_sale_url": "https://world.nol.com/en/ticket/products/26017337",
       "related_locale_ids": {
         "ko": "ko-jeonghan-joshua-journey-into-dreaming-busan-20270130"
       },
-      "updated_at": "2026-12-18"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "en-alpha-drive-one-allyz-basecamp-seoul-20270117",
@@ -11983,25 +11983,25 @@
       ],
       "developer": "MIYEON",
       "publisher": "CUBE Entertainment",
-      "description": "MIYEON of i-dle spends her birthday on stage: her first solo fan-con, this is MY scene, takes place at YES24 Live Hall in Seoul on January 31, 2027 at 6pm KST. The concept is a film she stars in and directs, completed with fans, and the poster released December 16 shows her seated in a cinema. Cube Entertainment announced the date on December 17 but had not published ticket dates or prices in the reports checked. Details will follow on i-dle's official social accounts.",
+      "description": "MIYEON of i-dle spends her birthday on stage: her first solo fan-con, this is MY scene, takes place at YES24 Live Hall in Seoul on January 31, 2027 at 6pm KST, running about 100 minutes, before the tour moves to Toyosu PIT in Tokyo on February 11 and Broadway Theatre in Macau on February 20. YES24 Ticket sells the Seoul show and opens sales on January 5 at 8pm KST with the fan club presale; overseas fans should use the GLOBAL BOOKING page. All seats cost 132,000 won, ages 7 and up.",
       "genres": [
         "K-Pop",
         "Fan Meeting"
       ],
       "image_url": null,
-      "source_url": "https://www.koreajoongangdaily.com/entertainment/idles-miyeon-to-hold-first-solo-fan-concert-on-her-birthday/13027795",
-      "presale": false,
-      "presale_datetime": null,
+      "source_url": "https://ticket.yes24.com/Perf/61661",
+      "presale": true,
+      "presale_datetime": "2027-01-05T20:00:00+09:00",
       "presale_end_datetime": null,
-      "presale_url": null,
+      "presale_url": "https://ticket.yes24.com/Perf/61661",
       "general_sale": false,
       "general_sale_datetime": null,
       "general_sale_end_datetime": null,
-      "general_sale_url": null,
+      "general_sale_url": "https://ticket.yes24.com/Perf/61661",
       "related_locale_ids": {
         "ko": "ko-miyeon-this-is-my-scene-seoul-20270131"
       },
-      "updated_at": "2026-12-18"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "en-rapbeat-2027-seoul-20270409",
@@ -12562,6 +12562,69 @@
         "ko": "ko-sontaejin-bon-voyage-seoul-20270109"
       },
       "updated_at": "2026-12-29"
+    },
+    {
+      "id": "en-jaehyun-stereo-seoul-20270313",
+      "name": "JAEHYUN CONCERT NO.001 : STEREO in Seoul",
+      "release_date": "2027-03-13",
+      "release_time": "18:00",
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "KSPO Dome, Seoul(Olympic Park)"
+      ],
+      "developer": "JAEHYUN",
+      "publisher": "SM Entertainment, Dream Maker Entertainment",
+      "description": "NCT's JAEHYUN plays his first solo concert at KSPO Dome on March 13, 2027 at 6pm and March 14 at 5pm KST, themed BEYOND THE FRAME and opening an 11-show Asia tour. Melon Ticket runs the NCTzen 127 membership presale on January 6 at 8pm on the Korean page and January 7 at 8pm on the global page, which takes only cards issued abroad; general sale opens January 8 at 8pm. Verify membership on the global page by January 7. VIP seats with soundcheck are 220,000 won, general 165,000; passport check required.",
+      "genres": [
+        "K-Pop",
+        "Concert"
+      ],
+      "image_url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026123011155716ed3ff4-7f64-42ad-9626-2ea8c464c09e.jpg",
+      "source_url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13581",
+      "presale": true,
+      "presale_datetime": "2027-01-07T20:00:00+09:00",
+      "presale_end_datetime": "2027-01-07T23:59:00+09:00",
+      "presale_url": "https://tkglobal.melon.com/",
+      "general_sale": true,
+      "general_sale_datetime": "2027-01-08T20:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": "https://tkglobal.melon.com/",
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "en-hebi-prologue-seoul-20270227",
+      "name": "2027 Hebi 1st CONCERT : PROLOGUE",
+      "release_date": "2027-02-27",
+      "release_time": null,
+      "release_date_approx": false,
+      "timezone": "Asia/Seoul",
+      "category": "concert_tour",
+      "platforms": [
+        "Olympic Park, Seoul(Olympic Hall)"
+      ],
+      "developer": "Hebi",
+      "publisher": "3Y Corporation",
+      "description": "Virtual solo artist Hebi, managed by 3Y Corporation, holds her first full solo concert, PROLOGUE, at Olympic Hall in Seoul on February 27 and 28, 2027, about two years after debut and the first Olympic Hall solo show by a female virtual soloist. Expect a 120-minute set with concert-only arrangements. Melon Ticket sells it: membership presale opens January 5 at 7pm KST, verified directly on Melon with no Weverse pre-registration, and general sale January 7 at 7pm. Start times and prices were not yet published.",
+      "genres": [
+        "Virtual",
+        "Concert"
+      ],
+      "image_url": null,
+      "source_url": "https://en.koreadaily.com/hebi-concert-olympic-hall/",
+      "presale": true,
+      "presale_datetime": "2027-01-05T19:00:00+09:00",
+      "presale_end_datetime": null,
+      "presale_url": null,
+      "general_sale": true,
+      "general_sale_datetime": "2027-01-07T19:00:00+09:00",
+      "general_sale_end_datetime": null,
+      "general_sale_url": null,
+      "related_locale_ids": {
+        "ko": "ko-hebi-prologue-seoul-20270227"
+      },
+      "updated_at": "2027-01-01"
     }
   ]
 }
