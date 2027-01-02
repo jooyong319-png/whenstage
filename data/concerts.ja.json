@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "last_researched_by": "ja-researcher",
   "categories": {
     "concert_tour": "コンサート・来日公演",
@@ -11096,6 +11096,31 @@
       "general_sale": false,
       "description": "2027年8月に兵庫・GLION ARENA KOBEから始まり2028年2月の宮城まで続くVaundyの全国アリーナツアーは、当初の13都市30公演が全公演完売となり、千葉・LaLa arena TOKYO-BAYでの2日間が追加されて14都市32公演となった。12月4日（土）は開場17:00／開演18:00、5日（日）は開場15:00／開演16:00。料金は席種を問わず9,900円（税込）で、追加公演の先行はオフィシャル会員サイトVAWS premiumから順に受け付けられた。",
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": "ja-acees-arena-tour-2027-i-yokohama-arena-20270325",
+      "name": "ACEes Arena Tour 2027 “Ⅰ” 横浜アリーナ公演",
+      "release_date": "2027-03-25",
+      "release_time": "12:30",
+      "release_date_approx": false,
+      "timezone": "Asia/Tokyo",
+      "category": "concert_tour",
+      "platforms": [
+        "横浜アリーナ"
+      ],
+      "developer": "ACEes",
+      "publisher": null,
+      "genres": [
+        "J-POP",
+        "アイドル",
+        "アリーナツアー"
+      ],
+      "image_url": null,
+      "source_url": "https://news.yahoo.co.jp/articles/bf7dd2f812de11a316e9efd8eb5bd898d6e3c35f",
+      "presale": false,
+      "general_sale": false,
+      "description": "STARTO ENTERTAINMENT所属のグループACEesによる単独アリーナツアー「ACEes Arena Tour 2027 “Ⅰ”」の横浜公演。ツアーは2月の宮城・セキスイハイムスーパーアリーナで幕を開け、福岡・マリンメッセ福岡を経て横浜に入る。横浜アリーナでは3月25日（木）から28日（日）までの4日間、各日12:30と17:30の2回公演で計8公演が組まれており、ツアー全21公演のうち最多の公演数となる。その後は4月の愛知・Aichi Sky Expo、5月の大阪城ホールへと続く。チケットは会員チケット8,500円で、ジュニア情報局会員向けの受付は2026年11月30日に締め切られた。",
+      "updated_at": "2027-01-02"
     }
   ]
 }
